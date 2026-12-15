@@ -26,5 +26,16 @@
 {"name":"Brandywine","state":"OH","lat":41.285,"lng":-81.5517,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
 {"name":"Paoli Peaks","state":"IN","lat":38.5551,"lng":-86.5122,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
 {"name":"Hidden Valley","state":"MO","lat":38.5354,"lng":-90.6508,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
-{"name":"Snow Creek","state":"MO","lat":39.4673,"lng":-94.9708,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false}
+{"name":"Snow Creek","state":"MO","lat":39.4673,"lng":-94.9708,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Vail","state":"CO","lat":39.639,"lng":-106.374,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic 无限次无 blackout；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）","base_excluded":true},
+{"name":"Beaver Creek","state":"CO","lat":39.604,"lng":-106.517,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic 无限次无 blackout；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）","base_excluded":true},
+{"name":"Breckenridge","state":"CO","lat":39.48,"lng":-106.067,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 均无限次，无 blackout","base_excluded":false},
+{"name":"Keystone","state":"CO","lat":39.605,"lng":-105.954,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 均无限次，无 blackout","base_excluded":false},
+{"name":"Crested Butte","state":"CO","lat":38.8997,"lng":-106.9652,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 均无限次，无 blackout","base_excluded":false},
+{"name":"Telluride","state":"CO","lat":37.9375,"lng":-107.8123,"pass":"Epic","access":"limited","note":"独立雪场，Epic 合作伙伴（非 Vail 自营）；完整 Epic 最多 7 天，高峰日 blackout（11/27-28、12/26-31、1/16、2/13-14）；Epic Local / Epic 1-3 日票完全不含","base_excluded":true},
+{"name":"Park City","state":"UT","lat":40.6539,"lng":-111.5094,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic 无限次无 blackout；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）","base_excluded":true},
+{"name":"Heavenly","state":"CA","lat":38.9353,"lng":-119.94,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic 无限次无 blackout；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）；雪场跨加州/内华达州，主要门户在加州南湖塔霍一侧","base_excluded":true},
+{"name":"Northstar","state":"CA","lat":39.264,"lng":-120.125,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic 无限次无 blackout；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）","base_excluded":true},
+{"name":"Kirkwood","state":"CA","lat":38.676,"lng":-120.065,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic 无限次无 blackout；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）","base_excluded":true},
+{"name":"Stevens Pass","state":"WA","lat":47.7447,"lng":-121.089,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 均无限次，无 blackout","base_excluded":false}
 ]

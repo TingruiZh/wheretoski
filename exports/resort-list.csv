@@ -146,8 +146,50 @@ granitepeak|WI,Granite Peak,WI,us-midwest,alpine,Ikon:limited,yes
 littleswitzerland|WI,Little Switzerland,WI,us-midwest,alpine,Ikon:bonus,yes
 nordic|WI,Nordic Mountain,WI,us-midwest,alpine,Ikon:bonus,yes
 wilmot|WI,Wilmot Mountain,WI,us-midwest,alpine,Epic:unlimited,yes
+arapahoebasin|CO,Arapahoe Basin,CO,us-rockies,alpine,Ikon:unlimited,yes
+aspensnowmass|CO,Aspen Snowmass,CO,us-rockies,alpine,Ikon:limited + MC:limited,yes
+beavercreek|CO,Beaver Creek,CO,us-rockies,alpine,Epic:unlimited,yes
+breckenridge|CO,Breckenridge,CO,us-rockies,alpine,Epic:unlimited,yes
+copper|CO,Copper Mountain,CO,us-rockies,alpine,Ikon:unlimited,yes
+crestedbutte|CO,Crested Butte,CO,us-rockies,alpine,Epic:unlimited,yes
+eldora|CO,Eldora Mountain Resort,CO,us-rockies,alpine,Ikon:unlimited,yes
+keystone|CO,Keystone,CO,us-rockies,alpine,Epic:unlimited,yes
 monarch|CO,Monarch Mountain,CO,us-rockies,alpine,Snow:limited,
+steamboat|CO,Steamboat,CO,us-rockies,alpine,Ikon:unlimited,yes
+telluride|CO,Telluride,CO,us-rockies,alpine,Epic:limited,yes
+vail|CO,Vail,CO,us-rockies,alpine,Epic:unlimited,yes
+winterpark|CO,Winter Park Resort,CO,us-rockies,alpine,Ikon:unlimited,yes
+schweitzer|ID,Schweitzer,ID,us-rockies,alpine,Ikon:unlimited,yes
+sunvalley|ID,Sun Valley,ID,us-rockies,alpine,Ikon:limited + MC:limited,yes
+tamarack|ID,Tamarack Resort,ID,us-rockies,alpine,Ikon:bonus,yes
+bigsky|MT,Big Sky Resort,MT,us-rockies,alpine,Ikon:limited + MC:limited,yes
+taosvalley|NM,Taos Ski Valley,NM,us-rockies,alpine,Ikon:limited + MC:limited,yes
+alta|UT,Alta Ski Area,UT,us-rockies,alpine,Ikon:limited + MC:limited,yes
+brighton|UT,Brighton,UT,us-rockies,alpine,Ikon:limited,yes
+deervalley|UT,Deer Valley Resort,UT,us-rockies,alpine,Ikon:limited,yes
+parkcity|UT,Park City,UT,us-rockies,alpine,Epic:unlimited,yes
+snowbasin|UT,Snowbasin,UT,us-rockies,alpine,Ikon:limited + MC:limited,yes
+snowbird|UT,Snowbird,UT,us-rockies,alpine,Ikon:limited + MC:limited,yes
+solitude|UT,Solitude Mountain Resort,UT,us-rockies,alpine,Ikon:unlimited,yes
+grandtarghee|WY,Grand Targhee Resort,WY,us-rockies,alpine,MC:limited,
+jacksonhole|WY,Jackson Hole Mountain Resort,WY,us-rockies,alpine,Ikon:limited + MC:limited,yes
 snowking|WY,Snow King Mountain,WY,us-rockies,alpine,Snow:limited,
+snowyrange|WY,Snowy Range Ski Area,WY,us-rockies,alpine,Ikon:bonus,yes
+alyeska|AK,Alyeska Resort,AK,us-west,alpine,Ikon:limited,yes
+bigbear|CA,Big Bear Mountain Resort,CA,us-west,alpine,Ikon:unlimited,yes
+heavenly|CA,Heavenly,CA,us-west,alpine,Epic:unlimited,yes
+june|CA,June Mountain,CA,us-west,alpine,Ikon:unlimited,yes
+kirkwood|CA,Kirkwood,CA,us-west,alpine,Epic:unlimited,yes
+mammoth|CA,Mammoth Mountain,CA,us-west,alpine,Ikon:unlimited,yes
+northstar|CA,Northstar,CA,us-west,alpine,Epic:unlimited,yes
+palisadestahoe|CA,Palisades Tahoe,CA,us-west,alpine,Ikon:unlimited,yes
+sierraattahoe|CA,Sierra-at-Tahoe,CA,us-west,alpine,Ikon:limited,yes
+snowvalley|CA,Snow Valley,CA,us-west,alpine,Ikon:unlimited,yes
+sugar|CA,Sugar Bowl,CA,us-west,alpine,MC:limited,
+bachelor|OR,Mt. Bachelor,OR,us-west,alpine,Ikon:limited,yes
+crystal|WA,Crystal Mountain,WA,us-west,alpine,Ikon:unlimited,yes
+stevenspass|WA,Stevens Pass,WA,us-west,alpine,Epic:unlimited,yes
+summitatsnoqualmie|WA,The Summit at Snoqualmie,WA,us-west,alpine,Ikon:limited,yes
 marble|NL,Marble Mountain,NL,ca-east,alpine,Indy:limited,
 smokey|NL,Smokey Mountain Ski Club,NL,ca-east,alpine,Indy:limited,
 martock|NS,Ski Martock,NS,ca-east,alpine,Snow:limited,

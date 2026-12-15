@@ -362,7 +362,7 @@ Jackson XC｜Indy,44.1466,-71.1845,Indy,"Indy（Bonus）：越野滑雪（XC）�
 NH · 美国东北 · 越野滑雪"
 King Pine｜Indy,43.866,-71.0865,Indy,"Indy（有限）：2 天（第 3 天 75 折）; 26/27 升级为正式合作; Base限制日：MLK, 总统日周末, 2/16-2/20/27
 NH · 美国东北 · 高山雪场
-规模：小型｜17 条雪道｜落差 350 ft｜48 英亩｜6 条缆车
+规模：迷你｜17 条雪道｜落差 350 ft｜48 英亩｜6 条缆车
 开放时间：每天；旺季（12/26-3/1）：周末/节假日 9:00-18:00，平日 10:00-18:00（周二至 20:00）；晚季（3/2 起）：平日 10:00-16:00，周末 9:00-16:00（2025-26 时刻表）
 夜场：有，Twilight 每天 15:30-18:00；周二夜滑至 20:00（2025-26）
 限制日：Indy（限次，每季 2 天）：Indy Base 禁用 1/16-18/2027（MLK）、2/13-15/2027（Presidents 周末）及 2/16-20/2027；Indy+：无禁用日期。需预约：否
@@ -1346,10 +1346,366 @@ WI · 美国中西部 · 高山雪场
 繁忙程度：旺季 高 — 地处威斯康星/伊利诺伊州界，距芝加哥约 1 小时、密尔沃基约 40 分钟，同时覆盖两大都会区；淡季 中
 建议：横跨两大都会区客源，周末与芝加哥假期出行高峰尤其拥挤
 官网：https://www.wilmotmountain.com"
+Arapahoe Basin｜Ikon,39.6417,-105.8717,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CO · 落基山 · 高山雪场
+规模：超大型｜145 条雪道｜落差 2,530 ft｜1,428 英亩｜9 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.arapahoebasin.com"
+Aspen Snowmass｜Ikon,39.1996,-106.9513,Ikon,"Ikon（有限）：Ikon 7 天（Aspen Mountain / Aspen Highlands / Buttermilk / Snowmass 四山通用）；Base 仅 Snowmass 可用 5 天，另三山 Base 不含；限制日：12/26-30、1/16-17、2/13-14
+同样可用：Mountain Collective（有限）
+CO · 落基山 · 高山雪场
+规模：超大型｜94 条雪道｜落差 4,406 ft｜3,362 英亩｜16 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；Base 仅含 Snowmass 一山，另三山（Aspen Mountain / Aspen Highlands / Buttermilk）Base 不含；以下规模数字为 Snowmass 本身，非四山合计
+官网：https://www.aspensnowmass.com"
+Aspen Snowmass｜Mountain Collective,39.1916,-106.9513,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+同样可用：Ikon（有限）
+CO · 落基山 · 高山雪场
+规模：超大型｜94 条雪道｜落差 4,406 ft｜3,362 英亩｜16 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；Base 仅含 Snowmass 一山，另三山（Aspen Mountain / Aspen Highlands / Buttermilk）Base 不含；以下规模数字为 Snowmass 本身，非四山合计
+官网：https://www.aspensnowmass.com"
+Beaver Creek｜Epic,39.604,-106.517,Epic,"Epic（无限）：Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+CO · 落基山 · 高山雪场
+规模：超大型｜150 条雪道｜落差 3,340 ft｜2,082 英亩｜25 条缆车
+开放时间：
+夜场：不明
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+官网：https://www.beavercreek.com"
+Breckenridge｜Epic,39.48,-106.067,Epic,"Epic（无限）：Vail 自营；Epic / Epic Local 均无限次，无限制日
+CO · 落基山 · 高山雪场
+规模：超大型｜187 条雪道｜落差 3,398 ft｜2,908 英亩｜34 条缆车
+开放时间：
+夜场：不明
+限制日：Epic / Epic Local 均无限制日
+官网：https://www.breckenridge.com"
+Copper Mountain｜Ikon,39.5017,-106.1564,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CO · 落基山 · 高山雪场
+规模：超大型｜140 条雪道｜落差 2,738 ft｜2,490 英亩｜24 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.coppercolorado.com"
+Crested Butte｜Epic,38.8997,-106.9652,Epic,"Epic（无限）：Vail 自营；Epic / Epic Local 均无限次，无限制日
+CO · 落基山 · 高山雪场
+规模：超大型｜121 条雪道｜落差 2,812 ft｜1,547 英亩｜12 条缆车
+开放时间：
+夜场：不明
+限制日：Epic / Epic Local 均无限制日
+官网：https://www.skicb.com"
+Eldora Mountain Resort｜Ikon,39.9375,-105.5836,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CO · 落基山 · 高山雪场
+规模：中型｜53 条雪道｜落差 1,240 ft｜680 英亩｜9 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.eldora.com"
+Keystone｜Epic,39.605,-105.954,Epic,"Epic（无限）：Vail 自营；Epic / Epic Local 均无限次，无限制日
+CO · 落基山 · 高山雪场
+规模：超大型｜128 条雪道｜落差 3,128 ft｜3,148 英亩｜20 条缆车
+开放时间：
+夜场：不明
+限制日：Epic / Epic Local 均无限制日
+官网：https://www.keystoneresort.com"
 Monarch Mountain｜Snow Pass,38.5124,-106.332,Snow Pass,"Snow Pass（有限）：仅 Snow Pass 2 天（不在 Triple Play）
 CO · 落基山 · 高山雪场"
+Steamboat｜Ikon,40.459,-106.803,Ikon,"Ikon（无限）：Ikon 无限次；Base 仅 5 天，且有限制日：12/26-30、1/16-17、2/13-14
+CO · 落基山 · 高山雪场
+规模：超大型｜170 条雪道｜落差 3,668 ft｜3,741 英亩｜24 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.steamboat.com"
+Telluride｜Epic,37.9375,-107.8123,Epic,"Epic（有限）：独立雪场，Epic 合作伙伴（非 Vail 自营）；完整 Epic 最多 7 天，高峰日限制日（11/27-28、12/26-31、1/16、2/13-14）；Epic Local / Epic 1-3 日票完全不含
+CO · 落基山 · 高山雪场
+规模：超大型｜148 条雪道｜落差 4,425 ft｜2,000 英亩｜17 条缆车
+开放时间：
+夜场：不明
+限制日：独立雪场（非 Vail 自营）；完整 Epic 最多 7 天，高峰日限制日：11/27-28、12/26-31、1/16、2/13-14；Epic Local 完全不含
+官网：https://www.tellurideskiresort.com"
+Vail｜Epic,39.639,-106.374,Epic,"Epic（无限）：Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+CO · 落基山 · 高山雪场
+规模：超大型｜195 条雪道｜落差 3,450 ft｜5,317 英亩｜31 条缆车
+开放时间：
+夜场：不明
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+官网：https://www.vail.com"
+Winter Park Resort｜Ikon,39.8869,-105.7625,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CO · 落基山 · 高山雪场
+规模：超大型｜167 条雪道｜落差 3,060 ft｜3,081 英亩｜23 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.winterparkresort.com"
+Schweitzer｜Ikon,48.3665,-116.6226,Ikon,"Ikon（无限）：Ikon 无限次；Base 仅 5 天，且有限制日：12/26-30、1/16-17、2/13-14
+ID · 落基山 · 高山雪场
+规模：超大型｜92 条雪道｜落差 2,400 ft｜2,900 英亩｜7 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.schweitzer.com"
+Sun Valley｜Ikon,43.6846,-114.3428,Ikon,"Ikon（有限）：Ikon 7 天；仅限完整 Ikon，Base 不含
+同样可用：Mountain Collective（有限）
+ID · 落基山 · 高山雪场
+规模：超大型｜121 条雪道｜落差 3,400 ft｜2,563 英亩｜18 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天无限制日；Base 不含；MC 无限制日
+官网：https://www.sunvalley.com"
+Sun Valley｜Mountain Collective,43.6766,-114.3428,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+同样可用：Ikon（有限）
+ID · 落基山 · 高山雪场
+规模：超大型｜121 条雪道｜落差 3,400 ft｜2,563 英亩｜18 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天无限制日；Base 不含；MC 无限制日
+官网：https://www.sunvalley.com"
+Tamarack Resort｜Ikon,44.6711,-116.1231,Ikon,"Ikon（Bonus）：Bonus Mountain：完整 Ikon 免费 2 天；限制日12/26-30、1/16-17、2/13-14
+ID · 落基山 · 高山雪场
+规模：超大型｜58 条雪道｜落差 2,760 ft｜1,610 英亩｜7 条缆车
+开放时间：
+夜场：不明
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14
+官网：https://www.tamarackidaho.com"
+Big Sky Resort｜Ikon,45.2824,-111.421,Ikon,"Ikon（有限）：Ikon 7 天 / Base 5 天；缆车（Lone Peak Tram）任何级别均不含；限制日：12/26-30、1/16-17、2/13-14
+同样可用：Mountain Collective（有限）
+MT · 落基山 · 高山雪场
+规模：超大型｜300 条雪道｜落差 4,350 ft｜5,850 英亩｜38 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；Lone Peak Tram 任何级别均不含
+官网：https://www.bigskyresort.com"
+Big Sky Resort｜Mountain Collective,45.2744,-111.421,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+同样可用：Ikon（有限）
+MT · 落基山 · 高山雪场
+规模：超大型｜300 条雪道｜落差 4,350 ft｜5,850 英亩｜38 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；Lone Peak Tram 任何级别均不含
+官网：https://www.bigskyresort.com"
+Taos Ski Valley｜Ikon,36.5987,-105.4495,Ikon,"Ikon（有限）：Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14
+同样可用：Mountain Collective（有限）
+NM · 落基山 · 高山雪场
+规模：超大型｜110 条雪道｜落差 3,281 ft｜1,294 英亩｜14 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；MC 无限制日
+官网：https://www.skitaos.com"
+Taos Ski Valley｜Mountain Collective,36.5907,-105.4495,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；需预约
+同样可用：Ikon（有限）
+NM · 落基山 · 高山雪场
+规模：超大型｜110 条雪道｜落差 3,281 ft｜1,294 英亩｜14 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；MC 无限制日
+官网：https://www.skitaos.com"
+Alta Ski Area｜Ikon,40.5933,-111.6388,Ikon,"Ikon（有限）：Ikon 7 天（与 Snowbird 共用）；仅限完整 Ikon，Base 不含
+同样可用：Mountain Collective（有限）
+UT · 落基山 · 高山雪场
+规模：超大型｜118 条雪道｜落差 2,538 ft｜2,614 英亩｜8 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天（与 Snowbird 共用），无限制日；Base 不含；MC 无限制日
+官网：https://www.alta.com"
+Alta Ski Area｜Mountain Collective,40.5853,-111.6388,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+同样可用：Ikon（有限）
+UT · 落基山 · 高山雪场
+规模：超大型｜118 条雪道｜落差 2,538 ft｜2,614 英亩｜8 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天（与 Snowbird 共用），无限制日；Base 不含；MC 无限制日
+官网：https://www.alta.com"
+Brighton｜Ikon,40.6,-111.5833,Ikon,"Ikon（有限）：Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14
+UT · 落基山 · 高山雪场
+规模：大型｜66 条雪道｜落差 1,750 ft｜1,050 英亩｜不明 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.brightonresort.com"
+Deer Valley Resort｜Ikon,40.6374,-111.4783,Ikon,"Ikon（有限）：Ikon 7 天；仅限完整 Ikon，Base 不含；官网注明 Ikon 持卡人在 Deer Valley 无限制日；需预约
+UT · 落基山 · 高山雪场
+规模：超大型｜200 条雪道｜落差 3,040 ft｜4,000 英亩｜不明 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天无限制日；Base 不含；需预约
+官网：https://www.deervalley.com"
+Park City｜Epic,40.6539,-111.5094,Epic,"Epic（无限）：Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+UT · 落基山 · 高山雪场
+规模：超大型｜341 条雪道｜落差 3,226 ft｜7,300 英亩｜41 条缆车
+开放时间：
+夜场：不明
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+官网：https://www.parkcitymountain.com"
+Snowbasin｜Ikon,41.2201,-111.8575,Ikon,"Ikon（有限）：Ikon 7 天；仅限完整 Ikon，Base 不含
+同样可用：Mountain Collective（有限）
+UT · 落基山 · 高山雪场
+规模：超大型｜114 条雪道｜落差 3,000 ft｜3,000 英亩｜13 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天无限制日；Base 不含；MC 无限制日
+官网：https://www.snowbasin.com"
+Snowbasin｜Mountain Collective,41.2121,-111.8575,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+同样可用：Ikon（有限）
+UT · 落基山 · 高山雪场
+规模：超大型｜114 条雪道｜落差 3,000 ft｜3,000 英亩｜13 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天无限制日；Base 不含；MC 无限制日
+官网：https://www.snowbasin.com"
+Snowbird｜Ikon,40.5851,-111.6564,Ikon,"Ikon（有限）：Ikon 7 天（与 Alta 共用）；Base 5 天（仅 Snowbird，不含 Alta）；限制日：12/26-30、1/16-17、2/13-14
+同样可用：Mountain Collective（有限）
+UT · 落基山 · 高山雪场
+规模：超大型｜169 条雪道｜落差 3,240 ft｜2,500 英亩｜不明 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天（与 Alta 共用）无限制日；Base 5 天（仅 Snowbird）有限制日：12/26-30、1/16-17、2/13-14；MC 无限制日
+官网：https://www.snowbird.com"
+Snowbird｜Mountain Collective,40.5771,-111.6564,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+同样可用：Ikon（有限）
+UT · 落基山 · 高山雪场
+规模：超大型｜169 条雪道｜落差 3,240 ft｜2,500 英亩｜不明 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天（与 Alta 共用）无限制日；Base 5 天（仅 Snowbird）有限制日：12/26-30、1/16-17、2/13-14；MC 无限制日
+官网：https://www.snowbird.com"
+Solitude Mountain Resort｜Ikon,40.6199,-111.5917,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+UT · 落基山 · 高山雪场
+规模：中型｜65 条雪道｜落差 2,047 ft｜不明 英亩｜8 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.solitudemountain.com"
+Grand Targhee Resort｜Mountain Collective,43.7904,-110.9597,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+WY · 落基山 · 高山雪场"
+Jackson Hole Mountain Resort｜Ikon,43.5915,-110.8275,Ikon,"Ikon（有限）：Ikon 7 天；仅限完整 Ikon，Base 不含；需预约
+同样可用：Mountain Collective（有限）
+WY · 落基山 · 高山雪场
+规模：超大型｜133 条雪道｜落差 4,139 ft｜2,500 英亩｜15 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天无限制日；Base 不含；需预约；MC 无限制日但同样需预约
+官网：https://www.jacksonhole.com"
+Jackson Hole Mountain Resort｜Mountain Collective,43.5835,-110.8275,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；需预约
+同样可用：Ikon（有限）
+WY · 落基山 · 高山雪场
+规模：超大型｜133 条雪道｜落差 4,139 ft｜2,500 英亩｜15 条缆车
+开放时间：
+夜场：不明
+限制日：完整 Ikon 7 天无限制日；Base 不含；需预约；MC 无限制日但同样需预约
+官网：https://www.jacksonhole.com"
 Snow King Mountain｜Snow Pass,43.4752,-110.7609,Snow Pass,"Snow Pass（有限）：仅 Snow Pass 2 天（不在 Triple Play）
 WY · 落基山 · 高山雪场"
+Snowy Range Ski Area｜Ikon,41.3411,-106.1833,Ikon,"Ikon（Bonus）：Bonus Mountain：完整 Ikon 免费 2 天；限制日12/26-30、1/16-17、2/13-14
+WY · 落基山 · 高山雪场
+规模：小型｜27 条雪道｜落差 865 ft｜250 英亩｜5 条缆车
+开放时间：
+夜场：不明
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14
+官网：https://www.snowyrangeski.com"
+Alyeska Resort｜Ikon,60.9706,-149.0983,Ikon,"Ikon（有限）：Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14
+AK · 美国西部 · 高山雪场
+规模：大型｜73 条雪道｜落差 2,500 ft｜不明 英亩｜8 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.alyeskaresort.com"
+Big Bear Mountain Resort｜Ikon,34.2277,-116.8608,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14（含 Bear Mountain + Snow Summit 两区）
+CA · 美国西部 · 高山雪场
+规模：中型｜24 条雪道｜落差 1,665 ft｜198 英亩｜12 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14（Bear Mountain + Snow Summit 两区合称；以下数字可能只反映其中一区，待核实）
+官网：https://www.bigbearmountainresort.com"
+Heavenly｜Epic,38.9353,-119.94,Epic,"Epic（无限）：Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）；雪场跨加州/内华达州，主要门户在加州南湖塔霍一侧
+CA · 美国西部 · 高山雪场
+规模：超大型｜97 条雪道｜落差 3,500 ft｜4,800 英亩｜28 条缆车
+开放时间：
+夜场：不明
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）；雪场跨加州/内华达州，主门户在加州南湖塔霍一侧
+官网：https://www.skiheavenly.com"
+June Mountain｜Ikon,37.7683,-119.0906,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CA · 美国西部 · 高山雪场
+规模：大型｜41 条雪道｜落差 2,545 ft｜1,500 英亩｜7 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.junemountain.com"
+Kirkwood｜Epic,38.676,-120.065,Epic,"Epic（无限）：Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+CA · 美国西部 · 高山雪场
+规模：超大型｜86 条雪道｜落差 2,000 ft｜2,300 英亩｜13 条缆车
+开放时间：
+夜场：不明
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+官网：https://www.kirkwood.com"
+Mammoth Mountain｜Ikon,37.6306,-119.0325,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CA · 美国西部 · 高山雪场
+规模：超大型｜不明 条雪道｜落差 3,100 ft｜3,500 英亩｜不明 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.mammothmountain.com"
+Northstar｜Epic,39.264,-120.125,Epic,"Epic（无限）：Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+CA · 美国西部 · 高山雪场
+规模：超大型｜100 条雪道｜落差 2,280 ft｜3,170 英亩｜19 条缆车
+开放时间：
+夜场：不明
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）
+官网：https://www.northstarcalifornia.com"
+Palisades Tahoe｜Ikon,39.1969,-120.2358,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CA · 美国西部 · 高山雪场
+规模：超大型｜270 条雪道｜落差 2,850 ft｜6,000 英亩｜44 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.palisadestahoe.com"
+Sierra-at-Tahoe｜Ikon,38.8002,-120.0806,Ikon,"Ikon（有限）：Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14
+CA · 美国西部 · 高山雪场
+规模：中型｜46 条雪道｜落差 2,212 ft｜不明 英亩｜12 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.sierraattahoe.com"
+Snow Valley｜Ikon,34.2234,-117.0374,Ikon,"Ikon（无限）：Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14
+CA · 美国西部 · 高山雪场
+规模：小型｜29 条雪道｜落差 1,041 ft｜240 英亩｜12 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.snow-valley.com"
+Sugar Bowl｜Mountain Collective,39.3028,-120.3347,Mountain Collective,"Mountain Collective（有限）：2 天免费 + 额外天数 5 折；限制日：无；无需预约
+CA · 美国西部 · 高山雪场"
+Mt. Bachelor｜Ikon,44.003,-121.677,Ikon,"Ikon（有限）：Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14
+OR · 美国西部 · 高山雪场
+规模：超大型｜101 条雪道｜落差 3,365 ft｜4,323 英亩｜12 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.mtbachelor.com"
+Crystal Mountain｜Ikon,46.9333,-121.4833,Ikon,"Ikon（无限）：Ikon 无限次；Base 仅 5 天，且有限制日：12/26-30、1/16-17、2/13-14
+WA · 美国西部 · 高山雪场
+规模：大型｜57 条雪道｜落差 3,100 ft｜不明 英亩｜11 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14
+官网：https://www.crystalmountainresort.com"
+Stevens Pass｜Epic,47.7447,-121.089,Epic,"Epic（无限）：Vail 自营；Epic / Epic Local 均无限次，无限制日
+WA · 美国西部 · 高山雪场
+规模：大型｜37 条雪道｜落差 1,784 ft｜1,125 英亩｜10 条缆车
+开放时间：
+夜场：不明
+限制日：Epic / Epic Local 均无限制日
+官网：https://www.stevenspass.com"
+The Summit at Snoqualmie｜Ikon,47.4239,-121.4161,Ikon,"Ikon（有限）：Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14
+WA · 美国西部 · 高山雪场
+规模：中型｜62 条雪道｜落差 不明｜不明 英亩｜不明 条缆车
+开放时间：
+夜场：不明
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；由 4 个相连分区组成（Summit West/Central/East、Alpental），规模数字为合并估算，未按分区拆分
+官网：https://www.summitatsnoqualmie.com"
 Marble Mountain｜Indy,48.9489,-57.8298,Indy,"Indy（有限）：2 天（第 3 天 75 折）
 NL · 加拿大东部 · 高山雪场"
 Smokey Mountain Ski Club｜Indy,52.9785,-66.9213,Indy,"Indy（有限）：2 天（第 3 天 75 折）

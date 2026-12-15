@@ -3,5 +3,15 @@
 {"name":"Sugarloaf","state":"ME","lat":45.0314,"lng":-70.3131,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约，激活实体卡后直接上缆车（无卡到 Base Lodge 售票窗口换票）；度假村住宿 85 折","base_excluded":false},
 {"name":"Sunday River","state":"ME","lat":44.4734,"lng":-70.8564,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约，激活实体卡后直接上缆车（无卡到 South Ridge Welcome Center 换票）；住宿 9 折","base_excluded":false},
 {"name":"Bromont","state":"QC","lat":45.3034,"lng":-72.6380,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约，实体卡不能直刷，须到售票处凭确认邮件 + 证件办理可充值卡（押金 5 加元）；有夜场","base_excluded":false},
-{"name":"Le Massif de Charlevoix","state":"QC","lat":47.2780,"lng":-70.6260,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；预约可选（提前 72 小时邮件 mountaincollective@lemassif.com），须到山顶售票处凭卡/确认邮件 + 证件领取可充值卡","base_excluded":false}
+{"name":"Le Massif de Charlevoix","state":"QC","lat":47.2780,"lng":-70.6260,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；预约可选（提前 72 小时邮件 mountaincollective@lemassif.com），须到山顶售票处凭卡/确认邮件 + 证件领取可充值卡","base_excluded":false},
+{"name":"Alta Ski Area","state":"UT","lat":40.5893,"lng":-111.6388,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Snowbird","state":"UT","lat":40.5811,"lng":-111.6564,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Snowbasin","state":"UT","lat":41.2161,"lng":-111.8575,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Sugar Bowl","state":"CA","lat":39.3028,"lng":-120.3347,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Aspen Snowmass","state":"CO","lat":39.1956,"lng":-106.9513,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Sun Valley","state":"ID","lat":43.6806,"lng":-114.3428,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Big Sky Resort","state":"MT","lat":45.2784,"lng":-111.421,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Grand Targhee Resort","state":"WY","lat":43.7904,"lng":-110.9597,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；无需预约","base_excluded":false},
+{"name":"Jackson Hole Mountain Resort","state":"WY","lat":43.5875,"lng":-110.8275,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；需预约","base_excluded":false},
+{"name":"Taos Ski Valley","state":"NM","lat":36.5947,"lng":-105.4495,"pass":"MC","access":"limited","note":"2 天免费 + 额外天数 5 折；限制日：无；需预约","base_excluded":false}
 ]

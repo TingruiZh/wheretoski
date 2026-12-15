@@ -1,0 +1,627 @@
+[
+ {
+  "id": "palisadestahoe|CA",
+  "name": "Palisades Tahoe",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2850,
+   "acres": 6000,
+   "trails": 270,
+   "lifts": 44,
+   "summit_ft": 9050
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.palisadestahoe.com"
+  ]
+ },
+ {
+  "id": "mammoth|CA",
+  "name": "Mammoth Mountain",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 3100,
+   "acres": 3500,
+   "summit_ft": 11059
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.mammothmountain.com"
+  ]
+ },
+ {
+  "id": "june|CA",
+  "name": "June Mountain",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2545,
+   "acres": 1500,
+   "trails": 41,
+   "lifts": 7,
+   "summit_ft": 10090
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.junemountain.com"
+  ]
+ },
+ {
+  "id": "bigbear|CA",
+  "name": "Big Bear Mountain Resort",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14（Bear Mountain + Snow Summit 两区合称；以下数字可能只反映其中一区，待核实）",
+  "size": {
+   "vertical_ft": 1665,
+   "acres": 198,
+   "trails": 24,
+   "lifts": 12,
+   "summit_ft": 8805
+  },
+  "confidence": "low",
+  "sources": [
+   "https://www.bigbearmountainresort.com"
+  ]
+ },
+ {
+  "id": "snowvalley|CA",
+  "name": "Snow Valley",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 1041,
+   "acres": 240,
+   "trails": 29,
+   "lifts": 12,
+   "summit_ft": 7841
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.snow-valley.com"
+  ]
+ },
+ {
+  "id": "sierraattahoe|CA",
+  "name": "Sierra-at-Tahoe",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2212,
+   "trails": 46,
+   "lifts": 12,
+   "summit_ft": 8852
+  },
+  "confidence": "low",
+  "sources": [
+   "https://www.sierraattahoe.com"
+  ]
+ },
+ {
+  "id": "bachelor|OR",
+  "name": "Mt. Bachelor",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 3365,
+   "acres": 4323,
+   "trails": 101,
+   "lifts": 12,
+   "summit_ft": 9065
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.mtbachelor.com"
+  ]
+ },
+ {
+  "id": "crystal|WA",
+  "name": "Crystal Mountain",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 3100,
+   "trails": 57,
+   "lifts": 11,
+   "summit_ft": 7012
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.crystalmountainresort.com"
+  ]
+ },
+ {
+  "id": "summitatsnoqualmie|WA",
+  "name": "The Summit at Snoqualmie",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14；由 4 个相连分区组成（Summit West/Central/East、Alpental），规模数字为合并估算，未按分区拆分",
+  "size": {
+   "trails": 62
+  },
+  "confidence": "low",
+  "sources": [
+   "https://www.summitatsnoqualmie.com"
+  ]
+ },
+ {
+  "id": "alyeska|AK",
+  "name": "Alyeska Resort",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2500,
+   "trails": 73,
+   "lifts": 8,
+   "summit_ft": 2750
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.alyeskaresort.com"
+  ]
+ },
+ {
+  "id": "steamboat|CO",
+  "name": "Steamboat",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 3668,
+   "acres": 3741,
+   "trails": 170,
+   "lifts": 24,
+   "summit_ft": 10568
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.steamboat.com"
+  ]
+ },
+ {
+  "id": "winterpark|CO",
+  "name": "Winter Park Resort",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 3060,
+   "acres": 3081,
+   "trails": 167,
+   "lifts": 23,
+   "summit_ft": 12060
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.winterparkresort.com"
+  ]
+ },
+ {
+  "id": "copper|CO",
+  "name": "Copper Mountain",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2738,
+   "acres": 2490,
+   "trails": 140,
+   "lifts": 24,
+   "summit_ft": 12441
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.coppercolorado.com"
+  ]
+ },
+ {
+  "id": "eldora|CO",
+  "name": "Eldora Mountain Resort",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 1240,
+   "acres": 680,
+   "trails": 53,
+   "lifts": 9,
+   "summit_ft": 10600
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.eldora.com"
+  ]
+ },
+ {
+  "id": "arapahoebasin|CO",
+  "name": "Arapahoe Basin",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2530,
+   "acres": 1428,
+   "trails": 145,
+   "lifts": 9,
+   "summit_ft": 13050
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.arapahoebasin.com"
+  ]
+ },
+ {
+  "id": "aspensnowmass|CO",
+  "name": "Aspen Snowmass",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14；Base 仅含 Snowmass 一山，另三山（Aspen Mountain / Aspen Highlands / Buttermilk）Base 不含；以下规模数字为 Snowmass 本身，非四山合计",
+  "size": {
+   "vertical_ft": 4406,
+   "acres": 3362,
+   "trails": 94,
+   "lifts": 16,
+   "summit_ft": 12510
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.aspensnowmass.com"
+  ]
+ },
+ {
+  "id": "alta|UT",
+  "name": "Alta Ski Area",
+  "blackout": "完整 Ikon 7 天（与 Snowbird 共用），无 blackout；Base 不含；MC 无 blackout",
+  "size": {
+   "vertical_ft": 2538,
+   "acres": 2614,
+   "trails": 118,
+   "lifts": 8,
+   "summit_ft": 11068
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.alta.com"
+  ]
+ },
+ {
+  "id": "snowbird|UT",
+  "name": "Snowbird",
+  "blackout": "完整 Ikon 7 天（与 Alta 共用）无 blackout；Base 5 天（仅 Snowbird）有 blackout：12/26-30、1/16-17、2/13-14；MC 无 blackout",
+  "size": {
+   "vertical_ft": 3240,
+   "acres": 2500,
+   "trails": 169,
+   "summit_ft": 11000
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.snowbird.com"
+  ]
+ },
+ {
+  "id": "solitude|UT",
+  "name": "Solitude Mountain Resort",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2047,
+   "trails": 65,
+   "lifts": 8,
+   "summit_ft": 10035
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.solitudemountain.com"
+  ]
+ },
+ {
+  "id": "brighton|UT",
+  "name": "Brighton",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 1750,
+   "acres": 1050,
+   "trails": 66,
+   "summit_ft": 10750
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.brightonresort.com"
+  ]
+ },
+ {
+  "id": "deervalley|UT",
+  "name": "Deer Valley Resort",
+  "blackout": "完整 Ikon 7 天无 blackout；Base 不含；需预约",
+  "size": {
+   "vertical_ft": 3040,
+   "acres": 4000,
+   "trails": 200
+  },
+  "confidence": "low",
+  "sources": [
+   "https://www.deervalley.com"
+  ]
+ },
+ {
+  "id": "snowbasin|UT",
+  "name": "Snowbasin",
+  "blackout": "完整 Ikon 7 天无 blackout；Base 不含；MC 无 blackout",
+  "size": {
+   "vertical_ft": 3000,
+   "acres": 3000,
+   "trails": 114,
+   "lifts": 13
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.snowbasin.com"
+  ]
+ },
+ {
+  "id": "jacksonhole|WY",
+  "name": "Jackson Hole Mountain Resort",
+  "blackout": "完整 Ikon 7 天无 blackout；Base 不含；需预约；MC 无 blackout但同样需预约",
+  "size": {
+   "vertical_ft": 4139,
+   "acres": 2500,
+   "trails": 133,
+   "lifts": 15,
+   "summit_ft": 10450
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.jacksonhole.com"
+  ]
+ },
+ {
+  "id": "snowyrange|WY",
+  "name": "Snowy Range Ski Area",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 865,
+   "acres": 250,
+   "trails": 27,
+   "lifts": 5,
+   "summit_ft": 9663
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.snowyrangeski.com"
+  ]
+ },
+ {
+  "id": "bigsky|MT",
+  "name": "Big Sky Resort",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14；Lone Peak Tram 任何级别均不含",
+  "size": {
+   "vertical_ft": 4350,
+   "acres": 5850,
+   "trails": 300,
+   "lifts": 38,
+   "summit_ft": 11166
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.bigskyresort.com"
+  ]
+ },
+ {
+  "id": "schweitzer|ID",
+  "name": "Schweitzer",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2400,
+   "acres": 2900,
+   "trails": 92,
+   "lifts": 7,
+   "summit_ft": 6400
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.schweitzer.com"
+  ]
+ },
+ {
+  "id": "sunvalley|ID",
+  "name": "Sun Valley",
+  "blackout": "完整 Ikon 7 天无 blackout；Base 不含；MC 无 blackout",
+  "size": {
+   "vertical_ft": 3400,
+   "acres": 2563,
+   "trails": 121,
+   "lifts": 18,
+   "summit_ft": 9150
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.sunvalley.com"
+  ]
+ },
+ {
+  "id": "tamarack|ID",
+  "name": "Tamarack Resort",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14",
+  "size": {
+   "vertical_ft": 2760,
+   "acres": 1610,
+   "trails": 58,
+   "lifts": 7,
+   "summit_ft": 7660
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.tamarackidaho.com"
+  ]
+ },
+ {
+  "id": "taosvalley|NM",
+  "name": "Taos Ski Valley",
+  "blackout": "Ikon 完整票无 blackout；Base/Session 若包含该雪场则有 blackout：12/26-30、1/16-17、2/13-14；MC 无 blackout",
+  "size": {
+   "vertical_ft": 3281,
+   "acres": 1294,
+   "trails": 110,
+   "lifts": 14,
+   "summit_ft": 12481
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.skitaos.com"
+  ]
+ },
+ {
+  "id": "vail|CO",
+  "name": "Vail",
+  "blackout": "Epic 无 blackout；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）",
+  "size": {
+   "vertical_ft": 3450,
+   "acres": 5317,
+   "trails": 195,
+   "lifts": 31,
+   "summit_ft": 11570
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.vail.com"
+  ]
+ },
+ {
+  "id": "beavercreek|CO",
+  "name": "Beaver Creek",
+  "blackout": "Epic 无 blackout；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）",
+  "size": {
+   "vertical_ft": 3340,
+   "acres": 2082,
+   "trails": 150,
+   "lifts": 25,
+   "summit_ft": 11440
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.beavercreek.com"
+  ]
+ },
+ {
+  "id": "breckenridge|CO",
+  "name": "Breckenridge",
+  "blackout": "Epic / Epic Local 均无 blackout",
+  "size": {
+   "vertical_ft": 3398,
+   "acres": 2908,
+   "trails": 187,
+   "lifts": 34,
+   "summit_ft": 12998
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.breckenridge.com"
+  ]
+ },
+ {
+  "id": "keystone|CO",
+  "name": "Keystone",
+  "blackout": "Epic / Epic Local 均无 blackout",
+  "size": {
+   "vertical_ft": 3128,
+   "acres": 3148,
+   "trails": 128,
+   "lifts": 20,
+   "summit_ft": 12408
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.keystoneresort.com"
+  ]
+ },
+ {
+  "id": "crestedbutte|CO",
+  "name": "Crested Butte",
+  "blackout": "Epic / Epic Local 均无 blackout",
+  "size": {
+   "vertical_ft": 2812,
+   "acres": 1547,
+   "trails": 121,
+   "lifts": 12,
+   "summit_ft": 12162
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.skicb.com"
+  ]
+ },
+ {
+  "id": "telluride|CO",
+  "name": "Telluride",
+  "blackout": "独立雪场（非 Vail 自营）；完整 Epic 最多 7 天，高峰日 blackout：11/27-28、12/26-31、1/16、2/13-14；Epic Local 完全不含",
+  "size": {
+   "vertical_ft": 4425,
+   "acres": 2000,
+   "trails": 148,
+   "lifts": 17,
+   "summit_ft": 13150
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.tellurideskiresort.com"
+  ]
+ },
+ {
+  "id": "parkcity|UT",
+  "name": "Park City",
+  "blackout": "Epic 无 blackout；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）",
+  "size": {
+   "vertical_ft": 3226,
+   "acres": 7300,
+   "trails": 341,
+   "lifts": 41,
+   "summit_ft": 10023
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.parkcitymountain.com"
+  ]
+ },
+ {
+  "id": "heavenly|CA",
+  "name": "Heavenly",
+  "blackout": "Epic 无 blackout；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）；雪场跨加州/内华达州，主门户在加州南湖塔霍一侧",
+  "size": {
+   "vertical_ft": 3500,
+   "acres": 4800,
+   "trails": 97,
+   "lifts": 28,
+   "summit_ft": 10067
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.skiheavenly.com"
+  ]
+ },
+ {
+  "id": "northstar|CA",
+  "name": "Northstar",
+  "blackout": "Epic 无 blackout；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）",
+  "size": {
+   "vertical_ft": 2280,
+   "acres": 3170,
+   "trails": 100,
+   "lifts": 19,
+   "summit_ft": 8610
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.northstarcalifornia.com"
+  ]
+ },
+ {
+  "id": "kirkwood|CA",
+  "name": "Kirkwood",
+  "blackout": "Epic 无 blackout；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）",
+  "size": {
+   "vertical_ft": 2000,
+   "acres": 2300,
+   "trails": 86,
+   "lifts": 13,
+   "summit_ft": 9805
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.kirkwood.com"
+  ]
+ },
+ {
+  "id": "stevenspass|WA",
+  "name": "Stevens Pass",
+  "blackout": "Epic / Epic Local 均无 blackout",
+  "size": {
+   "vertical_ft": 1784,
+   "acres": 1125,
+   "trails": 37,
+   "lifts": 10,
+   "summit_ft": 5845
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.stevenspass.com"
+  ]
+ }
+]

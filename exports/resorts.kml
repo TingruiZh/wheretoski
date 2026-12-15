@@ -312,7 +312,7 @@ Mountain Collective：2 天，无限制日，额外天数 5 折；无需预约�
 旺季拥挤：低 — 达特茅斯学院自营的小雪场，位置偏，假期周末也少有排队
 淡季拥挤：低 — 平日很空，主要是学生和本地人
 建议：周六稍多但仍轻松；可与附近 Whaleback 等 Indy 雪场串联</description><Point><coordinates>-72.0943,43.7879,0</coordinates></Point></Placemark><Placemark><name>Eastman Cross Country</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 26/27 新增)</description><Point><coordinates>-72.118,43.5067,0</coordinates></Point></Placemark><Placemark><name>Franconia Village XC Ski Area</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 26/27 新增)</description><Point><coordinates>-71.753,44.1961,0</coordinates></Point></Placemark><Placemark><name>Great Glen Trails Outdoor Center</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 26/27 新增)</description><Point><coordinates>-71.2225,44.2882,0</coordinates></Point></Placemark><Placemark><name>Jackson XC</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数)</description><Point><coordinates>-71.1845,44.1466,0</coordinates></Point></Placemark><Placemark><name>King Pine</name><styleUrl>#Indy</styleUrl><description>NH — Indy limited (2 天（第 3 天 75 折）; 26/27 升级为正式合作; Base限制日：MLK, 总统日周末, 2/16-2/20/27)
-规模：小
+规模：迷你
 官网：https://www.kingpine.com
 落差(ft)：350
 英亩：48
@@ -1498,4 +1498,312 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
 旺季拥挤：高 — 地处威斯康星/伊利诺伊州界，距芝加哥约 1 小时、密尔沃基约 40 分钟，同时覆盖两大都会区
 淡季拥挤：中
-建议：横跨两大都会区客源，周末与芝加哥假期出行高峰尤其拥挤</description><Point><coordinates>-88.1889,42.5,0</coordinates></Point></Placemark></Folder><Folder><name>落基山</name><Placemark><name>Monarch Mountain</name><styleUrl>#Snow</styleUrl><description>CO — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-106.332,38.5124,0</coordinates></Point></Placemark><Placemark><name>Snow King Mountain</name><styleUrl>#Snow</styleUrl><description>WY — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-110.7609,43.4752,0</coordinates></Point></Placemark></Folder><Folder><name>加拿大东部</name><Placemark><name>Marble Mountain</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-57.8298,48.9489,0</coordinates></Point></Placemark><Placemark><name>Smokey Mountain Ski Club</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-66.9213,52.9785,0</coordinates></Point></Placemark><Placemark><name>Ski Martock</name><styleUrl>#Snow</styleUrl><description>NS — Snow limited (Snow Pass 2 天 + Triple Play)</description><Point><coordinates>-64.165,44.9346,0</coordinates></Point></Placemark><Placemark><name>Blue Mountain</name><styleUrl>#Ikon</styleUrl><description>ON — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-80.3164,44.5017,0</coordinates></Point></Placemark><Placemark><name>Calabogie Peaks Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-76.7869,45.269,0</coordinates></Point></Placemark><Placemark><name>Hardwood Ski and Bike</name><styleUrl>#Indy</styleUrl><description>ON — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 需预约)</description><Point><coordinates>-79.6063,44.5234,0</coordinates></Point></Placemark><Placemark><name>Hockley Valley Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-80.0471,43.9777,0</coordinates></Point></Placemark><Placemark><name>Loch Lomond</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.3469,48.2938,0</coordinates></Point></Placemark><Placemark><name>Mount Baldy Ski Area</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.128,48.526,0</coordinates></Point></Placemark><Placemark><name>Bromont</name><styleUrl>#Multi</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play（2026-27 新增）); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约，实体卡不能直刷，须到售票处凭确认邮件 + 证件办理可充值卡（押金 5 加元）；有夜场)</description><Point><coordinates>-72.638,45.3034,0</coordinates></Point></Placemark><Placemark><name>Camp Fortune</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.8435,45.5108,0</coordinates></Point></Placemark><Placemark><name>Centre Vorlage</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.9382,45.6456,0</coordinates></Point></Placemark><Placemark><name>Destination Owl's Head</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base限制日：圣诞/新年)</description><Point><coordinates>-72.311,45.0587,0</coordinates></Point></Placemark><Placemark><name>Le Massif de Charlevoix</name><styleUrl>#Multi</styleUrl><description>QC — Ikon limited (Ikon 7 天 / Base 5 天); MC limited (2 天免费 + 额外天数 5 折；限制日：无；预约可选（提前 72 小时邮件 mountaincollective@lemassif.com），须到山顶售票处凭卡/确认邮件 + 证件领取可充值卡)</description><Point><coordinates>-70.57,47.286,0</coordinates></Point></Placemark><Placemark><name>Massif du Sud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.4897,46.6215,0</coordinates></Point></Placemark><Placemark><name>Mont Rigaud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.3352,45.4635,0</coordinates></Point></Placemark><Placemark><name>Mont Sutton</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base 部分限制日(12/27-28, 2 月多数周末, 3/1-3/7/27))</description><Point><coordinates>-72.5613,45.1046,0</coordinates></Point></Placemark><Placemark><name>Mont-Edouard</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.2683,48.2025,0</coordinates></Point></Placemark><Placemark><name>Mont-Kanasuta</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-79.399,48.1866,0</coordinates></Point></Placemark><Placemark><name>Mont-Sainte-Anne</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Stoneham 等 RCR 雪场合计 7 天)</description><Point><coordinates>-70.9071,47.075,0</coordinates></Point></Placemark><Placemark><name>Ski Saint-Bruno</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-73.3315,45.5554,0</coordinates></Point></Placemark><Placemark><name>Ski Vallee Bleue</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.206,46.0305,0</coordinates></Point></Placemark><Placemark><name>Sommet Edelweiss</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-75.903,45.573,0</coordinates></Point></Placemark><Placemark><name>Sommet Gabriel</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.095,45.94,0</coordinates></Point></Placemark><Placemark><name>Sommet Morin Heights</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.247,45.893,0</coordinates></Point></Placemark><Placemark><name>Sommet Olympia</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.136,45.9047,0</coordinates></Point></Placemark><Placemark><name>Sommet Saint-Sauveur</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.1589,45.8875,0</coordinates></Point></Placemark><Placemark><name>Stoneham</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Mont-Sainte-Anne 等合计 7 天)</description><Point><coordinates>-71.3744,47.0275,0</coordinates></Point></Placemark><Placemark><name>Tremblant</name><styleUrl>#Ikon</styleUrl><description>QC — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-74.5853,46.2096,0</coordinates></Point></Placemark><Placemark><name>Val d'Irene</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-67.5636,48.4811,0</coordinates></Point></Placemark></Folder></Document></kml>
+建议：横跨两大都会区客源，周末与芝加哥假期出行高峰尤其拥挤</description><Point><coordinates>-88.1889,42.5,0</coordinates></Point></Placemark></Folder><Folder><name>落基山</name><Placemark><name>Arapahoe Basin</name><styleUrl>#Ikon</styleUrl><description>CO — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.arapahoebasin.com
+落差(ft)：2530
+英亩：1428
+雪道：145
+缆车：9
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-105.8717,39.6417,0</coordinates></Point></Placemark><Placemark><name>Aspen Snowmass</name><styleUrl>#Multi</styleUrl><description>CO — Ikon limited (Ikon 7 天（Aspen Mountain / Aspen Highlands / Buttermilk / Snowmass 四山通用）；Base 仅 Snowmass 可用 5 天，另三山 Base 不含；限制日：12/26-30、1/16-17、2/13-14); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)
+规模：超大
+官网：https://www.aspensnowmass.com
+落差(ft)：4406
+英亩：3362
+雪道：94
+缆车：16
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；Base 仅含 Snowmass 一山，另三山（Aspen Mountain / Aspen Highlands / Buttermilk）Base 不含；以下规模数字为 Snowmass 本身，非四山合计</description><Point><coordinates>-106.9513,39.1956,0</coordinates></Point></Placemark><Placemark><name>Beaver Creek</name><styleUrl>#Epic</styleUrl><description>CO — Epic unlimited (Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）)
+规模：超大
+官网：https://www.beavercreek.com
+落差(ft)：3340
+英亩：2082
+雪道：150
+缆车：25
+夜场：无
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）</description><Point><coordinates>-106.517,39.604,0</coordinates></Point></Placemark><Placemark><name>Breckenridge</name><styleUrl>#Epic</styleUrl><description>CO — Epic unlimited (Vail 自营；Epic / Epic Local 均无限次，无限制日)
+规模：超大
+官网：https://www.breckenridge.com
+落差(ft)：3398
+英亩：2908
+雪道：187
+缆车：34
+夜场：无
+限制日：Epic / Epic Local 均无限制日</description><Point><coordinates>-106.067,39.48,0</coordinates></Point></Placemark><Placemark><name>Copper Mountain</name><styleUrl>#Ikon</styleUrl><description>CO — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.coppercolorado.com
+落差(ft)：2738
+英亩：2490
+雪道：140
+缆车：24
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-106.1564,39.5017,0</coordinates></Point></Placemark><Placemark><name>Crested Butte</name><styleUrl>#Epic</styleUrl><description>CO — Epic unlimited (Vail 自营；Epic / Epic Local 均无限次，无限制日)
+规模：超大
+官网：https://www.skicb.com
+落差(ft)：2812
+英亩：1547
+雪道：121
+缆车：12
+夜场：无
+限制日：Epic / Epic Local 均无限制日</description><Point><coordinates>-106.9652,38.8997,0</coordinates></Point></Placemark><Placemark><name>Eldora Mountain Resort</name><styleUrl>#Ikon</styleUrl><description>CO — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：中
+官网：https://www.eldora.com
+落差(ft)：1240
+英亩：680
+雪道：53
+缆车：9
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-105.5836,39.9375,0</coordinates></Point></Placemark><Placemark><name>Keystone</name><styleUrl>#Epic</styleUrl><description>CO — Epic unlimited (Vail 自营；Epic / Epic Local 均无限次，无限制日)
+规模：超大
+官网：https://www.keystoneresort.com
+落差(ft)：3128
+英亩：3148
+雪道：128
+缆车：20
+夜场：无
+限制日：Epic / Epic Local 均无限制日</description><Point><coordinates>-105.954,39.605,0</coordinates></Point></Placemark><Placemark><name>Monarch Mountain</name><styleUrl>#Snow</styleUrl><description>CO — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-106.332,38.5124,0</coordinates></Point></Placemark><Placemark><name>Steamboat</name><styleUrl>#Ikon</styleUrl><description>CO — Ikon unlimited (Ikon 无限次；Base 仅 5 天，且有限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.steamboat.com
+落差(ft)：3668
+英亩：3741
+雪道：170
+缆车：24
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-106.803,40.459,0</coordinates></Point></Placemark><Placemark><name>Telluride</name><styleUrl>#Epic</styleUrl><description>CO — Epic limited (独立雪场，Epic 合作伙伴（非 Vail 自营）；完整 Epic 最多 7 天，高峰日限制日（11/27-28、12/26-31、1/16、2/13-14）；Epic Local / Epic 1-3 日票完全不含)
+规模：超大
+官网：https://www.tellurideskiresort.com
+落差(ft)：4425
+英亩：2000
+雪道：148
+缆车：17
+夜场：无
+限制日：独立雪场（非 Vail 自营）；完整 Epic 最多 7 天，高峰日限制日：11/27-28、12/26-31、1/16、2/13-14；Epic Local 完全不含</description><Point><coordinates>-107.8123,37.9375,0</coordinates></Point></Placemark><Placemark><name>Vail</name><styleUrl>#Epic</styleUrl><description>CO — Epic unlimited (Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）)
+规模：超大
+官网：https://www.vail.com
+落差(ft)：3450
+英亩：5317
+雪道：195
+缆车：31
+夜场：无
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）</description><Point><coordinates>-106.374,39.639,0</coordinates></Point></Placemark><Placemark><name>Winter Park Resort</name><styleUrl>#Ikon</styleUrl><description>CO — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.winterparkresort.com
+落差(ft)：3060
+英亩：3081
+雪道：167
+缆车：23
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-105.7625,39.8869,0</coordinates></Point></Placemark><Placemark><name>Schweitzer</name><styleUrl>#Ikon</styleUrl><description>ID — Ikon unlimited (Ikon 无限次；Base 仅 5 天，且有限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.schweitzer.com
+落差(ft)：2400
+英亩：2900
+雪道：92
+缆车：7
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-116.6226,48.3665,0</coordinates></Point></Placemark><Placemark><name>Sun Valley</name><styleUrl>#Multi</styleUrl><description>ID — Ikon limited (Ikon 7 天；仅限完整 Ikon，Base 不含); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)
+规模：超大
+官网：https://www.sunvalley.com
+落差(ft)：3400
+英亩：2563
+雪道：121
+缆车：18
+夜场：无
+限制日：完整 Ikon 7 天无限制日；Base 不含；MC 无限制日</description><Point><coordinates>-114.3428,43.6806,0</coordinates></Point></Placemark><Placemark><name>Tamarack Resort</name><styleUrl>#Ikon</styleUrl><description>ID — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天；限制日12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.tamarackidaho.com
+落差(ft)：2760
+英亩：1610
+雪道：58
+缆车：7
+夜场：无
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14</description><Point><coordinates>-116.1231,44.6711,0</coordinates></Point></Placemark><Placemark><name>Big Sky Resort</name><styleUrl>#Multi</styleUrl><description>MT — Ikon limited (Ikon 7 天 / Base 5 天；缆车（Lone Peak Tram）任何级别均不含；限制日：12/26-30、1/16-17、2/13-14); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)
+规模：超大
+官网：https://www.bigskyresort.com
+落差(ft)：4350
+英亩：5850
+雪道：300
+缆车：38
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；Lone Peak Tram 任何级别均不含</description><Point><coordinates>-111.421,45.2784,0</coordinates></Point></Placemark><Placemark><name>Taos Ski Valley</name><styleUrl>#Multi</styleUrl><description>NM — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14); MC limited (2 天免费 + 额外天数 5 折；限制日：无；需预约)
+规模：超大
+官网：https://www.skitaos.com
+落差(ft)：3281
+英亩：1294
+雪道：110
+缆车：14
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；MC 无限制日</description><Point><coordinates>-105.4495,36.5947,0</coordinates></Point></Placemark><Placemark><name>Alta Ski Area</name><styleUrl>#Multi</styleUrl><description>UT — Ikon limited (Ikon 7 天（与 Snowbird 共用）；仅限完整 Ikon，Base 不含); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)
+规模：超大
+官网：https://www.alta.com
+落差(ft)：2538
+英亩：2614
+雪道：118
+缆车：8
+夜场：无
+限制日：完整 Ikon 7 天（与 Snowbird 共用），无限制日；Base 不含；MC 无限制日</description><Point><coordinates>-111.6388,40.5893,0</coordinates></Point></Placemark><Placemark><name>Brighton</name><styleUrl>#Ikon</styleUrl><description>UT — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+规模：大
+官网：https://www.brightonresort.com
+落差(ft)：1750
+英亩：1050
+雪道：66
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-111.5833,40.6,0</coordinates></Point></Placemark><Placemark><name>Deer Valley Resort</name><styleUrl>#Ikon</styleUrl><description>UT — Ikon limited (Ikon 7 天；仅限完整 Ikon，Base 不含；官网注明 Ikon 持卡人在 Deer Valley 无限制日；需预约)
+规模：超大
+官网：https://www.deervalley.com
+落差(ft)：3040
+英亩：4000
+雪道：200
+夜场：无
+限制日：完整 Ikon 7 天无限制日；Base 不含；需预约</description><Point><coordinates>-111.4783,40.6374,0</coordinates></Point></Placemark><Placemark><name>Park City</name><styleUrl>#Epic</styleUrl><description>UT — Epic unlimited (Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）)
+规模：超大
+官网：https://www.parkcitymountain.com
+落差(ft)：3226
+英亩：7300
+雪道：341
+缆车：41
+夜场：无
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）</description><Point><coordinates>-111.5094,40.6539,0</coordinates></Point></Placemark><Placemark><name>Snowbasin</name><styleUrl>#Multi</styleUrl><description>UT — Ikon limited (Ikon 7 天；仅限完整 Ikon，Base 不含); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)
+规模：超大
+官网：https://www.snowbasin.com
+落差(ft)：3000
+英亩：3000
+雪道：114
+缆车：13
+夜场：无
+限制日：完整 Ikon 7 天无限制日；Base 不含；MC 无限制日</description><Point><coordinates>-111.8575,41.2161,0</coordinates></Point></Placemark><Placemark><name>Snowbird</name><styleUrl>#Multi</styleUrl><description>UT — Ikon limited (Ikon 7 天（与 Alta 共用）；Base 5 天（仅 Snowbird，不含 Alta）；限制日：12/26-30、1/16-17、2/13-14); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)
+规模：超大
+官网：https://www.snowbird.com
+落差(ft)：3240
+英亩：2500
+雪道：169
+夜场：无
+限制日：完整 Ikon 7 天（与 Alta 共用）无限制日；Base 5 天（仅 Snowbird）有限制日：12/26-30、1/16-17、2/13-14；MC 无限制日</description><Point><coordinates>-111.6564,40.5811,0</coordinates></Point></Placemark><Placemark><name>Solitude Mountain Resort</name><styleUrl>#Ikon</styleUrl><description>UT — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：中
+官网：https://www.solitudemountain.com
+落差(ft)：2047
+雪道：65
+缆车：8
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-111.5917,40.6199,0</coordinates></Point></Placemark><Placemark><name>Grand Targhee Resort</name><styleUrl>#MC</styleUrl><description>WY — MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)</description><Point><coordinates>-110.9597,43.7904,0</coordinates></Point></Placemark><Placemark><name>Jackson Hole Mountain Resort</name><styleUrl>#Multi</styleUrl><description>WY — Ikon limited (Ikon 7 天；仅限完整 Ikon，Base 不含；需预约); MC limited (2 天免费 + 额外天数 5 折；限制日：无；需预约)
+规模：超大
+官网：https://www.jacksonhole.com
+落差(ft)：4139
+英亩：2500
+雪道：133
+缆车：15
+夜场：无
+限制日：完整 Ikon 7 天无限制日；Base 不含；需预约；MC 无限制日但同样需预约</description><Point><coordinates>-110.8275,43.5875,0</coordinates></Point></Placemark><Placemark><name>Snow King Mountain</name><styleUrl>#Snow</styleUrl><description>WY — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-110.7609,43.4752,0</coordinates></Point></Placemark><Placemark><name>Snowy Range Ski Area</name><styleUrl>#Ikon</styleUrl><description>WY — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天；限制日12/26-30、1/16-17、2/13-14)
+规模：小
+官网：https://www.snowyrangeski.com
+落差(ft)：865
+英亩：250
+雪道：27
+缆车：5
+夜场：无
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14</description><Point><coordinates>-106.1833,41.3411,0</coordinates></Point></Placemark></Folder><Folder><name>美国西部</name><Placemark><name>Alyeska Resort</name><styleUrl>#Ikon</styleUrl><description>AK — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+规模：大
+官网：https://www.alyeskaresort.com
+落差(ft)：2500
+雪道：73
+缆车：8
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-149.0983,60.9706,0</coordinates></Point></Placemark><Placemark><name>Big Bear Mountain Resort</name><styleUrl>#Ikon</styleUrl><description>CA — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14（含 Bear Mountain + Snow Summit 两区）)
+规模：中
+官网：https://www.bigbearmountainresort.com
+落差(ft)：1665
+英亩：198
+雪道：24
+缆车：12
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14（Bear Mountain + Snow Summit 两区合称；以下数字可能只反映其中一区，待核实）</description><Point><coordinates>-116.8608,34.2277,0</coordinates></Point></Placemark><Placemark><name>Heavenly</name><styleUrl>#Epic</styleUrl><description>CA — Epic unlimited (Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）；雪场跨加州/内华达州，主要门户在加州南湖塔霍一侧)
+规模：超大
+官网：https://www.skiheavenly.com
+落差(ft)：3500
+英亩：4800
+雪道：97
+缆车：28
+夜场：无
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）；雪场跨加州/内华达州，主门户在加州南湖塔霍一侧</description><Point><coordinates>-119.94,38.9353,0</coordinates></Point></Placemark><Placemark><name>June Mountain</name><styleUrl>#Ikon</styleUrl><description>CA — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：大
+官网：https://www.junemountain.com
+落差(ft)：2545
+英亩：1500
+雪道：41
+缆车：7
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-119.0906,37.7683,0</coordinates></Point></Placemark><Placemark><name>Kirkwood</name><styleUrl>#Epic</styleUrl><description>CA — Epic unlimited (Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）)
+规模：超大
+官网：https://www.kirkwood.com
+落差(ft)：2000
+英亩：2300
+雪道：86
+缆车：13
+夜场：无
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）</description><Point><coordinates>-120.065,38.676,0</coordinates></Point></Placemark><Placemark><name>Mammoth Mountain</name><styleUrl>#Ikon</styleUrl><description>CA — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.mammothmountain.com
+落差(ft)：3100
+英亩：3500
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-119.0325,37.6306,0</coordinates></Point></Placemark><Placemark><name>Northstar</name><styleUrl>#Epic</styleUrl><description>CA — Epic unlimited (Vail 自营；Epic 无限次无限制日；Epic Local 高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）)
+规模：超大
+官网：https://www.northstarcalifornia.com
+落差(ft)：2280
+英亩：3170
+雪道：100
+缆车：19
+夜场：无
+限制日：Epic 无限制日；Epic Local 若包含该雪场则高峰日不可用（11/27-28、12/26-31、1/16、2/13-14）</description><Point><coordinates>-120.125,39.264,0</coordinates></Point></Placemark><Placemark><name>Palisades Tahoe</name><styleUrl>#Ikon</styleUrl><description>CA — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.palisadestahoe.com
+落差(ft)：2850
+英亩：6000
+雪道：270
+缆车：44
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-120.2358,39.1969,0</coordinates></Point></Placemark><Placemark><name>Sierra-at-Tahoe</name><styleUrl>#Ikon</styleUrl><description>CA — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+规模：中
+官网：https://www.sierraattahoe.com
+落差(ft)：2212
+雪道：46
+缆车：12
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-120.0806,38.8002,0</coordinates></Point></Placemark><Placemark><name>Snow Valley</name><styleUrl>#Ikon</styleUrl><description>CA — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日：12/26-30、1/16-17、2/13-14)
+规模：小
+官网：https://www.snow-valley.com
+落差(ft)：1041
+英亩：240
+雪道：29
+缆车：12
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-117.0374,34.2234,0</coordinates></Point></Placemark><Placemark><name>Sugar Bowl</name><styleUrl>#MC</styleUrl><description>CA — MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约)</description><Point><coordinates>-120.3347,39.3028,0</coordinates></Point></Placemark><Placemark><name>Mt. Bachelor</name><styleUrl>#Ikon</styleUrl><description>OR — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+规模：超大
+官网：https://www.mtbachelor.com
+落差(ft)：3365
+英亩：4323
+雪道：101
+缆车：12
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-121.677,44.003,0</coordinates></Point></Placemark><Placemark><name>Crystal Mountain</name><styleUrl>#Ikon</styleUrl><description>WA — Ikon unlimited (Ikon 无限次；Base 仅 5 天，且有限制日：12/26-30、1/16-17、2/13-14)
+规模：大
+官网：https://www.crystalmountainresort.com
+落差(ft)：3100
+雪道：57
+缆车：11
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14</description><Point><coordinates>-121.4833,46.9333,0</coordinates></Point></Placemark><Placemark><name>Stevens Pass</name><styleUrl>#Epic</styleUrl><description>WA — Epic unlimited (Vail 自营；Epic / Epic Local 均无限次，无限制日)
+规模：大
+官网：https://www.stevenspass.com
+落差(ft)：1784
+英亩：1125
+雪道：37
+缆车：10
+夜场：无
+限制日：Epic / Epic Local 均无限制日</description><Point><coordinates>-121.089,47.7447,0</coordinates></Point></Placemark><Placemark><name>The Summit at Snoqualmie</name><styleUrl>#Ikon</styleUrl><description>WA — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+规模：中
+官网：https://www.summitatsnoqualmie.com
+雪道：62
+夜场：无
+限制日：Ikon 完整票无限制日；Base/Session 若包含该雪场则有限制日：12/26-30、1/16-17、2/13-14；由 4 个相连分区组成（Summit West/Central/East、Alpental），规模数字为合并估算，未按分区拆分</description><Point><coordinates>-121.4161,47.4239,0</coordinates></Point></Placemark></Folder><Folder><name>加拿大东部</name><Placemark><name>Marble Mountain</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-57.8298,48.9489,0</coordinates></Point></Placemark><Placemark><name>Smokey Mountain Ski Club</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-66.9213,52.9785,0</coordinates></Point></Placemark><Placemark><name>Ski Martock</name><styleUrl>#Snow</styleUrl><description>NS — Snow limited (Snow Pass 2 天 + Triple Play)</description><Point><coordinates>-64.165,44.9346,0</coordinates></Point></Placemark><Placemark><name>Blue Mountain</name><styleUrl>#Ikon</styleUrl><description>ON — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-80.3164,44.5017,0</coordinates></Point></Placemark><Placemark><name>Calabogie Peaks Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-76.7869,45.269,0</coordinates></Point></Placemark><Placemark><name>Hardwood Ski and Bike</name><styleUrl>#Indy</styleUrl><description>ON — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 需预约)</description><Point><coordinates>-79.6063,44.5234,0</coordinates></Point></Placemark><Placemark><name>Hockley Valley Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-80.0471,43.9777,0</coordinates></Point></Placemark><Placemark><name>Loch Lomond</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.3469,48.2938,0</coordinates></Point></Placemark><Placemark><name>Mount Baldy Ski Area</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.128,48.526,0</coordinates></Point></Placemark><Placemark><name>Bromont</name><styleUrl>#Multi</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play（2026-27 新增）); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约，实体卡不能直刷，须到售票处凭确认邮件 + 证件办理可充值卡（押金 5 加元）；有夜场)</description><Point><coordinates>-72.638,45.3034,0</coordinates></Point></Placemark><Placemark><name>Camp Fortune</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.8435,45.5108,0</coordinates></Point></Placemark><Placemark><name>Centre Vorlage</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.9382,45.6456,0</coordinates></Point></Placemark><Placemark><name>Destination Owl's Head</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base限制日：圣诞/新年)</description><Point><coordinates>-72.311,45.0587,0</coordinates></Point></Placemark><Placemark><name>Le Massif de Charlevoix</name><styleUrl>#Multi</styleUrl><description>QC — Ikon limited (Ikon 7 天 / Base 5 天); MC limited (2 天免费 + 额外天数 5 折；限制日：无；预约可选（提前 72 小时邮件 mountaincollective@lemassif.com），须到山顶售票处凭卡/确认邮件 + 证件领取可充值卡)</description><Point><coordinates>-70.57,47.286,0</coordinates></Point></Placemark><Placemark><name>Massif du Sud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.4897,46.6215,0</coordinates></Point></Placemark><Placemark><name>Mont Rigaud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.3352,45.4635,0</coordinates></Point></Placemark><Placemark><name>Mont Sutton</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base 部分限制日(12/27-28, 2 月多数周末, 3/1-3/7/27))</description><Point><coordinates>-72.5613,45.1046,0</coordinates></Point></Placemark><Placemark><name>Mont-Edouard</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.2683,48.2025,0</coordinates></Point></Placemark><Placemark><name>Mont-Kanasuta</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-79.399,48.1866,0</coordinates></Point></Placemark><Placemark><name>Mont-Sainte-Anne</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Stoneham 等 RCR 雪场合计 7 天)</description><Point><coordinates>-70.9071,47.075,0</coordinates></Point></Placemark><Placemark><name>Ski Saint-Bruno</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-73.3315,45.5554,0</coordinates></Point></Placemark><Placemark><name>Ski Vallee Bleue</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.206,46.0305,0</coordinates></Point></Placemark><Placemark><name>Sommet Edelweiss</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-75.903,45.573,0</coordinates></Point></Placemark><Placemark><name>Sommet Gabriel</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.095,45.94,0</coordinates></Point></Placemark><Placemark><name>Sommet Morin Heights</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.247,45.893,0</coordinates></Point></Placemark><Placemark><name>Sommet Olympia</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.136,45.9047,0</coordinates></Point></Placemark><Placemark><name>Sommet Saint-Sauveur</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.1589,45.8875,0</coordinates></Point></Placemark><Placemark><name>Stoneham</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Mont-Sainte-Anne 等合计 7 天)</description><Point><coordinates>-71.3744,47.0275,0</coordinates></Point></Placemark><Placemark><name>Tremblant</name><styleUrl>#Ikon</styleUrl><description>QC — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-74.5853,46.2096,0</coordinates></Point></Placemark><Placemark><name>Val d'Irene</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-67.5636,48.4811,0</coordinates></Point></Placemark></Folder></Document></kml>

@@ -58,3 +58,7 @@ python scripts/build.py
 - 更新 Google 地图版：按 [exports/gmaps/README.md](exports/gmaps/README.md) 重新导入对应图层
 
 **相关项目**：[OpenSkiMap](https://openskimap.org) / [skimap.org](https://skimap.org) 有全球雪场和雪道的开源地理数据（不含雪票信息）；各雪票官网也有自家雪场地图，但只显示自家雪场。
+
+## 致谢
+
+本项目基于 [zerxusZ/skipass-atlas](https://github.com/zerxusZ/skipass-atlas) 二次开发——东海岸的整体架构、数据格式和网页版/Google 地图导出都是原作者搭建的，这里只是在此基础上继续扩展（中西部雪场等）。感谢原作者的工作。

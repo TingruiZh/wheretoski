@@ -4,14 +4,14 @@
 
 买了 Ikon、Epic、Indy 或者其他雪票，想找个周末去滑雪？在地图上点开任意一座雪场，就能看到这张票在那里怎么用、哪天不能用、几点开门、有没有夜场、会不会很挤。
 
-目前覆盖 **美国东海岸 2026-27 雪季**（缅因到田纳西，100 多个雪场），以后会扩展到全北美。
+目前覆盖 **美国东海岸 + 中西部 2026-27 雪季**（东海岸缅因到田纳西、中西部密歇根/威斯康星/明尼苏达/俄亥俄/印第安纳/密苏里，约 180 个雪场），以后会继续扩展。中西部部分雪场刚核实加入 Ikon/Epic（见下方「收录的雪票」），默认视图仍是东海岸，网页版左侧「地区」筛选里勾选「美国中西部」即可看到。
 
 ## 打开地图
 
 | 版本 | 适合 | 链接 |
 |---|---|---|
-| **Google 地图版** | 手机上直接看、导航过去，不用装任何东西 | [打开 Google 地图](https://www.google.com/maps/d/viewer?mid=1v73g1b2VCTcrjQ8O72NQ3vNLTQ4SbUE) |
 | **网页版** | 按雪票、州、规模、夜场筛选，看热门 Top 20 | `docs/index.html`（开启 GitHub Pages 后可在线打开） |
+| **Google 地图版** | 手机上直接看、导航过去，不用装任何东西 | 本仓库未内置在线链接；按 [exports/gmaps/README.md](exports/gmaps/README.md) 用 `exports/gmaps/*.csv` 自己导入一份 Google My Maps，几分钟搞定 |
 
 ## 每座雪场能看到什么
 
@@ -27,7 +27,9 @@
 
 Ikon、Epic、Indy、Snow Pass、Mountain Collective、SKI3（纽约州 Whiteface / Gore / Belleayre）、Boyne New England、White Mountain Super Pass。
 
-还没收录的其他通票（Freedom Pass、各州儿童护照等）整理在 [research/other-passes.md](research/other-passes.md)。
+中西部目前只核实了 Ikon（5 家正式雪场 + 8 家 Bonus Mountain）和 Epic（10 家）两张票；Mountain Collective、Snow Pass 2026-27 均无中西部成员（Snow Pass 公开计划 2027-28 才扩展到中西部，届时再补），Indy Pass 的中西部核实本轮未做。
+
+还没收录的其他通票（Freedom Pass、各州儿童护照等，仅东海岸范围）整理在 [research/other-passes.md](research/other-passes.md)。
 
 ## 怎么看
 
@@ -37,7 +39,7 @@ Ikon、Epic、Indy、Snow Pass、Mountain Collective、SKI3（纽约州 Whitefac
 
 ## 注意
 
-信息整理自各雪票和雪场官网及公开报道（2026 年 10 月）。很多雪场还没公布 2026-27 雪季的营业时间，暂时用的是上一季的时刻表；繁忙程度是估算。**出发前请以雪场官网为准。**
+信息整理自各雪票和雪场官网及公开报道（东海岸 2026 年 10 月、中西部 2026 年 12 月核实）。很多雪场还没公布 2026-27 雪季的营业时间，暂时用的是上一季的时刻表；繁忙程度是估算。**出发前请以雪场官网为准。**
 
 发现信息有误或想补充雪场，欢迎开 Issue。
 

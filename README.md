@@ -1,4 +1,4 @@
-# SkiPass Atlas
+# wheretoski
 
 **一张地图看清：手上的雪票能去哪些雪场，去之前要知道什么。**
 

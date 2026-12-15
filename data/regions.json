@@ -1,5 +1,5 @@
 {
-  "default": ["us-northeast", "us-midatlantic", "us-southeast"],
+  "default": ["us-northeast", "us-midatlantic", "us-southeast", "us-midwest"],
   "regions": {
     "us-northeast":   {"label": "美国东北",     "states": ["ME", "NH", "VT", "MA", "CT", "RI", "NY"]},
     "us-midatlantic": {"label": "美国中大西洋", "states": ["NJ", "PA", "DE", "MD", "DC", "WV", "VA"]},

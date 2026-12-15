@@ -61,7 +61,8 @@ window.META = {
  "defaultRegions": [
   "us-northeast",
   "us-midatlantic",
-  "us-southeast"
+  "us-southeast",
+  "us-midwest"
  ]
 };
 window.RESORTS = [

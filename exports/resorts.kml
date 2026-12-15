@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>SkiPass Atlas</name><Style id="Ikon"><IconStyle><color>ff00a1e0</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Epic"><IconStyle><color>ffeb6f1f</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Indy"><IconStyle><color>ff6c33d6</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Snow"><IconStyle><color>ff769d0f</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="MC"><IconStyle><color>ffe84870</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="SKI3"><IconStyle><color>ff111111</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Boyne"><IconStyle><color>ff2d52a0</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="WMSP"><IconStyle><color>ffbfaa15</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Multi"><IconStyle><color>ff7f7f7f</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Folder><name>美国东北</name><Placemark><name>Mohawk Mountain</name><styleUrl>#Indy</styleUrl><description>CT — Indy limited (2 天（第 3 天 75 折）)
+<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>SkiPass Atlas</name><Style id="Ikon"><IconStyle><color>ff00a1e0</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Epic"><IconStyle><color>ffeb6f1f</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Indy"><IconStyle><color>ff6c33d6</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Snow"><IconStyle><color>ff769d0f</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="MC"><IconStyle><color>ffe84870</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="SKI3"><IconStyle><color>ff111111</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Boyne"><IconStyle><color>ff2d52a0</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="WMSP"><IconStyle><color>ffbfaa15</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="WR"><IconStyle><color>ff207d3f</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Perfect"><IconStyle><color>ff9c3f9c</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Style id="Multi"><IconStyle><color>ff7f7f7f</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style><Folder><name>美国东北</name><Placemark><name>Mohawk Mountain</name><styleUrl>#Indy</styleUrl><description>CT — Indy limited (2 天（第 3 天 75 折）)
 规模：小
 官网：https://www.mohawkmtn.com
 落差(ft)：650
@@ -1185,7 +1185,10 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：Ikon：无；Ikon Base：12/26-12/30/2026、1/16-1/17/2027、2/13-2/14/2027（官网将 Snowshoe 列入 Base 无限次组，适用该组限制日）。需预约：否
 旺季拥挤：高 — 中大西洋最大的目的地雪场，圣诞-元旦、MLK、Presidents 周住宿爆满，主缆车排队长
 淡季拥挤：低 — 距 DC 约 5 小时、位置偏远，平日非假期人很少
-建议：选 1 月下旬至 3 月平日；周末住山顶村赶第一班缆车</description><Point><coordinates>-79.9939,38.4105,0</coordinates></Point></Placemark><Placemark><name>White Grass Ski Touring</name><styleUrl>#Indy</styleUrl><description>WV — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数)</description><Point><coordinates>-79.4217,39.019,0</coordinates></Point></Placemark><Placemark><name>Winterplace Ski Resort</name><styleUrl>#Indy</styleUrl><description>WV — Indy limited (2 天（第 3 天 75 折）)
+建议：选 1 月下旬至 3 月平日；周末住山顶村赶第一班缆车</description><Point><coordinates>-79.9939,38.4105,0</coordinates></Point></Placemark><Placemark><name>Timberline Mountain</name><styleUrl>#Perfect</styleUrl><description>WV — Perfect unlimited (Perfect Season Pass：三山（Perfect North Slopes / Swiss Valley / Timberline Mountain）通用年卡)
+官网：https://www.timberlinewv.com
+夜场：无
+限制日：无限制日（Perfect Season Pass 自家年卡）</description><Point><coordinates>-79.4819,39.0758,0</coordinates></Point></Placemark><Placemark><name>White Grass Ski Touring</name><styleUrl>#Indy</styleUrl><description>WV — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数)</description><Point><coordinates>-79.4217,39.019,0</coordinates></Point></Placemark><Placemark><name>Winterplace Ski Resort</name><styleUrl>#Indy</styleUrl><description>WV — Indy limited (2 天（第 3 天 75 折）)
 规模：小
 官网：https://www.winterplace.com
 落差(ft)：603
@@ -1245,7 +1248,18 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
 旺季拥挤：中 — 距路易维尔约 1 小时、印第安纳波利斯约 1.5 小时，同时覆盖两州两个都会区但本身地处乡村
 淡季拥挤：低
-建议：两个方向都会区车程都不算短，错峰空间比纯都市型雪场更大</description><Point><coordinates>-86.5122,38.5551,0</coordinates></Point></Placemark><Placemark><name>Boyne Mountain</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+建议：两个方向都会区车程都不算短，错峰空间比纯都市型雪场更大</description><Point><coordinates>-86.5122,38.5551,0</coordinates></Point></Placemark><Placemark><name>Perfect North Slopes</name><styleUrl>#Perfect</styleUrl><description>IN — Perfect unlimited (Perfect Season Pass：三山（Perfect North Slopes / Swiss Valley / Timberline Mountain）通用年卡)
+官网：https://www.perfectnorth.com
+夜场：无
+限制日：无限制日（Perfect Season Pass 自家年卡）</description><Point><coordinates>-84.8914,39.1072,0</coordinates></Point></Placemark><Placemark><name>Alpine Valley Resort</name><styleUrl>#WR</styleUrl><description>MI — WR unlimited (Wisconsin Resorts 旗下雪场通用年卡（非传统多雪场联票，同集团各雪场通用）)
+规模：小
+官网：https://www.skialpinevalley.com
+落差(ft)：300
+英亩：100
+雪道：25
+缆车：11
+夜场：无
+限制日：无限制日（自家年卡，非传统多雪场联票）；与俄亥俄州/威斯康星州同名雪场为不同雪场</description><Point><coordinates>-83.523,42.649,0</coordinates></Point></Placemark><Placemark><name>Boyne Mountain</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
 规模：中
 官网：https://www.boynemountain.com
 落差(ft)：500
@@ -1268,7 +1282,15 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14
 旺季拥挤：中 — 距大急流城约 1.5 小时，西密歇根区域型雪场
 淡季拥挤：低
-建议：Bonus Mountain 仅 2 天免费额度，用完后与 Ikon 无关，需查当地票价</description><Point><coordinates>-85.725,44.2497,0</coordinates></Point></Placemark><Placemark><name>Mt. Brighton</name><styleUrl>#Epic</styleUrl><description>MI — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+建议：Bonus Mountain 仅 2 天免费额度，用完后与 Ikon 无关，需查当地票价</description><Point><coordinates>-85.725,44.2497,0</coordinates></Point></Placemark><Placemark><name>Crystal Mountain</name><styleUrl>#Indy</styleUrl><description>MI — Indy limited (2 天（第 3 天 75 折，Indy+ 无限制日）；与华盛顿州同名雪场无关)
+规模：小
+官网：https://www.crystalmountain.com
+落差(ft)：314
+英亩：103
+雪道：58
+缆车：8
+夜场：无
+限制日：Indy 2 天（第 3 天 75 折），Indy+ 无限制日；与华盛顿州同名雪场为不同雪场</description><Point><coordinates>-85.992,44.52,0</coordinates></Point></Placemark><Placemark><name>Mt. Brighton</name><styleUrl>#Epic</styleUrl><description>MI — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
 规模：小
 官网：https://www.mtbrighton.com
 落差(ft)：230
@@ -1280,7 +1302,37 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
 旺季拥挤：高 — 距底特律约 45 分钟，邻近安娜堡/兰辛/弗林特，东南密歇根经典日滑雪场
 淡季拥挤：中
-建议：26-27 雪季具体开业日期和时刻表官网尚未公布，出行前请复核</description><Point><coordinates>-83.813,42.5411,0</coordinates></Point></Placemark><Placemark><name>Snowriver Mountain Resort</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon）)
+建议：26-27 雪季具体开业日期和时刻表官网尚未公布，出行前请复核</description><Point><coordinates>-83.813,42.5411,0</coordinates></Point></Placemark><Placemark><name>Mt. Holly</name><styleUrl>#WR</styleUrl><description>MI — WR unlimited (Wisconsin Resorts 旗下雪场通用年卡（非传统多雪场联票，同集团各雪场通用）)
+规模：小
+官网：https://www.skimtholly.com
+落差(ft)：350
+英亩：100
+雪道：20
+缆车：13
+夜场：无
+限制日：无限制日（自家年卡）</description><Point><coordinates>-83.565,42.831,0</coordinates></Point></Placemark><Placemark><name>Nub's Nob</name><styleUrl>#Indy</styleUrl><description>MI — Indy limited (2 天（第 3 天 75 折）)
+规模：中
+官网：https://www.nubsnob.com
+落差(ft)：427
+英亩：248
+雪道：53
+缆车：9
+夜场：无
+限制日：Indy 2 天（第 3 天 75 折）；具体限制日未逐一核实，以 Indy 官网当季为准</description><Point><coordinates>-84.903,45.47,0</coordinates></Point></Placemark><Placemark><name>Pine Knob Ski Resort</name><styleUrl>#WR</styleUrl><description>MI — WR unlimited (Wisconsin Resorts 旗下雪场通用年卡（非传统多雪场联票，同集团各雪场通用）)
+规模：小
+官网：https://www.skipineknob.com
+落差(ft)：300
+雪道：17
+缆车：12
+夜场：无
+限制日：无限制日（自家年卡）</description><Point><coordinates>-83.367,42.742,0</coordinates></Point></Placemark><Placemark><name>Schuss Mountain at Shanty Creek</name><styleUrl>#Indy</styleUrl><description>MI — Indy limited (2 天（第 3 天 75 折）；官方名独立雪场为 Schuss Mountain，隶属 Shanty Creek Resorts)
+规模：小
+官网：https://www.shantycreek.com/venue/schuss-mountain/
+落差(ft)：450
+雪道：42
+缆车：8
+夜场：无
+限制日：Indy 2 天（第 3 天 75 折）</description><Point><coordinates>-85.18,44.92,0</coordinates></Point></Placemark><Placemark><name>Snowriver Mountain Resort</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon）)
 规模：中
 官网：https://www.snowriver.com
 落差(ft)：538
@@ -1292,7 +1344,15 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon）
 旺季拥挤：低 — 密歇根上半岛偏远位置（距明尼阿波利斯约 200 英里、德卢斯约 110 英里），以周末/度假客为主，非通勤型雪场
 淡季拥挤：低
-建议：26-27 雪季新加入 Ikon 的全量雪场，首年可能吸引更多 Ikon 持卡人，建议提前确认两个分区（原 Indianhead / Blackjack）各自开放情况</description><Point><coordinates>-89.9708,46.5,0</coordinates></Point></Placemark><Placemark><name>The Highlands</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+建议：26-27 雪季新加入 Ikon 的全量雪场，首年可能吸引更多 Ikon 持卡人，建议提前确认两个分区（原 Indianhead / Blackjack）各自开放情况</description><Point><coordinates>-89.9708,46.5,0</coordinates></Point></Placemark><Placemark><name>Swiss Valley</name><styleUrl>#Perfect</styleUrl><description>MI — Perfect unlimited (Perfect Season Pass：三山（Perfect North Slopes / Swiss Valley / Timberline Mountain）通用年卡；2025-26 起由 Perfect North Slopes 运营)
+规模：迷你
+官网：https://www.skiswissvalley.com
+落差(ft)：225
+英亩：60
+雪道：12
+缆车：7
+夜场：无
+限制日：无限制日（Perfect Season Pass 自家年卡）；2025-26 起由 Perfect North Slopes 运营</description><Point><coordinates>-85.827,41.954,0</coordinates></Point></Placemark><Placemark><name>The Highlands</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
 规模：中
 官网：https://www.highlandsharborsprings.com
 落差(ft)：552
@@ -1304,7 +1364,15 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14
 旺季拥挤：中 — 与 Boyne Mountain 同属 Boyne 度假村群（相距约 1.5 小时），度假客为主
 淡季拥挤：低
-建议：官网曾用名 Boyne Highlands，现用 highlandsharborsprings.com；出行前确认最新营业时间</description><Point><coordinates>-84.932,45.4693,0</coordinates></Point></Placemark><Placemark><name>Afton Alps</name><styleUrl>#Epic</styleUrl><description>MN — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+建议：官网曾用名 Boyne Highlands，现用 highlandsharborsprings.com；出行前确认最新营业时间</description><Point><coordinates>-84.932,45.4693,0</coordinates></Point></Placemark><Placemark><name>Treetops Resort</name><styleUrl>#Indy</styleUrl><description>MI — Indy limited (2 天（第 3 天 75 折）)
+规模：小
+官网：https://www.treetops.com
+落差(ft)：225
+英亩：80
+雪道：25
+缆车：4
+夜场：无
+限制日：Indy 2 天（第 3 天 75 折）</description><Point><coordinates>-84.589,45.033,0</coordinates></Point></Placemark><Placemark><name>Afton Alps</name><styleUrl>#Epic</styleUrl><description>MN — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
 规模：中
 官网：https://www.aftonalps.com
 落差(ft)：350

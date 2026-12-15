@@ -1,0 +1,150 @@
+[
+ {
+  "id": "nubsnob|MI",
+  "name": "Nub's Nob",
+  "blackout": "Indy 2 天（第 3 天 75 折）；具体 blackout 未逐一核实，以 Indy 官网当季为准",
+  "size": {
+   "vertical_ft": 427,
+   "acres": 248,
+   "trails": 53,
+   "lifts": 9
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.indyskipass.com/our-resorts/nubs-nob-0",
+   "https://en.wikipedia.org/wiki/Nub%27s_Nob"
+  ]
+ },
+ {
+  "id": "schussatshantycreek|MI",
+  "name": "Schuss Mountain at Shanty Creek",
+  "blackout": "Indy 2 天（第 3 天 75 折）",
+  "size": {
+   "vertical_ft": 450,
+   "trails": 42,
+   "lifts": 8,
+   "summit_ft": 1125
+  },
+  "confidence": "low",
+  "sources": [
+   "https://www.indyskipass.com/our-resorts/schuss-mountain-at-shanty-creek"
+  ]
+ },
+ {
+  "id": "crystal|MI",
+  "name": "Crystal Mountain",
+  "blackout": "Indy 2 天（第 3 天 75 折），Indy+ 无 blackout；与华盛顿州同名雪场为不同雪场",
+  "size": {
+   "vertical_ft": 314,
+   "acres": 103,
+   "trails": 58,
+   "lifts": 8,
+   "summit_ft": 1132
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Crystal_Mountain_(Michigan)",
+   "https://www.skimag.com/ski-resort-life/crystal-mountain-michigan-indy-pass/"
+  ]
+ },
+ {
+  "id": "treetops|MI",
+  "name": "Treetops Resort",
+  "blackout": "Indy 2 天（第 3 天 75 折）",
+  "size": {
+   "vertical_ft": 225,
+   "acres": 80,
+   "trails": 25,
+   "lifts": 4,
+   "summit_ft": 1345
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.stormskiing.com/p/indy-pass-adds-nubs-nob-marquette"
+  ]
+ },
+ {
+  "id": "alpinevalley|MI",
+  "name": "Alpine Valley Resort",
+  "blackout": "无 blackout（自家年卡，非传统多雪场联票）；与俄亥俄州/威斯康星州同名雪场为不同雪场",
+  "size": {
+   "vertical_ft": 300,
+   "acres": 100,
+   "trails": 25,
+   "lifts": 11,
+   "summit_ft": 1210
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpine_Valley_Ski_Area",
+   "https://www.stormskiing.com/p/michigan-based-wisconsin-resorts"
+  ]
+ },
+ {
+  "id": "pineknob|MI",
+  "name": "Pine Knob Ski Resort",
+  "blackout": "无 blackout（自家年卡）",
+  "size": {
+   "vertical_ft": 300,
+   "trails": 17,
+   "lifts": 12,
+   "summit_ft": 1201
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.stormskiing.com/p/michigan-based-wisconsin-resorts"
+  ]
+ },
+ {
+  "id": "holly|MI",
+  "name": "Mt. Holly",
+  "blackout": "无 blackout（自家年卡）",
+  "size": {
+   "vertical_ft": 350,
+   "acres": 100,
+   "trails": 20,
+   "lifts": 13,
+   "summit_ft": 1115
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.stormskiing.com/p/michigan-based-wisconsin-resorts"
+  ]
+ },
+ {
+  "id": "perfectnorthslopes|IN",
+  "name": "Perfect North Slopes",
+  "blackout": "无 blackout（Perfect Season Pass 自家年卡）",
+  "size": {},
+  "confidence": "low",
+  "sources": [
+   "https://www.perfectnorth.com"
+  ]
+ },
+ {
+  "id": "swissvalley|MI",
+  "name": "Swiss Valley",
+  "blackout": "无 blackout（Perfect Season Pass 自家年卡）；2025-26 起由 Perfect North Slopes 运营",
+  "size": {
+   "vertical_ft": 225,
+   "acres": 60,
+   "trails": 12,
+   "lifts": 7,
+   "summit_ft": 1200
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.powder.com/news/perfect-north-slopes-operate-swiss-valley"
+  ]
+ },
+ {
+  "id": "timberline|WV",
+  "name": "Timberline Mountain",
+  "blackout": "无 blackout（Perfect Season Pass 自家年卡）",
+  "size": {},
+  "confidence": "low",
+  "sources": [
+   "https://www.perfectnorth.com"
+  ]
+ }
+]

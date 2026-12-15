@@ -1009,5 +1009,45 @@
 "access": "limited",
 "note": "2 天（第 3 天 75 折）",
 "base_excluded": false
+},
+{
+"name": "Nub's Nob",
+"state": "MI",
+"lat": 45.470,
+"lng": -84.903,
+"pass": "Indy",
+"access": "limited",
+"note": "2 天（第 3 天 75 折）",
+"base_excluded": false
+},
+{
+"name": "Schuss Mountain at Shanty Creek",
+"state": "MI",
+"lat": 44.920,
+"lng": -85.180,
+"pass": "Indy",
+"access": "limited",
+"note": "2 天（第 3 天 75 折）；官方名独立雪场为 Schuss Mountain，隶属 Shanty Creek Resorts",
+"base_excluded": false
+},
+{
+"name": "Crystal Mountain",
+"state": "MI",
+"lat": 44.520,
+"lng": -85.992,
+"pass": "Indy",
+"access": "limited",
+"note": "2 天（第 3 天 75 折，Indy+ 无 blackout）；与华盛顿州同名雪场无关",
+"base_excluded": false
+},
+{
+"name": "Treetops Resort",
+"state": "MI",
+"lat": 45.033,
+"lng": -84.589,
+"pass": "Indy",
+"access": "limited",
+"note": "2 天（第 3 天 75 折）",
+"base_excluded": false
 }
 ]

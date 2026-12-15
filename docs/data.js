@@ -48,6 +48,18 @@ window.META = {
    "short": "White Mtn",
    "color": "#15aabf",
    "url": "https://www.brettonwoods.com/experiences/alpine-ski/pass-benefits/"
+  },
+  "WR": {
+   "name": "Wisconsin Resorts Pass",
+   "short": "WR",
+   "color": "#3f7d20",
+   "url": "https://www.skialpinevalley.com"
+  },
+  "Perfect": {
+   "name": "Perfect Season Pass",
+   "short": "Perfect",
+   "color": "#9c3f9c",
+   "url": "https://www.perfectnorth.com"
   }
  },
  "regions": {
@@ -105,11 +117,11 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 1600,
     "label": "小",
-    "score": 26.6
+    "score": 26.4
    },
    "website": "https://www.mohawkmtn.com"
   },
-  "rank": 104
+  "rank": 105
  },
  {
   "id": "mountsouthington|CT",
@@ -147,11 +159,11 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 525,
     "label": "迷你",
-    "score": 14.5
+    "score": 14.4
    },
    "website": "https://www.mountsouthington.com"
   },
-  "rank": 134
+  "rank": 140
  },
  {
   "id": "powderridge|CT",
@@ -189,11 +201,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 720,
     "label": "小",
-    "score": 21.4
+    "score": 21.3
    },
    "website": "https://www.powderridgepark.com"
   },
-  "rank": 124
+  "rank": 128
  },
  {
   "id": "berkshireeast|MA",
@@ -231,11 +243,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 1840,
     "label": "中",
-    "score": 45.2
+    "score": 44.9
    },
    "website": "https://www.berkshireeast.com"
   },
-  "rank": 90
+  "rank": 91
  },
  {
   "id": "bluehills|MA",
@@ -277,7 +289,7 @@ window.RESORTS = [
    },
    "website": "https://www.bluehillsboston.com"
   },
-  "rank": 129
+  "rank": 134
  },
  {
   "id": "bousquet|MA",
@@ -315,11 +327,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 1818,
     "label": "小",
-    "score": 29.8
+    "score": 29.6
    },
    "website": "https://www.bousquetmountain.com"
   },
-  "rank": 87
+  "rank": 88
  },
  {
   "id": "catamount|MA",
@@ -357,11 +369,11 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 2000,
     "label": "中",
-    "score": 41.1
+    "score": 40.9
    },
    "website": "https://www.catamountski.com"
   },
-  "rank": 92
+  "rank": 93
  },
  {
   "id": "jiminypeak|MA",
@@ -405,7 +417,7 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 2380,
     "label": "中",
-    "score": 44.2
+    "score": 43.9
    },
    "website": "https://www.jiminypeak.com"
   },
@@ -453,11 +465,11 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 1800,
     "label": "小",
-    "score": 27.8
+    "score": 27.6
    },
    "website": "https://www.skibutternut.com"
   },
-  "rank": 110
+  "rank": 112
  },
  {
   "id": "bethelvillagetrails|ME",
@@ -512,11 +524,11 @@ window.RESORTS = [
     "lifts": 2,
     "summit_ft": 3200,
     "label": "小",
-    "score": 27.3
+    "score": 27.1
    },
    "website": "https://www.skibigmoose.com"
   },
-  "rank": 156
+  "rank": 162
  },
  {
   "id": "bigrock|ME",
@@ -554,11 +566,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 1590,
     "label": "小",
-    "score": 30.6
+    "score": 30.4
    },
    "website": "https://www.bigrockmaine.com"
   },
-  "rank": 120
+  "rank": 124
  },
  {
   "id": "blackofmaine|ME",
@@ -596,7 +608,7 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 2280,
     "label": "中",
-    "score": 59.8
+    "score": 59.5
    },
    "website": "https://www.skiblackmountain.org"
   },
@@ -638,11 +650,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 1070,
     "label": "小",
-    "score": 22.7
+    "score": 22.5
    },
    "website": "https://www.camdensnowbowl.com"
   },
-  "rank": 107
+  "rank": 108
  },
  {
   "id": "cartersxc|ME",
@@ -714,11 +726,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 495,
     "label": "小",
-    "score": 16.0
+    "score": 15.9
    },
    "website": "https://www.lostvalleyski.com"
   },
-  "rank": 142
+  "rank": 148
  },
  {
   "id": "abram|ME",
@@ -756,7 +768,7 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 1990,
     "label": "中",
-    "score": 55.6
+    "score": 55.4
    },
    "website": "https://www.mtabram.com"
   },
@@ -821,11 +833,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 1900,
     "label": "中",
-    "score": 49.1
+    "score": 48.8
    },
    "website": "https://www.pleasantmountain.com"
   },
-  "rank": 83
+  "rank": 84
  },
  {
   "id": "quarryroadtrails|ME",
@@ -897,7 +909,7 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 4120,
     "label": "大",
-    "score": 85.9
+    "score": 85.4
    },
    "website": "https://www.saddlebackmaine.com"
   },
@@ -951,7 +963,7 @@ window.RESORTS = [
     "lifts": 15,
     "summit_ft": 4237,
     "label": "超大",
-    "score": 184.5
+    "score": 184.0
    },
    "website": "https://www.sugarloaf.com"
   },
@@ -1005,7 +1017,7 @@ window.RESORTS = [
     "lifts": 15,
     "summit_ft": 3140,
     "label": "超大",
-    "score": 135.8
+    "score": 135.4
    },
    "website": "https://www.sundayriver.com"
   },
@@ -1047,7 +1059,7 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 2350,
     "label": "中",
-    "score": 69.6
+    "score": 69.2
    },
    "website": "https://www.attitash.com"
   },
@@ -1089,11 +1101,11 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 3303,
     "label": "中",
-    "score": 42.5
+    "score": 42.2
    },
    "website": "https://www.blackmt.com"
   },
-  "rank": 95
+  "rank": 96
  },
  {
   "id": "brettonwoods|NH",
@@ -1130,7 +1142,7 @@ window.RESORTS = [
     "trails": 63,
     "lifts": 10,
     "summit_ft": 3100,
-    "score": 71.0,
+    "score": 70.7,
     "label": "中"
    },
    "base_lat": 44.2582,
@@ -1182,7 +1194,7 @@ window.RESORTS = [
     "lifts": 10,
     "summit_ft": 4080,
     "label": "大",
-    "score": 88.2
+    "score": 87.7
    },
    "website": "https://www.cannonmt.com"
   },
@@ -1236,7 +1248,7 @@ window.RESORTS = [
     "lifts": 7,
     "summit_ft": 2000,
     "label": "中",
-    "score": 50.5
+    "score": 50.2
    },
    "website": "https://www.cranmore.com"
   },
@@ -1278,11 +1290,11 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 2066,
     "label": "小",
-    "score": 29.3
+    "score": 29.1
    },
    "website": "https://www.crotchedmtn.com"
   },
-  "rank": 111
+  "rank": 113
  },
  {
   "id": "dartmouthskiway|NH",
@@ -1320,11 +1332,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 1680,
     "label": "小",
-    "score": 30.6
+    "score": 30.4
    },
    "website": "https://dartmouthskiway.com"
   },
-  "rank": 112
+  "rank": 114
  },
  {
   "id": "eastmancrosscountry|NH",
@@ -1430,11 +1442,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 850,
     "label": "迷你",
-    "score": 15.0
+    "score": 14.9
    },
    "website": "https://www.kingpine.com"
   },
-  "rank": 140
+  "rank": 146
  },
  {
   "id": "loon|NH",
@@ -1478,7 +1490,7 @@ window.RESORTS = [
     "lifts": 13,
     "summit_ft": 3050,
     "label": "大",
-    "score": 81.7
+    "score": 81.2
    },
    "website": "https://www.loonmtn.com"
   },
@@ -1524,7 +1536,7 @@ window.RESORTS = [
    },
    "website": "https://www.mcintyreskiarea.com"
   },
-  "rank": 151
+  "rank": 157
  },
  {
   "id": "mountsunapee|NH",
@@ -1562,7 +1574,7 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 2743,
     "label": "中",
-    "score": 62.6
+    "score": 62.3
    },
    "website": "https://www.mountsunapee.com"
   },
@@ -1604,11 +1616,11 @@ window.RESORTS = [
     "lifts": 11,
     "summit_ft": 1460,
     "label": "小",
-    "score": 28.7
+    "score": 28.5
    },
    "website": "https://www.patspeak.com"
   },
-  "rank": 103
+  "rank": 104
  },
  {
   "id": "ragged|NH",
@@ -1646,7 +1658,7 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 2286,
     "label": "中",
-    "score": 55.2
+    "score": 54.9
    },
    "website": "https://www.raggedmountainresort.com"
   },
@@ -1688,11 +1700,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 2149,
     "label": "中",
-    "score": 50.8
+    "score": 50.4
    },
    "website": "https://www.skitenney.com"
   },
-  "rank": 98
+  "rank": 99
  },
  {
   "id": "veteransmemorialrecreation|NH",
@@ -1730,10 +1742,10 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 1004,
     "label": "小",
-    "score": 32.1
+    "score": 32.0
    }
   },
-  "rank": 135
+  "rank": 141
  },
  {
   "id": "watervillevalley|NH",
@@ -1777,7 +1789,7 @@ window.RESORTS = [
     "lifts": 10,
     "summit_ft": 3840,
     "label": "中",
-    "score": 67.8
+    "score": 67.4
    },
    "website": "https://www.waterville.com"
   },
@@ -1819,11 +1831,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 1800,
     "label": "小",
-    "score": 28.0
+    "score": 27.8
    },
    "website": "https://www.whaleback.com"
   },
-  "rank": 122
+  "rank": 126
  },
  {
   "id": "wildcat|NH",
@@ -1861,7 +1873,7 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 4062,
     "label": "中",
-    "score": 60.1
+    "score": 59.6
    },
    "website": "https://www.skiwildcat.com"
   },
@@ -1909,7 +1921,7 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 3429,
     "label": "中",
-    "score": 56.0
+    "score": 55.7
    },
    "website": "https://www.belleayre.com"
   },
@@ -1951,11 +1963,11 @@ window.RESORTS = [
     "lifts": 7,
     "summit_ft": null,
     "label": "小",
-    "score": 32.7
+    "score": 32.6
    },
    "website": "https://www.buffaloskicenter.com"
   },
-  "rank": 91
+  "rank": 92
  },
  {
   "id": "cazenovia|NY",
@@ -1993,11 +2005,11 @@ window.RESORTS = [
     "lifts": 2,
     "summit_ft": 1460,
     "label": "小",
-    "score": 17.6
+    "score": 17.5
    },
    "website": "https://www.skicaz.com"
   },
-  "rank": 118
+  "rank": 122
  },
  {
   "id": "dryhill|NY",
@@ -2035,11 +2047,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": null,
     "label": "迷你",
-    "score": 12.1
+    "score": 12.0
    },
    "website": "https://www.skidryhill.com"
   },
-  "rank": 144
+  "rank": 150
  },
  {
   "id": "garnethillxc|NY",
@@ -2100,7 +2112,7 @@ window.RESORTS = [
     "lifts": 14,
     "summit_ft": 3600,
     "label": "大",
-    "score": 105.7
+    "score": 105.2
    },
    "website": "https://www.goremountain.com"
   },
@@ -2142,7 +2154,7 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 2100,
     "label": "中",
-    "score": 49.2
+    "score": 49.0
    },
    "website": "https://www.greekpeak.net"
   },
@@ -2184,11 +2196,11 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 2260,
     "label": "中",
-    "score": 42.2
+    "score": 42.1
    },
    "website": "https://www.holimont.com"
   },
-  "rank": 97
+  "rank": 98
  },
  {
   "id": "holiday|NY",
@@ -2226,11 +2238,11 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 1550,
     "label": "小",
-    "score": 16.6
+    "score": 16.5
    },
    "website": "https://www.skiholidaymtn.com"
   },
-  "rank": 147
+  "rank": 153
  },
  {
   "id": "hunthollow|NY",
@@ -2268,11 +2280,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 2030,
     "label": "小",
-    "score": 25.8
+    "score": 25.6
    },
    "website": "https://www.hunthollow.com"
   },
-  "rank": 113
+  "rank": 115
  },
  {
   "id": "hunter|NY",
@@ -2310,7 +2322,7 @@ window.RESORTS = [
     "lifts": 13,
     "summit_ft": 3200,
     "label": "中",
-    "score": 67.7
+    "score": 67.3
    },
    "website": "https://www.huntermtn.com"
   },
@@ -2352,11 +2364,11 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 1700,
     "label": "小",
-    "score": 32.8
+    "score": 32.6
    },
    "website": "https://www.kissingbridge.com"
   },
-  "rank": 157
+  "rank": 163
  },
  {
   "id": "mapleridge|NY",
@@ -2398,7 +2410,7 @@ window.RESORTS = [
    },
    "website": "https://www.mapleskiridge.com"
   },
-  "rank": 130
+  "rank": 135
  },
  {
   "id": "vanhoevenberg|NY",
@@ -2453,11 +2465,11 @@ window.RESORTS = [
     "lifts": 1,
     "summit_ft": 2090,
     "label": "迷你",
-    "score": 8.2
+    "score": 8.1
    },
    "website": "https://saranaclakeny.gov/mt-pisgah"
   },
-  "rank": 154
+  "rank": 160
  },
  {
   "id": "oak|NY",
@@ -2495,11 +2507,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 2400,
     "label": "小",
-    "score": 21.1
+    "score": 20.9
    },
    "website": "https://www.oakmountainski.com"
   },
-  "rank": 141
+  "rank": 147
  },
  {
   "id": "osceolatughillxc|NY",
@@ -2554,11 +2566,11 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 1800,
     "label": "小",
-    "score": 23.2
+    "score": 23.1
    },
    "website": "https://www.pknpk.com"
   },
-  "rank": 108
+  "rank": 109
  },
  {
   "id": "plattekill|NY",
@@ -2596,11 +2608,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 3500,
     "label": "小",
-    "score": 37.5
+    "score": 37.2
    },
    "website": "https://www.plattekill.com"
   },
-  "rank": 105
+  "rank": 106
  },
  {
   "id": "scottscobblenordic|NY",
@@ -2655,11 +2667,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 1200,
     "label": "迷你",
-    "score": 9.1
+    "score": 9.0
    },
    "website": "https://www.skiskan.com"
   },
-  "rank": 149
+  "rank": 155
  },
  {
   "id": "snowridge|NY",
@@ -2697,11 +2709,11 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 1850,
     "label": "小",
-    "score": 29.5
+    "score": 29.4
    },
    "website": "https://www.snowridge.com"
   },
-  "rank": 93
+  "rank": 94
  },
  {
   "id": "swain|NY",
@@ -2739,11 +2751,11 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 1970,
     "label": "小",
-    "score": 30.9
+    "score": 30.8
    },
    "website": "https://www.swain.com"
   },
-  "rank": 101
+  "rank": 102
  },
  {
   "id": "titus|NY",
@@ -2781,7 +2793,7 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 2025,
     "label": "中",
-    "score": 58.5
+    "score": 58.3
    },
    "website": "https://www.titusmountain.com"
   },
@@ -2823,11 +2835,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 1470,
     "label": "小",
-    "score": 35.7
+    "score": 35.4
    },
    "website": "https://www.westmountain.com"
   },
-  "rank": 99
+  "rank": 100
  },
  {
   "id": "whiteface|NY",
@@ -2877,7 +2889,7 @@ window.RESORTS = [
     "lifts": 11,
     "summit_ft": 4650,
     "label": "大",
-    "score": 102.7
+    "score": 101.8
    },
    "website": "https://www.whiteface.com"
   },
@@ -2919,7 +2931,7 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 3150,
     "label": "中",
-    "score": 70.1
+    "score": 69.7
    },
    "website": "https://www.boltonvalley.com"
   },
@@ -2961,7 +2973,7 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 3267,
     "label": "中",
-    "score": 60.3
+    "score": 59.8
    },
    "website": "https://skiburke.com"
   },
@@ -3020,7 +3032,7 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 3968,
     "label": "大",
-    "score": 84.4
+    "score": 83.9
    },
    "website": "https://www.jaypeakresort.com"
   },
@@ -3062,7 +3074,7 @@ window.RESORTS = [
     "lifts": 21,
     "summit_ft": 4241,
     "label": "超大",
-    "score": 183.6
+    "score": 183.1
    },
    "website": "https://www.killington.com"
   },
@@ -3104,7 +3116,7 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 2850,
     "label": "中",
-    "score": 52.7
+    "score": 52.4
    },
    "website": "https://www.magicmtn.com"
   },
@@ -3146,11 +3158,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 2720,
     "label": "小",
-    "score": 30.1
+    "score": 29.9
    },
    "website": "https://www.middleburysnowbowl.com"
   },
-  "rank": 88
+  "rank": 89
  },
  {
   "id": "mountsnow|VT",
@@ -3188,7 +3200,7 @@ window.RESORTS = [
     "lifts": 19,
     "summit_ft": 3600,
     "label": "大",
-    "score": 91.2
+    "score": 90.9
    },
    "website": "https://www.mountsnow.com"
   },
@@ -3230,7 +3242,7 @@ window.RESORTS = [
     "lifts": 20,
     "summit_ft": 3344,
     "label": "大",
-    "score": 116.3
+    "score": 115.8
    },
    "website": "https://www.okemo.com"
   },
@@ -3289,11 +3301,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 1200,
     "label": "小",
-    "score": 26.5
+    "score": 26.4
    },
    "website": "https://www.saskadenasix.com"
   },
-  "rank": 114
+  "rank": 116
  },
  {
   "id": "sleepyhollow|VT",
@@ -3348,7 +3360,7 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 3640,
     "label": "大",
-    "score": 85.2
+    "score": 84.5
    },
    "website": "https://www.smuggs.com"
   },
@@ -3390,7 +3402,7 @@ window.RESORTS = [
     "lifts": 12,
     "summit_ft": 3625,
     "label": "大",
-    "score": 109.0
+    "score": 108.5
    },
    "website": "https://www.stowe.com"
   },
@@ -3432,7 +3444,7 @@ window.RESORTS = [
     "lifts": 11,
     "summit_ft": 3875,
     "label": "大",
-    "score": 104.6
+    "score": 104.2
    },
    "website": "https://www.stratton.com"
   },
@@ -3474,7 +3486,7 @@ window.RESORTS = [
     "lifts": 16,
     "summit_ft": 4083,
     "label": "大",
-    "score": 109.4
+    "score": 108.8
    },
    "website": "https://www.sugarbush.com"
   },
@@ -3550,7 +3562,7 @@ window.RESORTS = [
     "lifts": 13,
     "summit_ft": 3115,
     "label": "小",
-    "score": 32.9
+    "score": 32.8
    },
    "website": "https://www.wispresort.com"
   },
@@ -3596,7 +3608,7 @@ window.RESORTS = [
    },
    "website": "https://www.bigsnowamericandream.com"
   },
-  "rank": 155
+  "rank": 161
  },
  {
   "id": "highpointxc|NJ",
@@ -3651,7 +3663,7 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 1480,
     "label": "中",
-    "score": 43.4
+    "score": 43.1
    },
    "website": "https://www.mountaincreek.com"
   },
@@ -3693,11 +3705,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 1434,
     "label": "迷你",
-    "score": 12.7
+    "score": 12.6
    },
    "website": "https://www.winter4kids.org"
   },
-  "rank": 148
+  "rank": 154
  },
  {
   "id": "bearcreek|PA",
@@ -3735,11 +3747,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 1100,
     "label": "小",
-    "score": 21.7
+    "score": 21.6
    },
    "website": "https://www.bcmountainresort.com"
   },
-  "rank": 123
+  "rank": 127
  },
  {
   "id": "bigboulder|PA",
@@ -3777,11 +3789,11 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 2175,
     "label": "小",
-    "score": 15.8
+    "score": 15.7
    },
    "website": "https://www.jfbb.com"
   },
-  "rank": 132
+  "rank": 138
  },
  {
   "id": "blueknoballseason|PA",
@@ -3819,11 +3831,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 3172,
     "label": "小",
-    "score": 34.7
+    "score": 34.4
    },
    "website": "https://www.blueknob.com"
   },
-  "rank": 115
+  "rank": 117
  },
  {
   "id": "blue|PA",
@@ -3861,7 +3873,7 @@ window.RESORTS = [
     "lifts": 12,
     "summit_ft": 1540,
     "label": "中",
-    "score": 40.7
+    "score": 40.5
    },
    "website": "https://www.skibluemt.com"
   },
@@ -3903,7 +3915,7 @@ window.RESORTS = [
     "lifts": 14,
     "summit_ft": 2133,
     "label": "小",
-    "score": 36.9
+    "score": 36.7
    },
    "website": "https://www.camelbackresort.com"
   },
@@ -3945,11 +3957,11 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 2875,
     "label": "小",
-    "score": 23.8
+    "score": 23.7
    },
    "website": "https://www.hiddenvalleyresort.com"
   },
-  "rank": 106
+  "rank": 107
  },
  {
   "id": "jackfrost|PA",
@@ -3987,11 +3999,11 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 2000,
     "label": "小",
-    "score": 21.9
+    "score": 21.8
    },
    "website": "https://www.jfbb.com"
   },
-  "rank": 116
+  "rank": 118
  },
  {
   "id": "laurel|PA",
@@ -4029,11 +4041,11 @@ window.RESORTS = [
     "lifts": 2,
     "summit_ft": 2766,
     "label": "小",
-    "score": 22.5
+    "score": 22.3
    },
    "website": "https://www.laurelmountainski.com"
   },
-  "rank": 126
+  "rank": 131
  },
  {
   "id": "liberty|PA",
@@ -4071,7 +4083,7 @@ window.RESORTS = [
     "lifts": 8,
     "summit_ft": 1190,
     "label": "小",
-    "score": 23.2
+    "score": 23.0
    },
    "website": "https://www.libertymountainresort.com"
   },
@@ -4113,11 +4125,11 @@ window.RESORTS = [
     "lifts": 7,
     "summit_ft": 1960,
     "label": "小",
-    "score": 32.1
+    "score": 31.9
    },
    "website": "https://www.montagemountainresorts.com"
   },
-  "rank": 96
+  "rank": 97
  },
  {
   "id": "roundtop|PA",
@@ -4155,11 +4167,11 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 1340,
     "label": "小",
-    "score": 23.1
+    "score": 22.9
    },
    "website": "https://www.skiroundtop.com"
   },
-  "rank": 109
+  "rank": 110
  },
  {
   "id": "sevensprings|PA",
@@ -4197,7 +4209,7 @@ window.RESORTS = [
     "lifts": 14,
     "summit_ft": 2994,
     "label": "中",
-    "score": 42.2
+    "score": 42.0
    },
    "website": "https://www.7springs.com"
   },
@@ -4239,11 +4251,11 @@ window.RESORTS = [
     "lifts": 10,
     "summit_ft": 1350,
     "label": "小",
-    "score": 25.1
+    "score": 24.9
    },
    "website": "https://www.shawneemt.com"
   },
-  "rank": 158
+  "rank": 164
  },
  {
   "id": "bigbear|PA",
@@ -4281,11 +4293,11 @@ window.RESORTS = [
     "lifts": 7,
     "summit_ft": 1250,
     "label": "小",
-    "score": 18.2
+    "score": 18.0
    },
    "website": "https://www.ski-bigbear.com"
   },
-  "rank": 152
+  "rank": 158
  },
  {
   "id": "sawmill|PA",
@@ -4323,11 +4335,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 2215,
     "label": "迷你",
-    "score": 14.6
+    "score": 14.5
    },
    "website": "https://www.skisawmill.com"
   },
-  "rank": 145
+  "rank": 151
  },
  {
   "id": "springadventures|PA",
@@ -4365,11 +4377,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 528,
     "label": "迷你",
-    "score": 12.1
+    "score": 12.0
    },
    "website": "https://www.springmountainadventures.com"
   },
-  "rank": 143
+  "rank": 149
  },
  {
   "id": "tussey|PA",
@@ -4407,11 +4419,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 1819,
     "label": "小",
-    "score": 16.4
+    "score": 16.3
    },
    "website": "https://www.tusseymountain.com"
   },
-  "rank": 136
+  "rank": 142
  },
  {
   "id": "whitetail|PA",
@@ -4449,7 +4461,7 @@ window.RESORTS = [
     "lifts": 9,
     "summit_ft": 1800,
     "label": "小",
-    "score": 28.4
+    "score": 28.2
    },
    "website": "https://www.skiwhitetail.com"
   },
@@ -4491,11 +4503,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 1750,
     "label": "迷你",
-    "score": 11.6
+    "score": 11.5
    },
    "website": "https://www.bryceresort.com"
   },
-  "rank": 150
+  "rank": 156
  },
  {
   "id": "massanutten|VA",
@@ -4533,7 +4545,7 @@ window.RESORTS = [
     "lifts": 7,
     "summit_ft": 2880,
     "label": "小",
-    "score": 28.9
+    "score": 28.6
    },
    "website": "https://www.massresort.com"
   },
@@ -4575,7 +4587,7 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 3515,
     "label": "小",
-    "score": 31.7
+    "score": 31.4
    },
    "website": "https://www.wintergreenresort.com"
   },
@@ -4617,11 +4629,11 @@ window.RESORTS = [
     "lifts": 6,
     "summit_ft": 4280,
     "label": "小",
-    "score": 38.1
+    "score": 37.9
    },
    "website": "https://www.canaanresort.com"
   },
-  "rank": 119
+  "rank": 123
  },
  {
   "id": "snowshoe|WV",
@@ -4659,11 +4671,37 @@ window.RESORTS = [
     "lifts": 14,
     "summit_ft": 4848,
     "label": "中",
-    "score": 60.6
+    "score": 60.2
    },
    "website": "https://www.snowshoemtn.com"
   },
   "rank": 14
+ },
+ {
+  "id": "timberline|WV",
+  "name": "Timberline Mountain",
+  "state": "WV",
+  "lat": 39.0758,
+  "lng": -79.4819,
+  "region": "us-midatlantic",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "Perfect",
+    "access": "unlimited",
+    "note": "Perfect Season Pass：三山（Perfect North Slopes / Swiss Valley / Timberline Mountain）通用年卡",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "无限制日（Perfect Season Pass 自家年卡）",
+   "size": {
+    "score": null,
+    "label": null
+   },
+   "website": "https://www.timberlinewv.com"
+  },
+  "rank": 165
  },
  {
   "id": "whitegrasstouring|WV",
@@ -4718,11 +4756,11 @@ window.RESORTS = [
     "lifts": 10,
     "summit_ft": 3600,
     "label": "小",
-    "score": 25.0
+    "score": 24.9
    },
    "website": "https://www.winterplace.com"
   },
-  "rank": 121
+  "rank": 125
  },
  {
   "id": "cataloochee|NC",
@@ -4760,11 +4798,11 @@ window.RESORTS = [
     "lifts": 5,
     "summit_ft": 5400,
     "label": "小",
-    "score": 20.4
+    "score": 20.2
    },
    "website": "https://www.cataloochee.com"
   },
-  "rank": 137
+  "rank": 143
  },
  {
   "id": "hatleypointe|NC",
@@ -4802,11 +4840,11 @@ window.RESORTS = [
     "lifts": 4,
     "summit_ft": 4700,
     "label": "小",
-    "score": 21.5
+    "score": 21.4
    },
    "website": "https://www.hatleypointe.com"
   },
-  "rank": 133
+  "rank": 139
  },
  {
   "id": "ober|TN",
@@ -4844,11 +4882,11 @@ window.RESORTS = [
     "lifts": 3,
     "summit_ft": 3200,
     "label": "迷你",
-    "score": 12.9
+    "score": 12.7
    },
    "website": "https://www.obergatlinburg.com"
   },
-  "rank": 146
+  "rank": 152
  },
  {
   "id": "paolipeaks|IN",
@@ -4890,7 +4928,64 @@ window.RESORTS = [
    },
    "website": "https://www.paolipeaks.com"
   },
-  "rank": 127
+  "rank": 132
+ },
+ {
+  "id": "perfectnorthslopes|IN",
+  "name": "Perfect North Slopes",
+  "state": "IN",
+  "lat": 39.1072,
+  "lng": -84.8914,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "Perfect",
+    "access": "unlimited",
+    "note": "Perfect Season Pass：三山（Perfect North Slopes / Swiss Valley / Timberline Mountain）通用年卡",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "无限制日（Perfect Season Pass 自家年卡）",
+   "size": {
+    "score": null,
+    "label": null
+   },
+   "website": "https://www.perfectnorth.com"
+  },
+  "rank": 166
+ },
+ {
+  "id": "alpinevalley|MI",
+  "name": "Alpine Valley Resort",
+  "state": "MI",
+  "lat": 42.649,
+  "lng": -83.523,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "WR",
+    "access": "unlimited",
+    "note": "Wisconsin Resorts 旗下雪场通用年卡（非传统多雪场联票，同集团各雪场通用）",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "无限制日（自家年卡，非传统多雪场联票）；与俄亥俄州/威斯康星州同名雪场为不同雪场",
+   "size": {
+    "vertical_ft": 300,
+    "acres": 100,
+    "trails": 25,
+    "lifts": 11,
+    "summit_ft": 1210,
+    "score": 20.7,
+    "label": "小"
+   },
+   "website": "https://www.skialpinevalley.com"
+  },
+  "rank": 119
  },
  {
   "id": "boyne|MI",
@@ -4967,12 +5062,43 @@ window.RESORTS = [
     "acres": 225,
     "trails": 27,
     "lifts": 5,
-    "score": 33.9,
+    "score": 34.0,
     "label": "小"
    },
    "website": "https://www.caberfaepeaks.com"
   },
-  "rank": 85
+  "rank": 86
+ },
+ {
+  "id": "crystal|MI",
+  "name": "Crystal Mountain",
+  "state": "MI",
+  "lat": 44.52,
+  "lng": -85.992,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "Indy",
+    "access": "limited",
+    "note": "2 天（第 3 天 75 折，Indy+ 无限制日）；与华盛顿州同名雪场无关",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "Indy 2 天（第 3 天 75 折），Indy+ 无限制日；与华盛顿州同名雪场为不同雪场",
+   "size": {
+    "vertical_ft": 314,
+    "acres": 103,
+    "trails": 58,
+    "lifts": 8,
+    "summit_ft": 1132,
+    "score": 37.5,
+    "label": "小"
+   },
+   "website": "https://www.crystalmountain.com"
+  },
+  "rank": 111
  },
  {
   "id": "brighton|MI",
@@ -5014,7 +5140,128 @@ window.RESORTS = [
    },
    "website": "https://www.mtbrighton.com"
   },
-  "rank": 100
+  "rank": 101
+ },
+ {
+  "id": "holly|MI",
+  "name": "Mt. Holly",
+  "state": "MI",
+  "lat": 42.831,
+  "lng": -83.565,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "WR",
+    "access": "unlimited",
+    "note": "Wisconsin Resorts 旗下雪场通用年卡（非传统多雪场联票，同集团各雪场通用）",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "无限制日（自家年卡）",
+   "size": {
+    "vertical_ft": 350,
+    "acres": 100,
+    "trails": 20,
+    "lifts": 13,
+    "summit_ft": 1115,
+    "score": 18.8,
+    "label": "小"
+   },
+   "website": "https://www.skimtholly.com"
+  },
+  "rank": 120
+ },
+ {
+  "id": "nubsnob|MI",
+  "name": "Nub's Nob",
+  "state": "MI",
+  "lat": 45.47,
+  "lng": -84.903,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "Indy",
+    "access": "limited",
+    "note": "2 天（第 3 天 75 折）",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "Indy 2 天（第 3 天 75 折）；具体限制日未逐一核实，以 Indy 官网当季为准",
+   "size": {
+    "vertical_ft": 427,
+    "acres": 248,
+    "trails": 53,
+    "lifts": 9,
+    "score": 43.0,
+    "label": "中"
+   },
+   "website": "https://www.nubsnob.com"
+  },
+  "rank": 83
+ },
+ {
+  "id": "pineknob|MI",
+  "name": "Pine Knob Ski Resort",
+  "state": "MI",
+  "lat": 42.742,
+  "lng": -83.367,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "WR",
+    "access": "unlimited",
+    "note": "Wisconsin Resorts 旗下雪场通用年卡（非传统多雪场联票，同集团各雪场通用）",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "无限制日（自家年卡）",
+   "size": {
+    "vertical_ft": 300,
+    "trails": 17,
+    "lifts": 12,
+    "summit_ft": 1201,
+    "score": 15.1,
+    "label": "小"
+   },
+   "website": "https://www.skipineknob.com"
+  },
+  "rank": 167
+ },
+ {
+  "id": "schussatshantycreek|MI",
+  "name": "Schuss Mountain at Shanty Creek",
+  "state": "MI",
+  "lat": 44.92,
+  "lng": -85.18,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "Indy",
+    "access": "limited",
+    "note": "2 天（第 3 天 75 折）；官方名独立雪场为 Schuss Mountain，隶属 Shanty Creek Resorts",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "Indy 2 天（第 3 天 75 折）",
+   "size": {
+    "vertical_ft": 450,
+    "trails": 42,
+    "lifts": 8,
+    "summit_ft": 1125,
+    "score": 33.0,
+    "label": "小"
+   },
+   "website": "https://www.shantycreek.com/venue/schuss-mountain/"
+  },
+  "rank": 168
  },
  {
   "id": "snowriver|MI",
@@ -5051,12 +5298,43 @@ window.RESORTS = [
     "trails": 73,
     "lifts": 7,
     "summit_ft": 1750,
-    "score": 60.0,
+    "score": 59.9,
     "label": "中"
    },
    "website": "https://www.snowriver.com"
   },
   "rank": 78
+ },
+ {
+  "id": "swissvalley|MI",
+  "name": "Swiss Valley",
+  "state": "MI",
+  "lat": 41.954,
+  "lng": -85.827,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "Perfect",
+    "access": "unlimited",
+    "note": "Perfect Season Pass：三山（Perfect North Slopes / Swiss Valley / Timberline Mountain）通用年卡；2025-26 起由 Perfect North Slopes 运营",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "无限制日（Perfect Season Pass 自家年卡）；2025-26 起由 Perfect North Slopes 运营",
+   "size": {
+    "vertical_ft": 225,
+    "acres": 60,
+    "trails": 12,
+    "lifts": 7,
+    "summit_ft": 1200,
+    "score": 11.4,
+    "label": "迷你"
+   },
+   "website": "https://www.skiswissvalley.com"
+  },
+  "rank": 136
  },
  {
   "id": "highlands|MI",
@@ -5093,12 +5371,43 @@ window.RESORTS = [
     "trails": 55,
     "lifts": 8,
     "summit_ft": 1325,
-    "score": 54.1,
+    "score": 54.0,
     "label": "中"
    },
    "website": "https://www.highlandsharborsprings.com"
   },
   "rank": 74
+ },
+ {
+  "id": "treetops|MI",
+  "name": "Treetops Resort",
+  "state": "MI",
+  "lat": 45.033,
+  "lng": -84.589,
+  "region": "us-midwest",
+  "kind": "alpine",
+  "passes": [
+   {
+    "pass": "Indy",
+    "access": "limited",
+    "note": "2 天（第 3 天 75 折）",
+    "base_excluded": false
+   }
+  ],
+  "info": {
+   "blackout": "Indy 2 天（第 3 天 75 折）",
+   "size": {
+    "vertical_ft": 225,
+    "acres": 80,
+    "trails": 25,
+    "lifts": 4,
+    "summit_ft": 1345,
+    "score": 18.9,
+    "label": "小"
+   },
+   "website": "https://www.treetops.com"
+  },
+  "rank": 129
  },
  {
   "id": "aftonalps|MN",
@@ -5135,7 +5444,7 @@ window.RESORTS = [
     "trails": 50,
     "lifts": 17,
     "summit_ft": 700,
-    "score": 43.0,
+    "score": 42.9,
     "label": "中"
    },
    "website": "https://www.aftonalps.com"
@@ -5175,12 +5484,12 @@ window.RESORTS = [
     "vertical_ft": 262,
     "trails": 15,
     "summit_ft": 1211,
-    "score": 13.4,
+    "score": 13.3,
     "label": "迷你"
    },
    "website": "https://www.buckhill.com"
   },
-  "rank": 159
+  "rank": 169
  },
  {
   "id": "giantsridgerecreation|MN",
@@ -5217,12 +5526,12 @@ window.RESORTS = [
     "trails": 35,
     "lifts": 9,
     "summit_ft": 1972,
-    "score": 32.8,
+    "score": 32.7,
     "label": "小"
    },
    "website": "https://www.giantsridge.com"
   },
-  "rank": 86
+  "rank": 87
  },
  {
   "id": "lutsenmountains|MN",
@@ -5258,7 +5567,7 @@ window.RESORTS = [
     "acres": 1000,
     "trails": 84,
     "lifts": 7,
-    "score": 100.9,
+    "score": 100.8,
     "label": "大"
    },
    "website": "https://www.lutsen.com"
@@ -5303,7 +5612,7 @@ window.RESORTS = [
    },
    "website": "https://www.wildmountain.com"
   },
-  "rank": 117
+  "rank": 121
  },
  {
   "id": "hiddenvalley|MO",
@@ -5340,12 +5649,12 @@ window.RESORTS = [
     "trails": 13,
     "lifts": 10,
     "summit_ft": 860,
-    "score": 13.4,
+    "score": 13.3,
     "label": "迷你"
    },
    "website": "https://www.hiddenvalleyski.com"
   },
-  "rank": 128
+  "rank": 133
  },
  {
   "id": "snowcreek|MO",
@@ -5382,12 +5691,12 @@ window.RESORTS = [
     "trails": 14,
     "lifts": 5,
     "summit_ft": 1100,
-    "score": 11.8,
+    "score": 11.7,
     "label": "迷你"
    },
    "website": "https://www.skisnowcreek.com"
   },
-  "rank": 153
+  "rank": 159
  },
  {
   "id": "alpinevalley|OH",
@@ -5429,7 +5738,7 @@ window.RESORTS = [
    },
    "website": "https://www.alpinevalleyohio.com"
   },
-  "rank": 125
+  "rank": 130
  },
  {
   "id": "bostonmills|OH",
@@ -5465,12 +5774,12 @@ window.RESORTS = [
     "trails": 18,
     "lifts": 15,
     "summit_ft": 871,
-    "score": 15.3,
+    "score": 15.2,
     "label": "小"
    },
    "website": "https://www.bmbw.com"
   },
-  "rank": 160
+  "rank": 170
  },
  {
   "id": "brandywine|OH",
@@ -5504,12 +5813,12 @@ window.RESORTS = [
    "size": {
     "vertical_ft": 240,
     "summit_ft": 871,
-    "score": 9.8,
+    "score": 9.6,
     "label": "迷你"
    },
    "website": "https://www.bmbw.com"
   },
-  "rank": 161
+  "rank": 171
  },
  {
   "id": "madriver|OH",
@@ -5551,7 +5860,7 @@ window.RESORTS = [
    },
    "website": "https://www.skimadriver.com"
   },
-  "rank": 94
+  "rank": 95
  },
  {
   "id": "crystalridge|WI",
@@ -5587,12 +5896,12 @@ window.RESORTS = [
     "acres": 50,
     "trails": 6,
     "lifts": 5,
-    "score": 8.1,
+    "score": 8.0,
     "label": "迷你"
    },
    "website": "https://crystalridge.com"
   },
-  "rank": 138
+  "rank": 144
  },
  {
   "id": "devilshead|WI",
@@ -5628,7 +5937,7 @@ window.RESORTS = [
     "acres": 300,
     "trails": 30,
     "lifts": 8,
-    "score": 34.8,
+    "score": 34.7,
     "label": "小"
    },
    "website": "https://www.devilsheadresort.com"
@@ -5670,7 +5979,7 @@ window.RESORTS = [
     "trails": 67,
     "lifts": 7,
     "summit_ft": 1942,
-    "score": 60.3,
+    "score": 60.2,
     "label": "中"
    },
    "website": "https://www.skigranitepeak.com"
@@ -5716,7 +6025,7 @@ window.RESORTS = [
    },
    "website": "https://littleswitz.com"
   },
-  "rank": 139
+  "rank": 145
  },
  {
   "id": "nordic|WI",
@@ -5751,12 +6060,12 @@ window.RESORTS = [
     "vertical_ft": 265,
     "acres": 60,
     "summit_ft": 1137,
-    "score": 12.0,
+    "score": 11.8,
     "label": "迷你"
    },
    "website": "https://www.nordicmountain.com"
   },
-  "rank": 131
+  "rank": 137
  },
  {
   "id": "wilmot|WI",
@@ -5798,7 +6107,7 @@ window.RESORTS = [
    },
    "website": "https://www.wilmotmountain.com"
   },
-  "rank": 102
+  "rank": 103
  },
  {
   "id": "arapahoebasin|CO",
@@ -5824,7 +6133,7 @@ window.RESORTS = [
     "trails": 145,
     "lifts": 9,
     "summit_ft": 13050,
-    "score": 168.6,
+    "score": 168.1,
     "label": "超大"
    },
    "website": "https://www.arapahoebasin.com"
@@ -5861,7 +6170,7 @@ window.RESORTS = [
     "trails": 94,
     "lifts": 16,
     "summit_ft": 12510,
-    "score": 254.2,
+    "score": 253.6,
     "label": "超大"
    },
    "website": "https://www.aspensnowmass.com"
@@ -5892,7 +6201,7 @@ window.RESORTS = [
     "trails": 150,
     "lifts": 25,
     "summit_ft": 11440,
-    "score": 210.8,
+    "score": 210.3,
     "label": "超大"
    },
    "website": "https://www.beavercreek.com"
@@ -5923,7 +6232,7 @@ window.RESORTS = [
     "trails": 187,
     "lifts": 34,
     "summit_ft": 12998,
-    "score": 267.6,
+    "score": 267.2,
     "label": "超大"
    },
    "website": "https://www.breckenridge.com"
@@ -5954,7 +6263,7 @@ window.RESORTS = [
     "trails": 140,
     "lifts": 24,
     "summit_ft": 12441,
-    "score": 217.0,
+    "score": 216.7,
     "label": "超大"
    },
    "website": "https://www.coppercolorado.com"
@@ -5985,7 +6294,7 @@ window.RESORTS = [
     "trails": 121,
     "lifts": 12,
     "summit_ft": 12162,
-    "score": 165.5,
+    "score": 165.0,
     "label": "超大"
    },
    "website": "https://www.skicb.com"
@@ -6016,7 +6325,7 @@ window.RESORTS = [
     "trails": 53,
     "lifts": 9,
     "summit_ft": 10600,
-    "score": 72.7,
+    "score": 72.5,
     "label": "中"
    },
    "website": "https://www.eldora.com"
@@ -6047,7 +6356,7 @@ window.RESORTS = [
     "trails": 128,
     "lifts": 20,
     "summit_ft": 12408,
-    "score": 245.8,
+    "score": 245.4,
     "label": "超大"
    },
    "website": "https://www.keystoneresort.com"
@@ -6070,7 +6379,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 162
+  "rank": 172
  },
  {
   "id": "steamboat|CO",
@@ -6096,7 +6405,7 @@ window.RESORTS = [
     "trails": 170,
     "lifts": 24,
     "summit_ft": 10568,
-    "score": 300.4,
+    "score": 300.0,
     "label": "超大"
    },
    "website": "https://www.steamboat.com"
@@ -6127,7 +6436,7 @@ window.RESORTS = [
     "trails": 148,
     "lifts": 17,
     "summit_ft": 13150,
-    "score": 219.4,
+    "score": 218.5,
     "label": "超大"
    },
    "website": "https://www.tellurideskiresort.com"
@@ -6189,7 +6498,7 @@ window.RESORTS = [
     "trails": 167,
     "lifts": 23,
     "summit_ft": 12060,
-    "score": 261.4,
+    "score": 261.1,
     "label": "超大"
    },
    "website": "https://www.winterparkresort.com"
@@ -6220,7 +6529,7 @@ window.RESORTS = [
     "trails": 92,
     "lifts": 7,
     "summit_ft": 6400,
-    "score": 207.5,
+    "score": 207.4,
     "label": "超大"
    },
    "website": "https://www.schweitzer.com"
@@ -6257,7 +6566,7 @@ window.RESORTS = [
     "trails": 121,
     "lifts": 18,
     "summit_ft": 9150,
-    "score": 219.0,
+    "score": 218.5,
     "label": "超大"
    },
    "website": "https://www.sunvalley.com"
@@ -6288,7 +6597,7 @@ window.RESORTS = [
     "trails": 58,
     "lifts": 7,
     "summit_ft": 7660,
-    "score": 136.2,
+    "score": 135.7,
     "label": "超大"
    },
    "website": "https://www.tamarackidaho.com"
@@ -6325,7 +6634,7 @@ window.RESORTS = [
     "trails": 300,
     "lifts": 38,
     "summit_ft": 11166,
-    "score": 469.8,
+    "score": 469.6,
     "label": "超大"
    },
    "website": "https://www.bigskyresort.com"
@@ -6362,7 +6671,7 @@ window.RESORTS = [
     "trails": 110,
     "lifts": 14,
     "summit_ft": 12481,
-    "score": 154.2,
+    "score": 153.5,
     "label": "超大"
    },
    "website": "https://www.skitaos.com"
@@ -6399,7 +6708,7 @@ window.RESORTS = [
     "trails": 118,
     "lifts": 8,
     "summit_ft": 11068,
-    "score": 209.2,
+    "score": 209.0,
     "label": "超大"
    },
    "website": "https://www.alta.com"
@@ -6429,7 +6738,7 @@ window.RESORTS = [
     "acres": 1050,
     "trails": 66,
     "summit_ft": 10750,
-    "score": 102.3,
+    "score": 102.0,
     "label": "大"
    },
    "website": "https://www.brightonresort.com"
@@ -6458,7 +6767,7 @@ window.RESORTS = [
     "vertical_ft": 3040,
     "acres": 4000,
     "trails": 200,
-    "score": 319.5,
+    "score": 319.3,
     "label": "超大"
    },
    "website": "https://www.deervalley.com"
@@ -6489,7 +6798,7 @@ window.RESORTS = [
     "trails": 341,
     "lifts": 41,
     "summit_ft": 10023,
-    "score": 542.6,
+    "score": 542.9,
     "label": "超大"
    },
    "website": "https://www.parkcitymountain.com"
@@ -6525,7 +6834,7 @@ window.RESORTS = [
     "acres": 3000,
     "trails": 114,
     "lifts": 13,
-    "score": 230.5,
+    "score": 230.1,
     "label": "超大"
    },
    "website": "https://www.snowbasin.com"
@@ -6561,7 +6870,7 @@ window.RESORTS = [
     "acres": 2500,
     "trails": 169,
     "summit_ft": 11000,
-    "score": 238.1,
+    "score": 237.7,
     "label": "超大"
    },
    "website": "https://www.snowbird.com"
@@ -6591,12 +6900,12 @@ window.RESORTS = [
     "trails": 65,
     "lifts": 8,
     "summit_ft": 10035,
-    "score": 72.0,
+    "score": 71.3,
     "label": "中"
    },
    "website": "https://www.solitudemountain.com"
   },
-  "rank": 163
+  "rank": 173
  },
  {
   "id": "grandtarghee|WY",
@@ -6614,7 +6923,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 164
+  "rank": 174
  },
  {
   "id": "jacksonhole|WY",
@@ -6646,7 +6955,7 @@ window.RESORTS = [
     "trails": 133,
     "lifts": 15,
     "summit_ft": 10450,
-    "score": 231.1,
+    "score": 230.5,
     "label": "超大"
    },
    "website": "https://www.jacksonhole.com"
@@ -6669,7 +6978,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 165
+  "rank": 175
  },
  {
   "id": "snowyrange|WY",
@@ -6695,7 +7004,7 @@ window.RESORTS = [
     "trails": 27,
     "lifts": 5,
     "summit_ft": 9663,
-    "score": 35.5,
+    "score": 35.3,
     "label": "小"
    },
    "website": "https://www.snowyrangeski.com"
@@ -6725,12 +7034,12 @@ window.RESORTS = [
     "trails": 73,
     "lifts": 8,
     "summit_ft": 2750,
-    "score": 83.9,
+    "score": 83.1,
     "label": "大"
    },
    "website": "https://www.alyeskaresort.com"
   },
-  "rank": 166
+  "rank": 176
  },
  {
   "id": "bigbear|CA",
@@ -6756,12 +7065,12 @@ window.RESORTS = [
     "trails": 24,
     "lifts": 12,
     "summit_ft": 8805,
-    "score": 41.4,
+    "score": 41.0,
     "label": "中"
    },
    "website": "https://www.bigbearmountainresort.com"
   },
-  "rank": 89
+  "rank": 90
  },
  {
   "id": "heavenly|CA",
@@ -6787,7 +7096,7 @@ window.RESORTS = [
     "trails": 97,
     "lifts": 28,
     "summit_ft": 10067,
-    "score": 310.1,
+    "score": 309.9,
     "label": "超大"
    },
    "website": "https://www.skiheavenly.com"
@@ -6818,7 +7127,7 @@ window.RESORTS = [
     "trails": 41,
     "lifts": 7,
     "summit_ft": 10090,
-    "score": 120.0,
+    "score": 119.6,
     "label": "大"
    },
    "website": "https://www.junemountain.com"
@@ -6849,7 +7158,7 @@ window.RESORTS = [
     "trails": 86,
     "lifts": 13,
     "summit_ft": 9805,
-    "score": 172.3,
+    "score": 172.1,
     "label": "超大"
    },
    "website": "https://www.kirkwood.com"
@@ -6878,7 +7187,7 @@ window.RESORTS = [
     "vertical_ft": 3100,
     "acres": 3500,
     "summit_ft": 11059,
-    "score": 394.9,
+    "score": 394.4,
     "label": "超大"
    },
    "website": "https://www.mammothmountain.com"
@@ -6909,7 +7218,7 @@ window.RESORTS = [
     "trails": 100,
     "lifts": 19,
     "summit_ft": 8610,
-    "score": 222.4,
+    "score": 222.3,
     "label": "超大"
    },
    "website": "https://www.northstarcalifornia.com"
@@ -6940,7 +7249,7 @@ window.RESORTS = [
     "trails": 270,
     "lifts": 44,
     "summit_ft": 9050,
-    "score": 443.3,
+    "score": 443.5,
     "label": "超大"
    },
    "website": "https://www.palisadestahoe.com"
@@ -6970,12 +7279,12 @@ window.RESORTS = [
     "trails": 46,
     "lifts": 12,
     "summit_ft": 8852,
-    "score": 62.7,
+    "score": 61.9,
     "label": "中"
    },
    "website": "https://www.sierraattahoe.com"
   },
-  "rank": 167
+  "rank": 177
  },
  {
   "id": "snowvalley|CA",
@@ -7001,12 +7310,12 @@ window.RESORTS = [
     "trails": 29,
     "lifts": 12,
     "summit_ft": 7841,
-    "score": 38.2,
+    "score": 38.0,
     "label": "小"
    },
    "website": "https://www.snow-valley.com"
   },
-  "rank": 84
+  "rank": 85
  },
  {
   "id": "sugar|CA",
@@ -7024,7 +7333,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 168
+  "rank": 178
  },
  {
   "id": "bachelor|OR",
@@ -7050,7 +7359,7 @@ window.RESORTS = [
     "trails": 101,
     "lifts": 12,
     "summit_ft": 9065,
-    "score": 288.7,
+    "score": 288.5,
     "label": "超大"
    },
    "website": "https://www.mtbachelor.com"
@@ -7080,12 +7389,12 @@ window.RESORTS = [
     "trails": 57,
     "lifts": 11,
     "summit_ft": 7012,
-    "score": 83.1,
+    "score": 82.1,
     "label": "大"
    },
    "website": "https://www.crystalmountainresort.com"
   },
-  "rank": 169
+  "rank": 179
  },
  {
   "id": "stevenspass|WA",
@@ -7111,7 +7420,7 @@ window.RESORTS = [
     "trails": 37,
     "lifts": 10,
     "summit_ft": 5845,
-    "score": 91.6,
+    "score": 91.3,
     "label": "大"
    },
    "website": "https://www.stevenspass.com"
@@ -7143,7 +7452,7 @@ window.RESORTS = [
    },
    "website": "https://www.summitatsnoqualmie.com"
   },
-  "rank": 170
+  "rank": 180
  },
  {
   "id": "marble|NL",
@@ -7161,7 +7470,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 171
+  "rank": 181
  },
  {
   "id": "smokey|NL",
@@ -7179,7 +7488,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 172
+  "rank": 182
  },
  {
   "id": "martock|NS",
@@ -7197,7 +7506,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 173
+  "rank": 183
  },
  {
   "id": "blue|ON",
@@ -7215,7 +7524,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 174
+  "rank": 184
  },
  {
   "id": "calabogiepeaks|ON",
@@ -7233,7 +7542,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 175
+  "rank": 185
  },
  {
   "id": "hardwoodbike|ON",
@@ -7268,7 +7577,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 176
+  "rank": 186
  },
  {
   "id": "lochlomond|ON",
@@ -7286,7 +7595,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 177
+  "rank": 187
  },
  {
   "id": "mountbaldy|ON",
@@ -7304,7 +7613,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 178
+  "rank": 188
  },
  {
   "id": "bromont|QC",
@@ -7328,7 +7637,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 179
+  "rank": 189
  },
  {
   "id": "campfortune|QC",
@@ -7346,7 +7655,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 180
+  "rank": 190
  },
  {
   "id": "vorlage|QC",
@@ -7364,7 +7673,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 181
+  "rank": 191
  },
  {
   "id": "destinationowlshead|QC",
@@ -7382,7 +7691,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 182
+  "rank": 192
  },
  {
   "id": "lemassifdecharlevoix|QC",
@@ -7406,7 +7715,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 183
+  "rank": 193
  },
  {
   "id": "massifdusud|QC",
@@ -7424,7 +7733,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 184
+  "rank": 194
  },
  {
   "id": "montrigaud|QC",
@@ -7442,7 +7751,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 185
+  "rank": 195
  },
  {
   "id": "montsutton|QC",
@@ -7460,7 +7769,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 186
+  "rank": 196
  },
  {
   "id": "montedouard|QC",
@@ -7478,7 +7787,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 187
+  "rank": 197
  },
  {
   "id": "montkanasuta|QC",
@@ -7496,7 +7805,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 188
+  "rank": 198
  },
  {
   "id": "montsainteanne|QC",
@@ -7514,7 +7823,7 @@ window.RESORTS = [
     "base_excluded": true
    }
   ],
-  "rank": 189
+  "rank": 199
  },
  {
   "id": "saintbruno|QC",
@@ -7532,7 +7841,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 190
+  "rank": 200
  },
  {
   "id": "valleebleue|QC",
@@ -7550,7 +7859,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 191
+  "rank": 201
  },
  {
   "id": "sommetedelweiss|QC",
@@ -7568,7 +7877,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 192
+  "rank": 202
  },
  {
   "id": "sommetgabriel|QC",
@@ -7586,7 +7895,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 193
+  "rank": 203
  },
  {
   "id": "sommetmorinheights|QC",
@@ -7604,7 +7913,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 194
+  "rank": 204
  },
  {
   "id": "sommetolympia|QC",
@@ -7622,7 +7931,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 195
+  "rank": 205
  },
  {
   "id": "sommetsaintsauveur|QC",
@@ -7640,7 +7949,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 196
+  "rank": 206
  },
  {
   "id": "stoneham|QC",
@@ -7658,7 +7967,7 @@ window.RESORTS = [
     "base_excluded": true
    }
   ],
-  "rank": 197
+  "rank": 207
  },
  {
   "id": "tremblant|QC",
@@ -7676,7 +7985,7 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 198
+  "rank": 208
  },
  {
   "id": "valdirene|QC",
@@ -7694,6 +8003,6 @@ window.RESORTS = [
     "base_excluded": false
    }
   ],
-  "rank": 199
+  "rank": 209
  }
 ];

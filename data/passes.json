@@ -6,5 +6,7 @@
   "MC":    {"name": "Mountain Collective",       "short": "MC",        "color": "#7048e8", "url": "https://mountaincollective.com"},
   "SKI3":  {"name": "SKI3",                      "short": "SKI3",      "color": "#111111", "url": "https://www.whiteface.com"},
   "Boyne": {"name": "Boyne New England",         "short": "Boyne",     "color": "#a0522d", "url": "https://www.boynerewards.com"},
-  "WMSP":  {"name": "White Mountain Super Pass", "short": "White Mtn", "color": "#15aabf", "url": "https://www.brettonwoods.com/experiences/alpine-ski/pass-benefits/"}
+  "WMSP":  {"name": "White Mountain Super Pass", "short": "White Mtn", "color": "#15aabf", "url": "https://www.brettonwoods.com/experiences/alpine-ski/pass-benefits/"},
+  "WR":    {"name": "Wisconsin Resorts Pass",    "short": "WR",        "color": "#3f7d20", "url": "https://www.skialpinevalley.com"},
+  "Perfect": {"name": "Perfect Season Pass",      "short": "Perfect",   "color": "#9c3f9c", "url": "https://www.perfectnorth.com"}
 }

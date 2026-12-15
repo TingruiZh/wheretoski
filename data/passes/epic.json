@@ -16,5 +16,15 @@
 {"name":"Jack Frost","state":"PA","lat":41.1083,"lng":-75.6553,"pass":"Epic","access":"unlimited","note":"Vail 自营","base_excluded":false},
 {"name":"Big Boulder","state":"PA","lat":41.0441,"lng":-75.6064,"pass":"Epic","access":"unlimited","note":"Vail 自营","base_excluded":false},
 {"name":"Mont-Sainte-Anne","state":"QC","lat":47.0750,"lng":-70.9071,"pass":"Epic","access":"limited","note":"合作雪场（RCR）；完整 Epic 与 Stoneham 等 RCR 雪场合计 7 天","base_excluded":true},
-{"name":"Stoneham","state":"QC","lat":47.0275,"lng":-71.3744,"pass":"Epic","access":"limited","note":"合作雪场（RCR）；完整 Epic 与 Mont-Sainte-Anne 等合计 7 天","base_excluded":true}
+{"name":"Stoneham","state":"QC","lat":47.0275,"lng":-71.3744,"pass":"Epic","access":"limited","note":"合作雪场（RCR）；完整 Epic 与 Mont-Sainte-Anne 等合计 7 天","base_excluded":true},
+{"name":"Afton Alps","state":"MN","lat":44.8545,"lng":-92.7907,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Mt. Brighton","state":"MI","lat":42.5411,"lng":-83.813,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Wilmot Mountain","state":"WI","lat":42.5,"lng":-88.1889,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Mad River Mountain","state":"OH","lat":40.3181,"lng":-83.6778,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Alpine Valley","state":"OH","lat":41.5303,"lng":-81.2662,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Boston Mills","state":"OH","lat":41.2647,"lng":-81.5644,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Brandywine","state":"OH","lat":41.285,"lng":-81.5517,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Paoli Peaks","state":"IN","lat":38.5551,"lng":-86.5122,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Hidden Valley","state":"MO","lat":38.5354,"lng":-90.6508,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false},
+{"name":"Snow Creek","state":"MO","lat":39.4673,"lng":-94.9708,"pass":"Epic","access":"unlimited","note":"Vail 自营；Epic / Epic Local 无限次无 blackout","base_excluded":false}
 ]

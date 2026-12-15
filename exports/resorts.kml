@@ -312,7 +312,7 @@ Mountain Collective：2 天，无限制日，额外天数 5 折；无需预约�
 旺季拥挤：低 — 达特茅斯学院自营的小雪场，位置偏，假期周末也少有排队
 淡季拥挤：低 — 平日很空，主要是学生和本地人
 建议：周六稍多但仍轻松；可与附近 Whaleback 等 Indy 雪场串联</description><Point><coordinates>-72.0943,43.7879,0</coordinates></Point></Placemark><Placemark><name>Eastman Cross Country</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 26/27 新增)</description><Point><coordinates>-72.118,43.5067,0</coordinates></Point></Placemark><Placemark><name>Franconia Village XC Ski Area</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 26/27 新增)</description><Point><coordinates>-71.753,44.1961,0</coordinates></Point></Placemark><Placemark><name>Great Glen Trails Outdoor Center</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 26/27 新增)</description><Point><coordinates>-71.2225,44.2882,0</coordinates></Point></Placemark><Placemark><name>Jackson XC</name><styleUrl>#Indy</styleUrl><description>NH — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数)</description><Point><coordinates>-71.1845,44.1466,0</coordinates></Point></Placemark><Placemark><name>King Pine</name><styleUrl>#Indy</styleUrl><description>NH — Indy limited (2 天（第 3 天 75 折）; 26/27 升级为正式合作; Base限制日：MLK, 总统日周末, 2/16-2/20/27)
-规模：迷你
+规模：小
 官网：https://www.kingpine.com
 落差(ft)：350
 英亩：48
@@ -947,7 +947,7 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 旺季拥挤：中 — 宾州中部偏远，距 DC 约 3.5 小时、Pittsburgh 约 2 小时，假日周六较忙
 淡季拥挤：低 — 周中几乎无人
 建议：宾州最高海拔、雪况较好时去；夜间易结冰，白天滑更好</description><Point><coordinates>-78.5629,40.2888,0</coordinates></Point></Placemark><Placemark><name>Blue Mountain Resort</name><styleUrl>#Ikon</styleUrl><description>PA — Ikon limited (Ikon 7 天 / Base 5 天)
-规模：小
+规模：中
 官网：https://www.skibluemt.com
 落差(ft)：1082
 英亩：164
@@ -1233,4 +1233,269 @@ Mountain Collective：2026-27 新加入，2 天，无限制日，额外天数 5 
 限制日：Indy：Indy+ 无黑名单；Indy Base：Indy 度假村页面显示该雪场有黑名单（“View Full List”），但具体 2026-27 日期未公布（参考：雪场自家季卡 buddy pass 2025-26 黑名单为 12/19-1/4、1/16-18、2/13-15）。需预约：否（不在 Indy 预约名单中）
 旺季拥挤：高 — 地处 Gatlinburg/大烟山旅游区，假期大量游客乘缆车上山，初学者多、雪道少，圣诞-新年周和周六非常拥挤
 淡季拥挤：中 — 工作日人流明显下降，但游客和团体仍不少，雪道仅约 10 条容易显得拥挤
-建议：避开圣诞-新年周和周六；工作日夜场（周一至周四）人较少；上山可开车走 Ski Mountain Rd 而非排缆车</description><Point><coordinates>-83.5615,35.7014,0</coordinates></Point></Placemark></Folder><Folder><name>落基山</name><Placemark><name>Monarch Mountain</name><styleUrl>#Snow</styleUrl><description>CO — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-106.332,38.5124,0</coordinates></Point></Placemark><Placemark><name>Snow King Mountain</name><styleUrl>#Snow</styleUrl><description>WY — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-110.7609,43.4752,0</coordinates></Point></Placemark></Folder><Folder><name>加拿大东部</name><Placemark><name>Marble Mountain</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-57.8298,48.9489,0</coordinates></Point></Placemark><Placemark><name>Smokey Mountain Ski Club</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-66.9213,52.9785,0</coordinates></Point></Placemark><Placemark><name>Ski Martock</name><styleUrl>#Snow</styleUrl><description>NS — Snow limited (Snow Pass 2 天 + Triple Play)</description><Point><coordinates>-64.165,44.9346,0</coordinates></Point></Placemark><Placemark><name>Blue Mountain</name><styleUrl>#Ikon</styleUrl><description>ON — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-80.3164,44.5017,0</coordinates></Point></Placemark><Placemark><name>Calabogie Peaks Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-76.7869,45.269,0</coordinates></Point></Placemark><Placemark><name>Hardwood Ski and Bike</name><styleUrl>#Indy</styleUrl><description>ON — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 需预约)</description><Point><coordinates>-79.6063,44.5234,0</coordinates></Point></Placemark><Placemark><name>Hockley Valley Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-80.0471,43.9777,0</coordinates></Point></Placemark><Placemark><name>Loch Lomond</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.3469,48.2938,0</coordinates></Point></Placemark><Placemark><name>Mount Baldy Ski Area</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.128,48.526,0</coordinates></Point></Placemark><Placemark><name>Bromont</name><styleUrl>#Multi</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play（2026-27 新增）); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约，实体卡不能直刷，须到售票处凭确认邮件 + 证件办理可充值卡（押金 5 加元）；有夜场)</description><Point><coordinates>-72.638,45.3034,0</coordinates></Point></Placemark><Placemark><name>Camp Fortune</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.8435,45.5108,0</coordinates></Point></Placemark><Placemark><name>Centre Vorlage</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.9382,45.6456,0</coordinates></Point></Placemark><Placemark><name>Destination Owl's Head</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base限制日：圣诞/新年)</description><Point><coordinates>-72.311,45.0587,0</coordinates></Point></Placemark><Placemark><name>Le Massif de Charlevoix</name><styleUrl>#Multi</styleUrl><description>QC — Ikon limited (Ikon 7 天 / Base 5 天); MC limited (2 天免费 + 额外天数 5 折；限制日：无；预约可选（提前 72 小时邮件 mountaincollective@lemassif.com），须到山顶售票处凭卡/确认邮件 + 证件领取可充值卡)</description><Point><coordinates>-70.57,47.286,0</coordinates></Point></Placemark><Placemark><name>Massif du Sud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.4897,46.6215,0</coordinates></Point></Placemark><Placemark><name>Mont Rigaud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.3352,45.4635,0</coordinates></Point></Placemark><Placemark><name>Mont Sutton</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base 部分限制日(12/27-28, 2 月多数周末, 3/1-3/7/27))</description><Point><coordinates>-72.5613,45.1046,0</coordinates></Point></Placemark><Placemark><name>Mont-Edouard</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.2683,48.2025,0</coordinates></Point></Placemark><Placemark><name>Mont-Kanasuta</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-79.399,48.1866,0</coordinates></Point></Placemark><Placemark><name>Mont-Sainte-Anne</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Stoneham 等 RCR 雪场合计 7 天)</description><Point><coordinates>-70.9071,47.075,0</coordinates></Point></Placemark><Placemark><name>Ski Saint-Bruno</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-73.3315,45.5554,0</coordinates></Point></Placemark><Placemark><name>Ski Vallee Bleue</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.206,46.0305,0</coordinates></Point></Placemark><Placemark><name>Sommet Edelweiss</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-75.903,45.573,0</coordinates></Point></Placemark><Placemark><name>Sommet Gabriel</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.095,45.94,0</coordinates></Point></Placemark><Placemark><name>Sommet Morin Heights</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.247,45.893,0</coordinates></Point></Placemark><Placemark><name>Sommet Olympia</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.136,45.9047,0</coordinates></Point></Placemark><Placemark><name>Sommet Saint-Sauveur</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.1589,45.8875,0</coordinates></Point></Placemark><Placemark><name>Stoneham</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Mont-Sainte-Anne 等合计 7 天)</description><Point><coordinates>-71.3744,47.0275,0</coordinates></Point></Placemark><Placemark><name>Tremblant</name><styleUrl>#Ikon</styleUrl><description>QC — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-74.5853,46.2096,0</coordinates></Point></Placemark><Placemark><name>Val d'Irene</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-67.5636,48.4811,0</coordinates></Point></Placemark></Folder></Document></kml>
+建议：避开圣诞-新年周和周六；工作日夜场（周一至周四）人较少；上山可开车走 Ski Mountain Rd 而非排缆车</description><Point><coordinates>-83.5615,35.7014,0</coordinates></Point></Placemark></Folder><Folder><name>美国中西部</name><Placemark><name>Paoli Peaks</name><styleUrl>#Epic</styleUrl><description>IN — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：迷你
+官网：https://www.paolipeaks.com
+落差(ft)：300
+英亩：65
+雪道：15
+缆车：8
+开放时间：每天 周一至周四 14:30-21:00；周五 14:30-22:00；周六 9:30-22:00；周日 9:30-20:00
+夜场：有：平日夜滑至 21:00-22:00；周末部分场次 'Midnight Madness' 延长至次日 03:00
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：中 — 距路易维尔约 1 小时、印第安纳波利斯约 1.5 小时，同时覆盖两州两个都会区但本身地处乡村
+淡季拥挤：低
+建议：两个方向都会区车程都不算短，错峰空间比纯都市型雪场更大</description><Point><coordinates>-86.5122,38.5551,0</coordinates></Point></Placemark><Placemark><name>Boyne Mountain</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+规模：中
+官网：https://www.boynemountain.com
+落差(ft)：500
+英亩：415
+雪道：65
+缆车：10
+开放时间：每天 周日至周二 9:00-16:30；周三至周六 9:00-21:00
+夜场：有：周三至周六 17:00-21:00，约 90% 雪道开灯，是密歇根最大夜场之一；部分日期另有 'Mountain 'til Midnight' 特别场
+限制日：Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14
+旺季拥挤：中 — 密歇根北部度假型雪场，距底特律约 4 小时、大急流城约 3 小时，周末和假期以外出度假客为主，日常通勤客少
+淡季拥挤：低 — 平日人少，适合错峰
+建议：尽量避开圣诞-新年、总统日周末；26-27 雪季以外已是 Ikon 常驻雪场，人流相对稳定</description><Point><coordinates>-84.9328,45.1639,0</coordinates></Point></Placemark><Placemark><name>Caberfae Peaks</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；限制日12/26-30、1/16-17、2/13-14)
+规模：小
+官网：https://www.caberfaepeaks.com
+英亩：225
+雪道：27
+缆车：5
+开放时间：常规季（1/3 起）每天；早/晚季时段更短 周六 9:00-21:00；周日/周一/周二 10:00-17:00；周三/周四 10:00-20:00；周五 10:00-21:00（圣诞假期 10:00-20:00）
+夜场：有：周三至周六开放夜场，最晚至 21:00（周五周六）；周日至周二 17:00 收班，无夜场
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14
+旺季拥挤：中 — 距大急流城约 1.5 小时，西密歇根区域型雪场
+淡季拥挤：低
+建议：Bonus Mountain 仅 2 天免费额度，用完后与 Ikon 无关，需查当地票价</description><Point><coordinates>-85.725,44.2497,0</coordinates></Point></Placemark><Placemark><name>Mt. Brighton</name><styleUrl>#Epic</styleUrl><description>MI — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：小
+官网：https://www.mtbrighton.com
+落差(ft)：230
+英亩：130
+雪道：25
+缆车：12
+开放时间：每天（26-27 具体开季日期官网待公布） 以往季节周一至周五 10:00-21:00，周六 9:00-21:00，周日 9:00-20:00；26-27 时刻表官网标注待公布
+夜场：有：通常 15:00 起夜滑至打烊；26-27 具体时刻表官网待公布
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 距底特律约 45 分钟，邻近安娜堡/兰辛/弗林特，东南密歇根经典日滑雪场
+淡季拥挤：中
+建议：26-27 雪季具体开业日期和时刻表官网尚未公布，出行前请复核</description><Point><coordinates>-83.813,42.5411,0</coordinates></Point></Placemark><Placemark><name>Snowriver Mountain Resort</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon）)
+规模：中
+官网：https://www.snowriver.com
+落差(ft)：538
+英亩：370
+雪道：73
+缆车：7
+开放时间：Jackson Creek Summit 每天（12/5-4/11）；Black River Basin 仅周五至周一（假日期间及三月每天） 两区均约 9:00-16:00（部分缆车收得更早）
+夜场：无
+限制日：Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon）
+旺季拥挤：低 — 密歇根上半岛偏远位置（距明尼阿波利斯约 200 英里、德卢斯约 110 英里），以周末/度假客为主，非通勤型雪场
+淡季拥挤：低
+建议：26-27 雪季新加入 Ikon 的全量雪场，首年可能吸引更多 Ikon 持卡人，建议提前确认两个分区（原 Indianhead / Blackjack）各自开放情况</description><Point><coordinates>-89.9708,46.5,0</coordinates></Point></Placemark><Placemark><name>The Highlands</name><styleUrl>#Ikon</styleUrl><description>MI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14)
+规模：中
+官网：https://www.highlandsharborsprings.com
+落差(ft)：552
+英亩：435
+雪道：55
+缆车：8
+开放时间：每天 周日至周二 9:00-16:30；周三至周六 9:00-21:00
+夜场：有：周三至周六部分时段 17:00-21:00（含加热缆车）
+限制日：Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14
+旺季拥挤：中 — 与 Boyne Mountain 同属 Boyne 度假村群（相距约 1.5 小时），度假客为主
+淡季拥挤：低
+建议：官网曾用名 Boyne Highlands，现用 highlandsharborsprings.com；出行前确认最新营业时间</description><Point><coordinates>-84.932,45.4693,0</coordinates></Point></Placemark><Placemark><name>Afton Alps</name><styleUrl>#Epic</styleUrl><description>MN — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：中
+官网：https://www.aftonalps.com
+落差(ft)：350
+英亩：300
+雪道：50
+缆车：17
+开放时间：每天 周一至周五 10:00-21:00；周六 9:30-21:00；周日 9:30-20:00（开季初期时刻可能不同）
+夜场：有：夜滑票单独销售，另有 'Dew After Dark' 主题夜场；具体熄灯时间未在官网公开
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 距双子城（明尼阿波利斯-圣保罗）约 25 英里，是该都会区经典日滑雪场
+淡季拥挤：中
+建议：周末上午最挤，平日傍晚相对宽松</description><Point><coordinates>-92.7907,44.8545,0</coordinates></Point></Placemark><Placemark><name>Buck Hill</name><styleUrl>#Ikon</styleUrl><description>MN — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；限制日12/26-30、1/16-17、2/13-14)
+规模：迷你
+官网：https://www.buckhill.com
+落差(ft)：262
+雪道：15
+开放时间：每天 周一至周五 10:00-21:00；周六周日 9:00-21:00
+夜场：有：每天开放至 21:00，相当于每晚都有夜滑
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14
+旺季拥挤：高 — 明尼阿波利斯市区型雪场，车程约 20 英里/25-30 分钟，无住宿，纯日滑/夜滑通勤客
+淡季拥挤：中
+建议：典型下班后夜滑雪场，工作日傍晚和周末白天最挤</description><Point><coordinates>-93.2831,44.7239,0</coordinates></Point></Placemark><Placemark><name>Giants Ridge Recreation Area</name><styleUrl>#Ikon</styleUrl><description>MN — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，直接刷卡上缆车；限制日12/26-30、1/16-17、2/13-14)
+规模：小
+官网：https://www.giantsridge.com
+落差(ft)：500
+英亩：202
+雪道：35
+缆车：9
+开放时间：约 12/4-4/3，每天 旺季（1/4-3/22）：周一至周三及周日 9:00-16:00，周四至周六 9:00-20:00；假日周（12/26-1/3）每天 9:00-20:00（官网直接抓取受阻，数据来自搜索快照，出行前建议复核）
+夜场：有：旺季周四至周六及假日周 16:00-20:00 有夜场，约 121 英亩雪道有灯光
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14
+旺季拥挤：中 — 明尼苏达 Iron Range 度假型雪场，距明尼阿波利斯约 3-3.5 小时，自带住宿，以周末/假期客为主
+淡季拥挤：低
+建议：官网有反爬保护，本记录基于搜索引擎快照而非直接抓取，建议出行前致电或查官网确认时刻表</description><Point><coordinates>-92.3033,47.5757,0</coordinates></Point></Placemark><Placemark><name>Lutsen Mountains</name><styleUrl>#Ikon</styleUrl><description>MN — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon，原为 Epic）)
+规模：大
+官网：https://www.lutsen.com
+落差(ft)：1088
+英亩：1000
+雪道：84
+缆车：7
+开放时间：每天（12/11-4/4）；4/9-5/2 仅周五至周日 9:00-16:00；缆车（含观光缆车）9:30-15:30，15:30-16:00 仅下行
+夜场：有：仅 'Family Fest' 场次在 Ullr 缆车开放，非每日夜场：12/21、1/15、2/26、3/12，09:00-19:00
+限制日：Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14
+旺季拥挤：中 — 苏必利尔湖北岸度假型雪场，距明尼阿波利斯约 5 小时车程，以周末/假期度假客为主
+淡季拥挤：低
+建议：26-27 新加入 Ikon（此前在 Epic）；官网雪道/缆车数据近期因扩建更新，出行前以官网为准</description><Point><coordinates>-90.7151,47.664,0</coordinates></Point></Placemark><Placemark><name>Wild Mountain</name><styleUrl>#Ikon</styleUrl><description>MN — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；限制日12/26-30、1/16-17、2/13-14)
+规模：小
+官网：https://www.wildmountain.com
+落差(ft)：300
+英亩：100
+雪道：26
+开放时间：每天 早季：周六至周四 10:00-21:00，周五 10:00-22:00；常规季时刻表官网与第三方信息不一致，出行前建议复核
+夜场：有：全周均有夜场，以开季早、营业至晚著称
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14
+旺季拥挤：高 — 距明尼阿波利斯约 1 小时，适合下班/周末直达的日滑客
+淡季拥挤：中
+建议：夏季另有水上乐园，是双季节目的地；滑雪季仍以日滑为主</description><Point><coordinates>-92.7056,45.4889,0</coordinates></Point></Placemark><Placemark><name>Hidden Valley</name><styleUrl>#Epic</styleUrl><description>MO — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：迷你
+官网：https://www.hiddenvalleyski.com
+落差(ft)：320
+英亩：65
+雪道：13
+缆车：10
+开放时间：每天 周一至周四 13:00-21:00；周五 13:00-22:00；周六 9:00-22:00；周日 9:00-20:00
+夜场：有：全场有灯光，每天 15:00 起夜滑；12 月底后周五周六另设 'Midnight Skiing'
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 距圣路易斯市区约 30 分钟，是本次新增中西部雪场里离都会区最近的一个
+淡季拥挤：中
+建议：三座山头地形分散，旺季周末建议错峰或优先选人少的山头</description><Point><coordinates>-90.6508,38.5354,0</coordinates></Point></Placemark><Placemark><name>Snow Creek</name><styleUrl>#Epic</styleUrl><description>MO — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：迷你
+官网：https://www.skisnowcreek.com
+落差(ft)：300
+英亩：25
+雪道：14
+缆车：5
+开放时间：每天 周一至周三 16:00-21:00；周四周五 12:00-21:00；周六周日 9:00-21:00
+夜场：有：平日傍晚起夜场较多（周一至周三 16:00 起）；另有不定期 'Midnight Madness'（中午至午夜）
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 距堪萨斯城约 35-40 分钟，是本批最小的雪场（仅 25 英亩），小面积+近都会区意味着容易拥挤
+淡季拥挤：中
+建议：面积小，旺季周末建议尽量早到</description><Point><coordinates>-94.9708,39.4673,0</coordinates></Point></Placemark><Placemark><name>Alpine Valley</name><styleUrl>#Epic</styleUrl><description>OH — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：迷你
+官网：https://www.alpinevalleyohio.com
+落差(ft)：240
+英亩：72
+雪道：9
+缆车：5
+开放时间：每天（周一周二具体营业时段官网未公开） 周三至周五 15:30-21:00；周六 9:00-21:00；周日 9:00-19:00
+夜场：有：'Adventure After Dark' 夜场每周开放，平日 15:30 起至打烊
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 距克利夫兰约 30-40 分钟，俄亥俄降雪量最高的雪场之一（约 120 英寸/季）
+淡季拥挤：中
+建议：周一周二营业时段官网未列明，出行前建议致电确认</description><Point><coordinates>-81.2662,41.5303,0</coordinates></Point></Placemark><Placemark><name>Boston Mills</name><styleUrl>#Epic</styleUrl><description>OH — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：小
+官网：https://www.bmbw.com
+落差(ft)：264
+雪道：18
+缆车：15
+开放时间：每天 平日约 15:30-21:00；周末约 9:00-21:00（与姐妹雪场 Brandywine 共用统一时刻表，运营方官网不按单一山头分别公布）
+夜场：有：全场有灯光，与 Brandywine 共用夜滑时段：平日至 22:30，周五周六至次日 01:00；一张票两山通用
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 位于国家公园内（Cuyahoga Valley NP），距阿克伦约 20-25 分钟、克利夫兰约 30 分钟
+淡季拥挤：中
+建议：官网公布的面积/雪道/缆车数为 Boston Mills + Brandywine 合并统计，并非单山头独立数据</description><Point><coordinates>-81.5644,41.2647,0</coordinates></Point></Placemark><Placemark><name>Brandywine</name><styleUrl>#Epic</styleUrl><description>OH — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：迷你
+官网：https://www.bmbw.com
+落差(ft)：240
+开放时间：每天 与 Boston Mills 共用统一时刻表：平日约 15:30-21:00；周末约 9:00-21:00
+夜场：有：与 Boston Mills 共用夜滑时段（平日至 22:30，周五周六至次日 01:00）；另设 Polar Blast 夜间雪圈乐园
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 距克利夫兰约 20 分钟，与 Boston Mills 相距约 2 英里，同属一个运营实体
+淡季拥挤：中
+建议：运营方官网（bmbw.com）只公布 Boston Mills + Brandywine 的合并面积/雪道/缆车数，未见单独拆分数字，此条雪道/缆车/面积暂缺，仅保留落差与山顶海拔</description><Point><coordinates>-81.5517,41.285,0</coordinates></Point></Placemark><Placemark><name>Mad River Mountain</name><styleUrl>#Epic</styleUrl><description>OH — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：小
+官网：https://www.skimadriver.com
+落差(ft)：300
+英亩：144
+雪道：16
+缆车：9
+开放时间：每天 周一/周二/周四 10:00-21:30；周三 11:00-21:30；周五 10:00-次日 02:00；周六 9:00-次日 02:00；周日 9:00-21:30
+夜场：有：每周 7 天均有夜滑，约 15:00 起；周五周六延长至次日 02:00（'Midnight Madness' 式场次）
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 距哥伦布、代顿均约 45 分钟，俄亥俄州面积最大的雪场，覆盖两大都会区
+淡季拥挤：中
+建议：周五周六深夜场是本地特色，适合错峰夜滑</description><Point><coordinates>-83.6778,40.3181,0</coordinates></Point></Placemark><Placemark><name>Crystal Ridge Ski Area</name><styleUrl>#Ikon</styleUrl><description>WI — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）)
+规模：迷你
+官网：https://crystalridge.com
+落差(ft)：230
+英亩：50
+雪道：6
+缆车：5
+开放时间：每天 周一至周四 16:00-21:00；周五 13:00-21:00；周六 10:00-21:00；周日 10:00-20:00（圣诞/跨年及总统日等假期 10:00-21:00 每天，圣诞节休息）
+夜场：有：平日 16:00 才开门，营业时段本身即为夜滑，至 21:00（周日 20:00）
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）
+旺季拥挤：高 — 位于密尔沃基市区内 Franklin（Ballpark Commons），车程约 15-19 分钟，雪场很小（仅 6 条雪道），加上 26-27 新加入 Ikon，旺季极易拥挤
+淡季拥挤：中
+建议：建议平日傍晚去，周末尽量避开刚开门时段</description><Point><coordinates>-88.0177,42.9159,0</coordinates></Point></Placemark><Placemark><name>Devil's Head Resort</name><styleUrl>#Ikon</styleUrl><description>WI — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）)
+规模：小
+官网：https://www.devilsheadresort.com
+落差(ft)：500
+英亩：300
+雪道：30
+缆车：8
+开放时间：季节性开放（约 11 月-4 月）每天 周一至周三 10:00-21:00；周四周五 10:00-22:00；周六 9:00-22:00；周日 9:00-21:00；假日 9:00-22:00
+夜场：有：约 80% 雪道有灯光；周日至周三至 21:00，周四至周六/假日至 22:00
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）
+旺季拥挤：中 — 距麦迪逊约 1 小时，威斯康星第三大雪场，自带住宿可吸引芝加哥周末客（约 3 小时）
+淡季拥挤：低
+建议：26-27 新加入 Ikon Bonus Mountain，首年旺季/周四特别场可能较挤</description><Point><coordinates>-89.6269,43.418,0</coordinates></Point></Placemark><Placemark><name>Granite Peak</name><styleUrl>#Ikon</styleUrl><description>WI — Ikon limited (Ikon 7 天 / Base 5 天；Base限制日：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon，原为 Epic）)
+规模：中
+官网：https://www.skigranitepeak.com
+落差(ft)：700
+英亩：400
+雪道：67
+缆车：7
+开放时间：每天（12/11-4/4 核心季） 周一周二 10:00-20:00；周三周四 10:00-21:00；周五 9:00-21:00；周六/假日 9:00-21:00；周日/假日次日周一 9:00-20:00
+夜场：有：几乎每个营业日均开放至 20:00-21:00，约 73% 雪道有灯光
+限制日：Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14
+旺季拥挤：高 — 经州际公路可直达密尔沃基（约 3 小时）、麦迪逊（约 2.3 小时）、明尼阿波利斯（约 3 小时），是威斯康星州最大雪场，26-27 新加入 Ikon 首年客流可能明显增加
+淡季拥挤：中
+建议：26-27 新加入 Ikon（此前在 Epic），建议周末尽量早到或改走平日</description><Point><coordinates>-89.6825,44.9286,0</coordinates></Point></Placemark><Placemark><name>Little Switzerland</name><styleUrl>#Ikon</styleUrl><description>WI — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）)
+规模：迷你
+官网：https://littleswitz.com
+落差(ft)：200
+英亩：50
+雪道：16
+开放时间：每天 周一至周四 16:00-21:30；周五 10:00-21:30；周六 9:00-21:30；周日 9:00-20:30（假期 9:00-21:30，平安夜 9:00-14:00，圣诞节休息）
+夜场：有：平日 16:00 起即为夜滑时段，至 21:30（周日 20:30）
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）
+旺季拥挤：高 — 距密尔沃基约 30 英里，雪场不大，26-27 新加入 Ikon 且正更换两条新缆车，容量/人流可能有变化
+淡季拥挤：中
+建议：2026-27 雪季在更换 1、2 号缆车（新 Skytrac 四人高速缆车），实际运力请以官网公告为准</description><Point><coordinates>-88.2789,43.338,0</coordinates></Point></Placemark><Placemark><name>Nordic Mountain</name><styleUrl>#Ikon</styleUrl><description>WI — Ikon bonus (Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）)
+规模：迷你
+官网：https://www.nordicmountain.com
+落差(ft)：265
+英亩：60
+开放时间：每天 周一至周四 16:30-21:30；周五 10:00-21:30；周六 9:00-21:30；周日 9:00-20:30（假期 9:00-21:30）
+夜场：有：平日 16:30 起、周末全天均至 21:30（周日 20:30）；另有周三周四不限次夜间雪圈
+限制日：Bonus Mountain 仅限完整 Ikon；限制日12/26-30、1/16-17、2/13-14（26-27 新加入）
+旺季拥挤：低 — 位置较偏（Wild Rose, WI），距密尔沃基/麦迪逊均 2 小时以上，以本地家庭客为主
+淡季拥挤：低
+建议：雪道/缆车数量官网未公布具体数字，出行前可致电确认容量</description><Point><coordinates>-89.1812,44.1214,0</coordinates></Point></Placemark><Placemark><name>Wilmot Mountain</name><styleUrl>#Epic</styleUrl><description>WI — Epic unlimited (Vail 自营；Epic / Epic Local 无限次无限制日)
+规模：小
+官网：https://www.wilmotmountain.com
+落差(ft)：190
+英亩：120
+雪道：25
+缆车：10
+开放时间：每天 周一至周五 10:00-21:00；周六周日 9:00-21:00
+夜场：有：100% 雪道有灯光，是中西部最大全场夜滑雪场之一，至 21:00
+限制日：无（Epic / Epic Local 中西部雪场均无限制日，也无需预约）
+旺季拥挤：高 — 地处威斯康星/伊利诺伊州界，距芝加哥约 1 小时、密尔沃基约 40 分钟，同时覆盖两大都会区
+淡季拥挤：中
+建议：横跨两大都会区客源，周末与芝加哥假期出行高峰尤其拥挤</description><Point><coordinates>-88.1889,42.5,0</coordinates></Point></Placemark></Folder><Folder><name>落基山</name><Placemark><name>Monarch Mountain</name><styleUrl>#Snow</styleUrl><description>CO — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-106.332,38.5124,0</coordinates></Point></Placemark><Placemark><name>Snow King Mountain</name><styleUrl>#Snow</styleUrl><description>WY — Snow limited (仅 Snow Pass 2 天（不在 Triple Play）)</description><Point><coordinates>-110.7609,43.4752,0</coordinates></Point></Placemark></Folder><Folder><name>加拿大东部</name><Placemark><name>Marble Mountain</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-57.8298,48.9489,0</coordinates></Point></Placemark><Placemark><name>Smokey Mountain Ski Club</name><styleUrl>#Indy</styleUrl><description>NL — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-66.9213,52.9785,0</coordinates></Point></Placemark><Placemark><name>Ski Martock</name><styleUrl>#Snow</styleUrl><description>NS — Snow limited (Snow Pass 2 天 + Triple Play)</description><Point><coordinates>-64.165,44.9346,0</coordinates></Point></Placemark><Placemark><name>Blue Mountain</name><styleUrl>#Ikon</styleUrl><description>ON — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-80.3164,44.5017,0</coordinates></Point></Placemark><Placemark><name>Calabogie Peaks Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-76.7869,45.269,0</coordinates></Point></Placemark><Placemark><name>Hardwood Ski and Bike</name><styleUrl>#Indy</styleUrl><description>ON — Indy bonus (越野滑雪（XC）合作点：Indy XC Pass 可用，Base/Indy+ 含有限 XC 天数; 需预约)</description><Point><coordinates>-79.6063,44.5234,0</coordinates></Point></Placemark><Placemark><name>Hockley Valley Resort</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-80.0471,43.9777,0</coordinates></Point></Placemark><Placemark><name>Loch Lomond</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.3469,48.2938,0</coordinates></Point></Placemark><Placemark><name>Mount Baldy Ski Area</name><styleUrl>#Indy</styleUrl><description>ON — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-89.128,48.526,0</coordinates></Point></Placemark><Placemark><name>Bromont</name><styleUrl>#Multi</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play（2026-27 新增）); MC limited (2 天免费 + 额外天数 5 折；限制日：无；无需预约，实体卡不能直刷，须到售票处凭确认邮件 + 证件办理可充值卡（押金 5 加元）；有夜场)</description><Point><coordinates>-72.638,45.3034,0</coordinates></Point></Placemark><Placemark><name>Camp Fortune</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.8435,45.5108,0</coordinates></Point></Placemark><Placemark><name>Centre Vorlage</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-75.9382,45.6456,0</coordinates></Point></Placemark><Placemark><name>Destination Owl's Head</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base限制日：圣诞/新年)</description><Point><coordinates>-72.311,45.0587,0</coordinates></Point></Placemark><Placemark><name>Le Massif de Charlevoix</name><styleUrl>#Multi</styleUrl><description>QC — Ikon limited (Ikon 7 天 / Base 5 天); MC limited (2 天免费 + 额外天数 5 折；限制日：无；预约可选（提前 72 小时邮件 mountaincollective@lemassif.com），须到山顶售票处凭卡/确认邮件 + 证件领取可充值卡)</description><Point><coordinates>-70.57,47.286,0</coordinates></Point></Placemark><Placemark><name>Massif du Sud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.4897,46.6215,0</coordinates></Point></Placemark><Placemark><name>Mont Rigaud</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.3352,45.4635,0</coordinates></Point></Placemark><Placemark><name>Mont Sutton</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; Base 部分限制日(12/27-28, 2 月多数周末, 3/1-3/7/27))</description><Point><coordinates>-72.5613,45.1046,0</coordinates></Point></Placemark><Placemark><name>Mont-Edouard</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-70.2683,48.2025,0</coordinates></Point></Placemark><Placemark><name>Mont-Kanasuta</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-79.399,48.1866,0</coordinates></Point></Placemark><Placemark><name>Mont-Sainte-Anne</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Stoneham 等 RCR 雪场合计 7 天)</description><Point><coordinates>-70.9071,47.075,0</coordinates></Point></Placemark><Placemark><name>Ski Saint-Bruno</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）; 26/27 新增)</description><Point><coordinates>-73.3315,45.5554,0</coordinates></Point></Placemark><Placemark><name>Ski Vallee Bleue</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-74.206,46.0305,0</coordinates></Point></Placemark><Placemark><name>Sommet Edelweiss</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-75.903,45.573,0</coordinates></Point></Placemark><Placemark><name>Sommet Gabriel</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.095,45.94,0</coordinates></Point></Placemark><Placemark><name>Sommet Morin Heights</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.247,45.893,0</coordinates></Point></Placemark><Placemark><name>Sommet Olympia</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.136,45.9047,0</coordinates></Point></Placemark><Placemark><name>Sommet Saint-Sauveur</name><styleUrl>#Snow</styleUrl><description>QC — Snow bonus (仅 Snow Triple Play)</description><Point><coordinates>-74.1589,45.8875,0</coordinates></Point></Placemark><Placemark><name>Stoneham</name><styleUrl>#Epic</styleUrl><description>QC — Epic limited (合作雪场（RCR）；完整 Epic 与 Mont-Sainte-Anne 等合计 7 天)</description><Point><coordinates>-71.3744,47.0275,0</coordinates></Point></Placemark><Placemark><name>Tremblant</name><styleUrl>#Ikon</styleUrl><description>QC — Ikon unlimited (Ikon 无限次；Base 无限次但有限制日)</description><Point><coordinates>-74.5853,46.2096,0</coordinates></Point></Placemark><Placemark><name>Val d'Irene</name><styleUrl>#Indy</styleUrl><description>QC — Indy limited (2 天（第 3 天 75 折）)</description><Point><coordinates>-67.5636,48.4811,0</coordinates></Point></Placemark></Folder></Document></kml>

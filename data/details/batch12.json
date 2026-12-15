@@ -1,0 +1,618 @@
+[
+ {
+  "id": "boyne|MI",
+  "name": "Boyne Mountain",
+  "blackout": "Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14",
+  "days_open": "每天",
+  "hours": "周日至周二 9:00-16:30；周三至周六 9:00-21:00",
+  "night": {
+   "has": true,
+   "detail": "周三至周六 17:00-21:00，约 90% 雪道开灯，是密歇根最大夜场之一；部分日期另有 'Mountain 'til Midnight' 特别场"
+  },
+  "crowd": {
+   "peak": "中 — 密歇根北部度假型雪场，距底特律约 4 小时、大急流城约 3 小时，周末和假期以外出度假客为主，日常通勤客少",
+   "offpeak": "低 — 平日人少，适合错峰",
+   "tip": "尽量避开圣诞-新年、总统日周末；26-27 雪季以外已是 Ikon 常驻雪场，人流相对稳定"
+  },
+  "size": {
+   "vertical_ft": 500,
+   "acres": 415,
+   "trails": 65,
+   "lifts": 10,
+   "summit_ft": 1152
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.boynemountain.com/mountain-stats",
+   "https://www.boynemountain.com/directions"
+  ]
+ },
+ {
+  "id": "highlands|MI",
+  "name": "The Highlands",
+  "blackout": "Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14",
+  "days_open": "每天",
+  "hours": "周日至周二 9:00-16:30；周三至周六 9:00-21:00",
+  "night": {
+   "has": true,
+   "detail": "周三至周六部分时段 17:00-21:00（含加热缆车）"
+  },
+  "crowd": {
+   "peak": "中 — 与 Boyne Mountain 同属 Boyne 度假村群（相距约 1.5 小时），度假客为主",
+   "offpeak": "低",
+   "tip": "官网曾用名 Boyne Highlands，现用 highlandsharborsprings.com；出行前确认最新营业时间"
+  },
+  "size": {
+   "vertical_ft": 552,
+   "acres": 435,
+   "trails": 55,
+   "lifts": 8,
+   "summit_ft": 1325
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.highlandsharborsprings.com/media-room/resort-stats"
+  ]
+ },
+ {
+  "id": "snowriver|MI",
+  "name": "Snowriver Mountain Resort",
+  "blackout": "Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon）",
+  "days_open": "Jackson Creek Summit 每天（12/5-4/11）；Black River Basin 仅周五至周一（假日期间及三月每天）",
+  "hours": "两区均约 9:00-16:00（部分缆车收得更早）",
+  "night": {
+   "has": false,
+   "detail": "官网时刻表两区收盘时间一致为 16:00，未见夜场说明；第三方信息与此冲突，未独立核实"
+  },
+  "crowd": {
+   "peak": "低 — 密歇根上半岛偏远位置（距明尼阿波利斯约 200 英里、德卢斯约 110 英里），以周末/度假客为主，非通勤型雪场",
+   "offpeak": "低",
+   "tip": "26-27 雪季新加入 Ikon 的全量雪场，首年可能吸引更多 Ikon 持卡人，建议提前确认两个分区（原 Indianhead / Blackjack）各自开放情况"
+  },
+  "size": {
+   "vertical_ft": 538,
+   "acres": 370,
+   "trails": 73,
+   "lifts": 7,
+   "summit_ft": 1750
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.snowriver.com/mountain-info/trail-map-mountain-stats",
+   "https://www.snowriver.com/mountain-info/hours-of-operation"
+  ]
+ },
+ {
+  "id": "granitepeak|WI",
+  "name": "Granite Peak",
+  "blackout": "Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14",
+  "days_open": "每天（12/11-4/4 核心季）",
+  "hours": "周一周二 10:00-20:00；周三周四 10:00-21:00；周五 9:00-21:00；周六/假日 9:00-21:00；周日/假日次日周一 9:00-20:00",
+  "night": {
+   "has": true,
+   "detail": "几乎每个营业日均开放至 20:00-21:00，约 73% 雪道有灯光"
+  },
+  "crowd": {
+   "peak": "高 — 经州际公路可直达密尔沃基（约 3 小时）、麦迪逊（约 2.3 小时）、明尼阿波利斯（约 3 小时），是威斯康星州最大雪场，26-27 新加入 Ikon 首年客流可能明显增加",
+   "offpeak": "中",
+   "tip": "26-27 新加入 Ikon（此前在 Epic），建议周末尽量早到或改走平日"
+  },
+  "size": {
+   "vertical_ft": 700,
+   "acres": 400,
+   "trails": 67,
+   "lifts": 7,
+   "summit_ft": 1942
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.skigranitepeak.com/mountain-info/trail-map-mountain-stats"
+  ]
+ },
+ {
+  "id": "lutsenmountains|MN",
+  "name": "Lutsen Mountains",
+  "blackout": "Ikon 无；Ikon Base：12/26-30、1/16-17、2/13-14",
+  "days_open": "每天（12/11-4/4）；4/9-5/2 仅周五至周日",
+  "hours": "9:00-16:00；缆车（含观光缆车）9:30-15:30，15:30-16:00 仅下行",
+  "night": {
+   "has": true,
+   "detail": "仅 'Family Fest' 场次在 Ullr 缆车开放，非每日夜场：12/21、1/15、2/26、3/12，09:00-19:00"
+  },
+  "crowd": {
+   "peak": "中 — 苏必利尔湖北岸度假型雪场，距明尼阿波利斯约 5 小时车程，以周末/假期度假客为主",
+   "offpeak": "低",
+   "tip": "26-27 新加入 Ikon（此前在 Epic）；官网雪道/缆车数据近期因扩建更新，出行前以官网为准"
+  },
+  "size": {
+   "vertical_ft": 1088,
+   "acres": 1000,
+   "trails": 84,
+   "lifts": 7
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.lutsen.com/mountain-info/trail-map-mountain-stats",
+   "https://www.lutsen.com/mountain-info/hours-of-operation"
+  ]
+ },
+ {
+  "id": "caberfaepeaks|MI",
+  "name": "Caberfae Peaks",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14",
+  "days_open": "常规季（1/3 起）每天；早/晚季时段更短",
+  "hours": "周六 9:00-21:00；周日/周一/周二 10:00-17:00；周三/周四 10:00-20:00；周五 10:00-21:00（圣诞假期 10:00-20:00）",
+  "night": {
+   "has": true,
+   "detail": "周三至周六开放夜场，最晚至 21:00（周五周六）；周日至周二 17:00 收班，无夜场"
+  },
+  "crowd": {
+   "peak": "中 — 距大急流城约 1.5 小时，西密歇根区域型雪场",
+   "offpeak": "低",
+   "tip": "Bonus Mountain 仅 2 天免费额度，用完后与 Ikon 无关，需查当地票价"
+  },
+  "size": {
+   "acres": 225,
+   "trails": 27,
+   "lifts": 5
+  },
+  "confidence": "low",
+  "sources": [
+   "https://caberfaepeaks.com/home/operating-hours/"
+  ]
+ },
+ {
+  "id": "devilshead|WI",
+  "name": "Devil's Head Resort",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）",
+  "days_open": "季节性开放（约 11 月-4 月）每天",
+  "hours": "周一至周三 10:00-21:00；周四周五 10:00-22:00；周六 9:00-22:00；周日 9:00-21:00；假日 9:00-22:00",
+  "night": {
+   "has": true,
+   "detail": "约 80% 雪道有灯光；周日至周三至 21:00，周四至周六/假日至 22:00"
+  },
+  "crowd": {
+   "peak": "中 — 距麦迪逊约 1 小时，威斯康星第三大雪场，自带住宿可吸引芝加哥周末客（约 3 小时）",
+   "offpeak": "低",
+   "tip": "26-27 新加入 Ikon Bonus Mountain，首年旺季/周四特别场可能较挤"
+  },
+  "size": {
+   "vertical_ft": 500,
+   "acres": 300,
+   "trails": 30,
+   "lifts": 8
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.devilsheadresort.com"
+  ]
+ },
+ {
+  "id": "crystalridge|WI",
+  "name": "Crystal Ridge Ski Area",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）",
+  "days_open": "每天",
+  "hours": "周一至周四 16:00-21:00；周五 13:00-21:00；周六 10:00-21:00；周日 10:00-20:00（圣诞/跨年及总统日等假期 10:00-21:00 每天，圣诞节休息）",
+  "night": {
+   "has": true,
+   "detail": "平日 16:00 才开门，营业时段本身即为夜滑，至 21:00（周日 20:00）"
+  },
+  "crowd": {
+   "peak": "高 — 位于密尔沃基市区内 Franklin（Ballpark Commons），车程约 15-19 分钟，雪场很小（仅 6 条雪道），加上 26-27 新加入 Ikon，旺季极易拥挤",
+   "offpeak": "中",
+   "tip": "建议平日傍晚去，周末尽量避开刚开门时段"
+  },
+  "size": {
+   "vertical_ft": 230,
+   "acres": 50,
+   "trails": 6,
+   "lifts": 5
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://crystalridge.com/directions",
+   "https://crystalridge.com/mountain-info/hours"
+  ]
+ },
+ {
+  "id": "littleswitzerland|WI",
+  "name": "Little Switzerland",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）",
+  "days_open": "每天",
+  "hours": "周一至周四 16:00-21:30；周五 10:00-21:30；周六 9:00-21:30；周日 9:00-20:30（假期 9:00-21:30，平安夜 9:00-14:00，圣诞节休息）",
+  "night": {
+   "has": true,
+   "detail": "平日 16:00 起即为夜滑时段，至 21:30（周日 20:30）"
+  },
+  "crowd": {
+   "peak": "高 — 距密尔沃基约 30 英里，雪场不大，26-27 新加入 Ikon 且正更换两条新缆车，容量/人流可能有变化",
+   "offpeak": "中",
+   "tip": "2026-27 雪季在更换 1、2 号缆车（新 Skytrac 四人高速缆车），实际运力请以官网公告为准"
+  },
+  "size": {
+   "vertical_ft": 200,
+   "acres": 50,
+   "trails": 16,
+   "summit_ft": 1269
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://littleswitz.com/directions",
+   "https://littleswitz.com/mountain-info/hours"
+  ]
+ },
+ {
+  "id": "nordic|WI",
+  "name": "Nordic Mountain",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）",
+  "days_open": "每天",
+  "hours": "周一至周四 16:30-21:30；周五 10:00-21:30；周六 9:00-21:30；周日 9:00-20:30（假期 9:00-21:30）",
+  "night": {
+   "has": true,
+   "detail": "平日 16:30 起、周末全天均至 21:30（周日 20:30）；另有周三周四不限次夜间雪圈"
+  },
+  "crowd": {
+   "peak": "低 — 位置较偏（Wild Rose, WI），距密尔沃基/麦迪逊均 2 小时以上，以本地家庭客为主",
+   "offpeak": "低",
+   "tip": "雪道/缆车数量官网未公布具体数字，出行前可致电确认容量"
+  },
+  "size": {
+   "vertical_ft": 265,
+   "acres": 60,
+   "summit_ft": 1137
+  },
+  "confidence": "low",
+  "sources": [
+   "https://nordicmountain.com/directions",
+   "https://nordicmountain.com/mountain-info/hours-0"
+  ]
+ },
+ {
+  "id": "buckhill|MN",
+  "name": "Buck Hill",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14",
+  "days_open": "每天",
+  "hours": "周一至周五 10:00-21:00；周六周日 9:00-21:00",
+  "night": {
+   "has": true,
+   "detail": "每天开放至 21:00，相当于每晚都有夜滑"
+  },
+  "crowd": {
+   "peak": "高 — 明尼阿波利斯市区型雪场，车程约 20 英里/25-30 分钟，无住宿，纯日滑/夜滑通勤客",
+   "offpeak": "中",
+   "tip": "典型下班后夜滑雪场，工作日傍晚和周末白天最挤"
+  },
+  "size": {
+   "vertical_ft": 262,
+   "trails": 15,
+   "summit_ft": 1211
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.buckhill.com/hours/",
+   "https://www.buckhill.com/winter-trail-map/"
+  ]
+ },
+ {
+  "id": "giantsridgerecreation|MN",
+  "name": "Giants Ridge Recreation Area",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14",
+  "days_open": "约 12/4-4/3，每天",
+  "hours": "旺季（1/4-3/22）：周一至周三及周日 9:00-16:00，周四至周六 9:00-20:00；假日周（12/26-1/3）每天 9:00-20:00（官网直接抓取受阻，数据来自搜索快照，出行前建议复核）",
+  "night": {
+   "has": true,
+   "detail": "旺季周四至周六及假日周 16:00-20:00 有夜场，约 121 英亩雪道有灯光"
+  },
+  "crowd": {
+   "peak": "中 — 明尼苏达 Iron Range 度假型雪场，距明尼阿波利斯约 3-3.5 小时，自带住宿，以周末/假期客为主",
+   "offpeak": "低",
+   "tip": "官网有反爬保护，本记录基于搜索引擎快照而非直接抓取，建议出行前致电或查官网确认时刻表"
+  },
+  "size": {
+   "vertical_ft": 500,
+   "acres": 202,
+   "trails": 35,
+   "lifts": 9,
+   "summit_ft": 1972
+  },
+  "confidence": "low",
+  "sources": [
+   "https://www.giantsridge.com/ (via search snapshot, direct fetch blocked)"
+  ]
+ },
+ {
+  "id": "wild|MN",
+  "name": "Wild Mountain",
+  "blackout": "Bonus Mountain 仅限完整 Ikon；blackout 12/26-30、1/16-17、2/13-14",
+  "days_open": "每天",
+  "hours": "早季：周六至周四 10:00-21:00，周五 10:00-22:00；常规季时刻表官网与第三方信息不一致，出行前建议复核",
+  "night": {
+   "has": true,
+   "detail": "全周均有夜场，以开季早、营业至晚著称"
+  },
+  "crowd": {
+   "peak": "高 — 距明尼阿波利斯约 1 小时，适合下班/周末直达的日滑客",
+   "offpeak": "中",
+   "tip": "夏季另有水上乐园，是双季节目的地；滑雪季仍以日滑为主"
+  },
+  "size": {
+   "vertical_ft": 300,
+   "acres": 100,
+   "trails": 26
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.wildmountain.com/wild-mountain/mountain-info/hours-of-operation"
+  ]
+ },
+ {
+  "id": "aftonalps|MN",
+  "name": "Afton Alps",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "周一至周五 10:00-21:00；周六 9:30-21:00；周日 9:30-20:00（开季初期时刻可能不同）",
+  "night": {
+   "has": true,
+   "detail": "夜滑票单独销售，另有 'Dew After Dark' 主题夜场；具体熄灯时间未在官网公开"
+  },
+  "crowd": {
+   "peak": "高 — 距双子城（明尼阿波利斯-圣保罗）约 25 英里，是该都会区经典日滑雪场",
+   "offpeak": "中",
+   "tip": "周末上午最挤，平日傍晚相对宽松"
+  },
+  "size": {
+   "vertical_ft": 350,
+   "acres": 300,
+   "trails": 50,
+   "lifts": 17,
+   "summit_ft": 700
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.aftonalps.com/the-mountain/about-the-mountain/mountain-info.aspx",
+   "https://www.aftonalps.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+  ]
+ },
+ {
+  "id": "brighton|MI",
+  "name": "Mt. Brighton",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天（26-27 具体开季日期官网待公布）",
+  "hours": "以往季节周一至周五 10:00-21:00，周六 9:00-21:00，周日 9:00-20:00；26-27 时刻表官网标注待公布",
+  "night": {
+   "has": true,
+   "detail": "通常 15:00 起夜滑至打烊；26-27 具体时刻表官网待公布"
+  },
+  "crowd": {
+   "peak": "高 — 距底特律约 45 分钟，邻近安娜堡/兰辛/弗林特，东南密歇根经典日滑雪场",
+   "offpeak": "中",
+   "tip": "26-27 雪季具体开业日期和时刻表官网尚未公布，出行前请复核"
+  },
+  "size": {
+   "vertical_ft": 230,
+   "acres": 130,
+   "trails": 25,
+   "lifts": 12,
+   "summit_ft": 1330
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.mtbrighton.com/the-mountain/about-the-mountain/mountain-info.aspx",
+   "https://www.mtbrighton.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+  ]
+ },
+ {
+  "id": "wilmot|WI",
+  "name": "Wilmot Mountain",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "周一至周五 10:00-21:00；周六周日 9:00-21:00",
+  "night": {
+   "has": true,
+   "detail": "100% 雪道有灯光，是中西部最大全场夜滑雪场之一，至 21:00"
+  },
+  "crowd": {
+   "peak": "高 — 地处威斯康星/伊利诺伊州界，距芝加哥约 1 小时、密尔沃基约 40 分钟，同时覆盖两大都会区",
+   "offpeak": "中",
+   "tip": "横跨两大都会区客源，周末与芝加哥假期出行高峰尤其拥挤"
+  },
+  "size": {
+   "vertical_ft": 190,
+   "acres": 120,
+   "trails": 25,
+   "lifts": 10,
+   "summit_ft": 960
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.wilmotmountain.com/the-mountain/about-the-mountain/mountain-info.aspx",
+   "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+  ]
+ },
+ {
+  "id": "madriver|OH",
+  "name": "Mad River Mountain",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "周一/周二/周四 10:00-21:30；周三 11:00-21:30；周五 10:00-次日 02:00；周六 9:00-次日 02:00；周日 9:00-21:30",
+  "night": {
+   "has": true,
+   "detail": "每周 7 天均有夜滑，约 15:00 起；周五周六延长至次日 02:00（'Midnight Madness' 式场次）"
+  },
+  "crowd": {
+   "peak": "高 — 距哥伦布、代顿均约 45 分钟，俄亥俄州面积最大的雪场，覆盖两大都会区",
+   "offpeak": "中",
+   "tip": "周五周六深夜场是本地特色，适合错峰夜滑"
+  },
+  "size": {
+   "vertical_ft": 300,
+   "acres": 144,
+   "trails": 16,
+   "lifts": 9,
+   "summit_ft": 1460
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.skimadriver.com/the-mountain/about-the-mountain/mountain-info.aspx"
+  ]
+ },
+ {
+  "id": "alpinevalley|OH",
+  "name": "Alpine Valley",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天（周一周二具体营业时段官网未公开）",
+  "hours": "周三至周五 15:30-21:00；周六 9:00-21:00；周日 9:00-19:00",
+  "night": {
+   "has": true,
+   "detail": "'Adventure After Dark' 夜场每周开放，平日 15:30 起至打烊"
+  },
+  "crowd": {
+   "peak": "高 — 距克利夫兰约 30-40 分钟，俄亥俄降雪量最高的雪场之一（约 120 英寸/季）",
+   "offpeak": "中",
+   "tip": "周一周二营业时段官网未列明，出行前建议致电确认"
+  },
+  "size": {
+   "vertical_ft": 240,
+   "acres": 72,
+   "trails": 9,
+   "lifts": 5,
+   "summit_ft": 1500
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.alpinevalleyohio.com/the-mountain/about-the-mountain/mountain-info.aspx"
+  ]
+ },
+ {
+  "id": "bostonmills|OH",
+  "name": "Boston Mills",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "平日约 15:30-21:00；周末约 9:00-21:00（与姐妹雪场 Brandywine 共用统一时刻表，运营方官网不按单一山头分别公布）",
+  "night": {
+   "has": true,
+   "detail": "全场有灯光，与 Brandywine 共用夜滑时段：平日至 22:30，周五周六至次日 01:00；一张票两山通用"
+  },
+  "crowd": {
+   "peak": "高 — 位于国家公园内（Cuyahoga Valley NP），距阿克伦约 20-25 分钟、克利夫兰约 30 分钟",
+   "offpeak": "中",
+   "tip": "官网公布的面积/雪道/缆车数为 Boston Mills + Brandywine 合并统计，并非单山头独立数据"
+  },
+  "size": {
+   "vertical_ft": 264,
+   "trails": 18,
+   "lifts": 15,
+   "summit_ft": 871
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.bmbw.com/the-mountain/about-the-mountain/mountain-info.aspx"
+  ]
+ },
+ {
+  "id": "brandywine|OH",
+  "name": "Brandywine",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "与 Boston Mills 共用统一时刻表：平日约 15:30-21:00；周末约 9:00-21:00",
+  "night": {
+   "has": true,
+   "detail": "与 Boston Mills 共用夜滑时段（平日至 22:30，周五周六至次日 01:00）；另设 Polar Blast 夜间雪圈乐园"
+  },
+  "crowd": {
+   "peak": "高 — 距克利夫兰约 20 分钟，与 Boston Mills 相距约 2 英里，同属一个运营实体",
+   "offpeak": "中",
+   "tip": "运营方官网（bmbw.com）只公布 Boston Mills + Brandywine 的合并面积/雪道/缆车数，未见单独拆分数字，此条雪道/缆车/面积暂缺，仅保留落差与山顶海拔"
+  },
+  "size": {
+   "vertical_ft": 240,
+   "summit_ft": 871
+  },
+  "confidence": "low",
+  "sources": [
+   "https://www.bmbw.com/the-mountain/about-the-mountain/mountain-info.aspx"
+  ]
+ },
+ {
+  "id": "paolipeaks|IN",
+  "name": "Paoli Peaks",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "周一至周四 14:30-21:00；周五 14:30-22:00；周六 9:30-22:00；周日 9:30-20:00",
+  "night": {
+   "has": true,
+   "detail": "平日夜滑至 21:00-22:00；周末部分场次 'Midnight Madness' 延长至次日 03:00"
+  },
+  "crowd": {
+   "peak": "中 — 距路易维尔约 1 小时、印第安纳波利斯约 1.5 小时，同时覆盖两州两个都会区但本身地处乡村",
+   "offpeak": "低",
+   "tip": "两个方向都会区车程都不算短，错峰空间比纯都市型雪场更大"
+  },
+  "size": {
+   "vertical_ft": 300,
+   "acres": 65,
+   "trails": 15,
+   "lifts": 8,
+   "summit_ft": 900
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.paolipeaks.com/the-mountain/about-the-mountain/mountain-info.aspx",
+   "https://www.paolipeaks.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+  ]
+ },
+ {
+  "id": "hiddenvalley|MO",
+  "name": "Hidden Valley",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "周一至周四 13:00-21:00；周五 13:00-22:00；周六 9:00-22:00；周日 9:00-20:00",
+  "night": {
+   "has": true,
+   "detail": "全场有灯光，每天 15:00 起夜滑；12 月底后周五周六另设 'Midnight Skiing'"
+  },
+  "crowd": {
+   "peak": "高 — 距圣路易斯市区约 30 分钟，是本次新增中西部雪场里离都会区最近的一个",
+   "offpeak": "中",
+   "tip": "三座山头地形分散，旺季周末建议错峰或优先选人少的山头"
+  },
+  "size": {
+   "vertical_ft": 320,
+   "acres": 65,
+   "trails": 13,
+   "lifts": 10,
+   "summit_ft": 860
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.hiddenvalleyski.com/the-mountain/about-the-mountain/mountain-info.aspx"
+  ]
+ },
+ {
+  "id": "snowcreek|MO",
+  "name": "Snow Creek",
+  "blackout": "无（Epic / Epic Local 中西部雪场均无 blackout，也无需预约）",
+  "days_open": "每天",
+  "hours": "周一至周三 16:00-21:00；周四周五 12:00-21:00；周六周日 9:00-21:00",
+  "night": {
+   "has": true,
+   "detail": "平日傍晚起夜场较多（周一至周三 16:00 起）；另有不定期 'Midnight Madness'（中午至午夜）"
+  },
+  "crowd": {
+   "peak": "高 — 距堪萨斯城约 35-40 分钟，是本批最小的雪场（仅 25 英亩），小面积+近都会区意味着容易拥挤",
+   "offpeak": "中",
+   "tip": "面积小，旺季周末建议尽量早到"
+  },
+  "size": {
+   "vertical_ft": 300,
+   "acres": 25,
+   "trails": 14,
+   "lifts": 5,
+   "summit_ft": 1100
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.skisnowcreek.com/the-mountain/about-the-mountain/mountain-info.aspx"
+  ]
+ }
+]

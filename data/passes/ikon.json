@@ -13,5 +13,18 @@
 {"name":"Ski Butternut","state":"MA","lat":42.1830,"lng":-73.3207,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；同上 blackout","base_excluded":true},
 {"name":"Tremblant","state":"QC","lat":46.2096,"lng":-74.5853,"pass":"Ikon","access":"unlimited","note":"Ikon 无限次；Base 无限次但有 blackout","base_excluded":false},
 {"name":"Le Massif de Charlevoix","state":"QC","lat":47.2860,"lng":-70.5700,"pass":"Ikon","access":"limited","note":"Ikon 7 天 / Base 5 天","base_excluded":false},
-{"name":"Blue Mountain","state":"ON","lat":44.5017,"lng":-80.3164,"pass":"Ikon","access":"unlimited","note":"Ikon 无限次；Base 无限次但有 blackout","base_excluded":false}
+{"name":"Blue Mountain","state":"ON","lat":44.5017,"lng":-80.3164,"pass":"Ikon","access":"unlimited","note":"Ikon 无限次；Base 无限次但有 blackout","base_excluded":false},
+{"name":"Boyne Mountain","state":"MI","lat":45.1639,"lng":-84.9328,"pass":"Ikon","access":"limited","note":"Ikon 7 天 / Base 5 天；Base blackout：12/26-30、1/16-17、2/13-14","base_excluded":false},
+{"name":"The Highlands","state":"MI","lat":45.4693,"lng":-84.932,"pass":"Ikon","access":"limited","note":"Ikon 7 天 / Base 5 天；Base blackout：12/26-30、1/16-17、2/13-14","base_excluded":false},
+{"name":"Snowriver Mountain Resort","state":"MI","lat":46.5,"lng":-89.9708,"pass":"Ikon","access":"limited","note":"Ikon 7 天 / Base 5 天；Base blackout：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon）","base_excluded":false},
+{"name":"Granite Peak","state":"WI","lat":44.9286,"lng":-89.6825,"pass":"Ikon","access":"limited","note":"Ikon 7 天 / Base 5 天；Base blackout：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon，原为 Epic）","base_excluded":false},
+{"name":"Lutsen Mountains","state":"MN","lat":47.664,"lng":-90.7151,"pass":"Ikon","access":"limited","note":"Ikon 7 天 / Base 5 天；Base blackout：12/26-30、1/16-17、2/13-14（26-27 新加入 Ikon，原为 Epic）","base_excluded":false},
+{"name":"Caberfae Peaks","state":"MI","lat":44.2497,"lng":-85.725,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；blackout 12/26-30、1/16-17、2/13-14","base_excluded":true},
+{"name":"Devil's Head Resort","state":"WI","lat":43.418,"lng":-89.6269,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）","base_excluded":true},
+{"name":"Crystal Ridge Ski Area","state":"WI","lat":42.9159,"lng":-88.0177,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）","base_excluded":true},
+{"name":"Little Switzerland","state":"WI","lat":43.338,"lng":-88.2789,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）","base_excluded":true},
+{"name":"Nordic Mountain","state":"WI","lat":44.1214,"lng":-89.1812,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；blackout 12/26-30、1/16-17、2/13-14（26-27 新加入）","base_excluded":true},
+{"name":"Buck Hill","state":"MN","lat":44.7239,"lng":-93.2831,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；blackout 12/26-30、1/16-17、2/13-14","base_excluded":true},
+{"name":"Giants Ridge Recreation Area","state":"MN","lat":47.5757,"lng":-92.3033,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，直接刷卡上缆车；blackout 12/26-30、1/16-17、2/13-14","base_excluded":true},
+{"name":"Wild Mountain","state":"MN","lat":45.4889,"lng":-92.7056,"pass":"Ikon","access":"bonus","note":"Bonus Mountain：完整 Ikon 免费 2 天，窗口取票；blackout 12/26-30、1/16-17、2/13-14","base_excluded":true}
 ]
